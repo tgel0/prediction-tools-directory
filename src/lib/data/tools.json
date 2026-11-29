@@ -4729,7 +4729,7 @@
         "name": "Dissonance",
         "slug": "dissonance",
         "shortDescription": "Cross-venue prediction-market signals and data.",
-        "description": "Dissonance compares prices on the same event across Polymarket, Kalshi and other venues. It publishes real-time public alerts on Telegram, and Pro adds the full live feed of modeled signals. Not financial advice.",
+        "description": "Dissonance compares prices on the same event across Polymarket, Kalshi and other venues. It publishes real-time public alerts on Telegram, and Pro adds the full live feed of modeled signals.",
         "category": "Market Intelligence",
         "url": "https://dissonance.fi",
         "xUrl": "https://x.com/DissonanceFi",
