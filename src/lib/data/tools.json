@@ -255,7 +255,6 @@
             "Daily Payouts",
             "Instant Settlement",
             "No Liquidation Risk",
-            "No Hidden Fees",
             "Custom Market Packs",
             "MCP Server"
         ],
@@ -1460,7 +1459,7 @@
         "name": "Parsec",
         "slug": "parsec",
         "shortDescription": "Advanced analytics and AI assistant for Polymarket. SHUT DOWN February 2026.",
-        "description": "Advanced Polymarket search and analytics with filters, summaries, and an AI assistant. NOTE: Parsec shut down operations in February 2026 after five years. The platform is no longer available.",
+        "description": "Advanced Polymarket search and analytics with filters, summaries, and an AI assistant. NOTE: Parsec shut down operations in February 2026 after five years. The platform is no longer available. As of 4 December 2026, parsec.fi returns a Cloudflare bot challenge (HTTP 403, \"Just a moment...\") rather than a product page, which matches an abandoned or recycled host, not a live platform.",
         "category": "Market Intelligence",
         "url": "https://parsec.fi",
         "xUrl": "https://x.com/parsec_finance",
@@ -2445,7 +2444,11 @@
             "Web"
         ],
         "features": [
-            "Crypto & Sports Markets"
+            "Crypto & Sports Markets",
+            "Binary, Numeric & Multiple-Choice Markets",
+            "USDC Payouts",
+            "Public Scoreboard",
+            "Verifiable Resolution"
         ]
     },
     {
