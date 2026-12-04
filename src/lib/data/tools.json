@@ -4726,5 +4726,47 @@
             "Kelly Sizing",
             "Risk Gates"
         ]
+    },
+    {
+        "id": "dissonance",
+        "name": "Dissonance",
+        "slug": "dissonance",
+        "shortDescription": "Cross-venue prediction-market signals and data.",
+        "description": "Dissonance compares prices on the same event across Polymarket, Kalshi and other venues. It publishes real-time public alerts on Telegram, and Pro adds the full live feed of modeled signals.",
+        "category": "Market Intelligence",
+        "url": "https://dissonance.fi",
+        "xUrl": "https://x.com/DissonanceFi",
+        "xHandle": "@DissonanceFi",
+        "websiteName": "Dissonance",
+        "tags": [
+            "Analytics",
+            "Aggregator",
+            "Alerts",
+            "Multi-platform"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Public Telegram alerts are free. Paid plans, crypto prepaid.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-29",
+        "lastVerified": "2026-11-29",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi",
+            "Limitless",
+            "ProphetX",
+            "Novig"
+        ],
+        "platform": [
+            "Web",
+            "Telegram"
+        ],
+        "features": [
+            "Cross-venue price comparison",
+            "Modeled pair and bundle signals",
+            "Real-time public Telegram alerts",
+            "Prepaid Pro live feed"
+        ]
     }
 ]
