@@ -4736,13 +4736,12 @@
         "category": "Market Intelligence",
         "url": "https://dissonance.fi",
         "xUrl": "https://x.com/DissonanceFi",
-        "xHandle": "@DissonanceFi",
-        "websiteName": "Dissonance",
         "tags": [
-            "Analytics",
-            "Aggregator",
-            "Alerts",
-            "Multi-platform"
+            "Cross-Venue",
+            "Arbitrage Signals",
+            "Telegram Alerts",
+            "Kalshi",
+            "Polymarket"
         ],
         "isPromoted": false,
         "pricing": "Freemium",
@@ -4750,7 +4749,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-11-29",
-        "lastVerified": "2026-11-29",
+        "lastVerified": "2026-12-04",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi",
@@ -4763,10 +4762,84 @@
             "Telegram"
         ],
         "features": [
-            "Cross-venue price comparison",
-            "Modeled pair and bundle signals",
-            "Real-time public Telegram alerts",
-            "Prepaid Pro live feed"
+            "Cross-Venue Price Comparison",
+            "Pair and Bundle Signals",
+            "Telegram Alerts",
+            "Pro Live Feed"
+        ]
+    },
+    {
+        "id": "prognosx",
+        "name": "PrognosX",
+        "slug": "prognosx",
+        "shortDescription": "Polymarket sports terminal: whale grades, form and head-to-head, plus a public picks record.",
+        "description": "PrognosX is a sports terminal for Polymarket. It tracks every trade of $1,000 or more, grades the wallets behind them, and sets that flow against match stats, team form and head-to-head records for each fixture. Daily picks are kept on a public record that includes the losses, and a published write-up explains how the model was tested. The site states that it is for adults and that it is analytics rather than betting advice.",
+        "category": "Market Intelligence",
+        "url": "https://prognosx.com",
+        "xUrl": "https://x.com/Prognos_X",
+        "tags": [
+            "Polymarket",
+            "Sports",
+            "Whale Tracking",
+            "Analytics",
+            "Telegram"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier covers the whale and match views; Pro is $2.49 for the first month, then $9 or 190 Telegram Stars. Renewal is manual, with a 7-day refund on the first payment.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-01",
+        "lastVerified": "2026-12-04",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "Telegram"
+        ],
+        "features": [
+            "Whale Tracking ($1K+)",
+            "Wallet Grades",
+            "Match Stats and Form",
+            "Public Picks Record",
+            "Telegram Access"
+        ]
+    },
+    {
+        "id": "polymarketbot",
+        "name": "PolyMarketBot",
+        "slug": "polymarketbot",
+        "shortDescription": "Read-only research for Polymarket questions, saved as timestamped decision receipts.",
+        "description": "PolyMarketBot researches a Polymarket question and returns the evidence behind it, an estimated probability and the risks, then saves the answer as a timestamped decision receipt. A polysport workflow applies the same process to sports markets. It is read-only: no orders are placed, and the site states it is not affiliated with or endorsed by Polymarket and that forecasts do not guarantee outcomes. An account is required and the free tier covers three analyses.",
+        "category": "Analysis Tools",
+        "url": "https://polymarketbot.org",
+        "xUrl": "https://polymarketbot.org",
+        "tags": [
+            "Research",
+            "AI",
+            "Decision Receipts",
+            "Sports",
+            "Polymarket"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free account: three analyses in total, no card. Paid passes from $5 for 24 hours, by crypto or card, paid once with no automatic renewal.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-02",
+        "lastVerified": "2026-12-04",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Evidence-Based Research",
+            "Estimated Probabilities",
+            "Saved Decision Receipts",
+            "Polysport Sports Workflow"
         ]
     }
 ]
