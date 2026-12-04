@@ -13,9 +13,10 @@
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"validate:data": "node scripts/validate-tools.mjs",
+		"validate:sitemap": "node scripts/validate-sitemap.mjs",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
-		"ci": "npm run validate:data && npm run check && npm run build"
+		"ci": "npm run validate:data && npm run check && npm run build && npm run validate:sitemap"
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^3.0.10",
