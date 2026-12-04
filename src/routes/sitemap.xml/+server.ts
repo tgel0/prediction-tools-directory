@@ -100,13 +100,16 @@ export async function GET() {
         }))
     ];
 
+    // Element order is not free: the sitemap XSD declares tUrl as an xsd:sequence of
+    // loc, lastmod, changefreq, priority — lastmod must sit directly after loc. Emitting it
+    // after priority (as this did until 2026-12-04) makes the whole urlset schema-invalid.
     const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urlEntries.map(entry => `  <url>
-    <loc>${escapeXml(entry.loc)}</loc>
-    <changefreq>${entry.changefreq}</changefreq>
-    <priority>${entry.priority}</priority>${entry.lastmod ? `
+    <loc>${escapeXml(entry.loc)}</loc>${entry.lastmod ? `
     <lastmod>${entry.lastmod}</lastmod>` : ''}
+    <changefreq>${entry.changefreq}</changefreq>
+    <priority>${entry.priority}</priority>
   </url>`).join('\n')}
 </urlset>`;
 
