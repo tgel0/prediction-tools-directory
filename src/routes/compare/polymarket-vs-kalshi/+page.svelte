@@ -13,7 +13,7 @@
   );
 
   // Date this page's facts were checked against their sources.
-  const LAST_UPDATED = '2026-10-21';
+  const LAST_UPDATED = '2026-12-04';
 
   type Source = {
     id: string;
@@ -32,16 +32,16 @@
       short: 'Polymarket fees',
       label: 'Polymarket Documentation — Fees',
       url: 'https://docs.polymarket.com/trading/fees',
-      date: '2026-10-21',
-      note: 'Help-centre mirror of the same article is dated 2026-07-10.'
+      date: '2026-12-04',
+      note: 'Category table carries no effective date of its own; the 0.01 and 0.05 rates listed here replaced the 0.04–0.07 table read on 2026-10-21.'
     },
     {
       id: 'pm-us-fees',
       short: 'Polymarket US fee schedule',
       label: 'Polymarket US Documentation — Fee Schedule',
       url: 'https://docs.polymarket.us/fees',
-      date: '2026-10-21',
-      note: 'Schedule effective exchange-wide from 13:00 ET on 2026-10-19.'
+      date: '2026-12-04',
+      note: 'Tiered schedule effective exchange-wide from 21:45 ET on 2026-11-25; the 70% API taker rebate runs 2026-11-21 to 2026-12-31.'
     },
     {
       id: 'kalshi-fee-pdf',
@@ -56,7 +56,7 @@
       short: 'Kalshi fee page',
       label: 'Kalshi — Fee schedule',
       url: 'https://kalshi.com/fee-schedule',
-      date: '2026-10-21',
+      date: '2026-12-04',
       note: 'Listed "no upcoming fee changes scheduled" when checked.'
     },
     {
@@ -210,18 +210,18 @@
       venue: 'Polymarket',
       product: 'International · polymarket.com',
       charge: 'Taker only',
-      formula: 'shares × category rate × price × (1 − price), category rate 0.04–0.07',
+      formula: 'shares × category rate × price × (1 − price), category rate 0–0.05',
       notes:
-        'Makers pay nothing. Crypto 0.07, sports 0.05, politics / finance / tech / mentions 0.04, geopolitics 0. No Polymarket fee to deposit or withdraw USDC, though a bridge or on-ramp may charge its own.',
+        'Makers pay nothing. Sports, elections, finance, tech and the BTC 5- and 15-minute markets 0.05; other politics, economics, culture, weather, mentions and other crypto 0.01; geopolitics 0. No Polymarket fee to deposit or withdraw USDC, though a bridge or on-ramp may charge its own.',
       sources: ['pm-fees']
     },
     {
       venue: 'Polymarket US',
       product: 'United States · polymarket.us',
       charge: 'Taker only',
-      formula: 'contracts × 0.0695 × price × (1 − price), Table Tennis 0.10',
+      formula: 'contracts × Θ × price × (1 − price), Θ 0.0695–0.11 by 30-day taker volume',
       notes:
-        'Maker rebates from 0.0035 to 0.0104 of the same curve by tier; taker rebates of 3–30% paid weekly. Schedule effective 2026-10-19.',
+        'App and web traders pay 0.11 below $10,000 of trailing 30-day taker volume, then 0.10, 0.09 and 0.0695 at $250,000 or more. API traders pay a flat 0.0695 with a 70% taker rebate through 2026-12-31. Maker rebates run 0.0035–0.0104 by tier. Schedule effective 2026-11-25.',
       sources: ['pm-us-fees']
     },
     {
@@ -246,28 +246,67 @@
       sources: ['kalshi-fee-pdf']
     },
     {
-      venue: 'Polymarket International — politics',
-      math: '100 × 0.04 × 0.40 × 0.60 = $0.96',
-      fee: '$0.96',
-      share: '2.4% of the $40 at risk',
-      net: '$59.04',
+      venue: 'Polymarket International — 0.05 category',
+      math: '100 × 0.05 × 0.40 × 0.60 = $1.20',
+      fee: '$1.20',
+      share: '3.0% of the $40 at risk',
+      net: '$58.80',
       sources: ['pm-fees']
     },
     {
-      venue: 'Polymarket International — crypto',
-      math: '100 × 0.07 × 0.40 × 0.60 = $1.68',
-      fee: '$1.68',
-      share: '4.2% of the $40 at risk',
-      net: '$58.32',
+      venue: 'Polymarket International — 0.01 category',
+      math: '100 × 0.01 × 0.40 × 0.60 = $0.24',
+      fee: '$0.24',
+      share: '0.6% of the $40 at risk',
+      net: '$59.76',
       sources: ['pm-fees']
     },
     {
-      venue: 'Polymarket US',
+      venue: 'Polymarket US — Tier 4 / API',
       math: '100 × 0.0695 × 0.40 × 0.60 = $1.67',
       fee: '$1.67',
       share: '4.2% of the $40 at risk',
       net: '$58.33',
       sources: ['pm-us-fees']
+    },
+    {
+      venue: 'Polymarket US — default tier',
+      math: '100 × 0.11 × 0.40 × 0.60 = $2.64',
+      fee: '$2.64',
+      share: '6.6% of the $40 at risk',
+      net: '$57.36',
+      sources: ['pm-us-fees']
+    }
+  ];
+
+  // Questions people actually search, answered from the sections above.
+  type Faq = { q: string; a: string; sources: string[] };
+
+  const faqs: Faq[] = [
+    {
+      q: 'Is Polymarket or Kalshi better?',
+      a: 'It depends on where you are, not on which product is stronger. In the US both are CFTC-regulated dollar venues, but Kalshi tops out at $1.75 per 100 contracts at 50¢ while Polymarket US charges $2.75 below $10,000 of 30-day volume, so fees now favour Kalshi for accounts under $250,000 a month. Outside the US, Polymarket International is cheaper in politics, economics and geopolitics, but it is blocked or close-only in a long list of countries that includes the UK, France, Germany, Australia and Brazil — so access decides before fees get a vote.',
+      sources: ['kalshi-fee-page', 'pm-us-fees', 'pm-fees', 'pm-geo']
+    },
+    {
+      q: 'Which has lower fees, Polymarket or Kalshi?',
+      a: 'For accounts below $250,000 of 30-day volume, Kalshi. At 50¢ on 100 contracts Kalshi charges $1.75, the top of its standard range; Polymarket US charges $2.75 at the default tier below $10,000 of 30-day taker volume, and matches Kalshi at $1.74 only once you pass $250,000 a month. Polymarket International is cheaper than both in its 0.01 categories — $0.25 on the same trade — and geopolitics markets are fee-free. Makers pay nothing on Polymarket International; on Kalshi only the series named in its fee schedule charge maker fees.',
+      sources: ['kalshi-fee-page', 'pm-us-fees', 'pm-fees']
+    },
+    {
+      q: 'Is Kalshi legal in the US?',
+      a: 'Yes. KalshiEX is a CFTC-designated contract market and takes US members in USD with full identity verification. Its position is that CFTC regulation preempts state gambling law; Washington, Michigan and Nevada customers were blocked in August 2026 while that argument is litigated, so it is federally regulated but contested in some states.',
+      sources: ['kalshi-faq', 'coindesk-states']
+    },
+    {
+      q: 'Polymarket vs Kalshi for sports?',
+      a: 'On fees they are close. Polymarket International charges its 0.05 sports rate, which is $1.25 per 100 contracts at 50¢; Kalshi\'s standard series sit at the 0.07 multiplier, capped at $1.75 on the same trade. Polymarket listed 13,287 active sports events on 2026-10-21, but market count is not liquidity — check the spread and top-of-book size on the exact market you want.',
+      sources: ['pm-fees', 'kalshi-fee-page', 'pm-fee-page']
+    },
+    {
+      q: 'Which is bigger, Polymarket or Kalshi?',
+      a: 'By listed events, Polymarket: its own fee page showed 13,287 active sports events, 4,199 crypto events and 3,988 events with no platform fee on 2026-10-21, and the sports count moved by nearly 200 within hours. This page does not compare volume or open interest, and a market count says nothing about whether the market you want has size at the price you see.',
+      sources: ['pm-fee-page']
     }
   ];
 
@@ -281,19 +320,19 @@
 </script>
 
 <svelte:head>
-  <title>Polymarket vs Kalshi (2026): Fees, Access and Settlement Compared | Prediction Tools</title>
+  <title>Polymarket vs Kalshi 2026: Which Is Better? | Prediction Tools</title>
   <meta
     name="description"
-    content="A dated, sourced comparison of Polymarket and Kalshi: taker fees with the formulas, who can trade in which country, how contracts settle, and a plain recommendation. Facts checked 2026-10-21."
+    content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
   />
   <link rel="canonical" href="https://predictiontools.directory/compare/polymarket-vs-kalshi" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Polymarket vs Kalshi: fees, access, settlement (checked 2026-10-21)" />
+  <meta property="og:title" content="Polymarket vs Kalshi 2026: Which Is Better? | Prediction Tools" />
   <meta
     property="og:description"
-    content="Fees with the formulas and sources, country access, settlement mechanics, and a one-line recommendation for US and non-US traders."
+    content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
   />
   <meta property="og:url" content="https://predictiontools.directory/compare/polymarket-vs-kalshi" />
   <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
@@ -302,10 +341,10 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@predictiontools" />
-  <meta name="twitter:title" content="Polymarket vs Kalshi: fees, access, settlement" />
+  <meta name="twitter:title" content="Polymarket vs Kalshi 2026: Which Is Better?" />
   <meta
     name="twitter:description"
-    content="Taker fees, country access and settlement, each with a source and a date checked. Facts checked 2026-10-21."
+    content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
   />
   <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
 
@@ -313,10 +352,10 @@
   {@html `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'Polymarket vs Kalshi: fees, access and settlement compared',
+    headline: 'Polymarket vs Kalshi 2026: which is better?',
     url: 'https://predictiontools.directory/compare/polymarket-vs-kalshi',
     description:
-      'A dated, sourced comparison of Polymarket and Kalshi: fees, country access, settlement mechanics and a plain recommendation.',
+      'In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked.',
     dateModified: LAST_UPDATED,
     datePublished: '2026-03-01',
     author: {
@@ -338,6 +377,21 @@
         url: 'https://kalshi.com'
       }
     ]
+  })}</script>`}
+
+  {@html `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: `${f.a} Sources: ${f.sources
+          .map((id) => `${src[id].label} (checked ${src[id].date})`)
+          .join('; ')}.`
+      }
+    }))
   })}</script>`}
 </svelte:head>
 
@@ -368,6 +422,54 @@
       <span class="text-gray-600 mx-3 text-4xl">VS</span>
       <span class="text-neon-blue">KALSHI</span>
     </h1>
+
+    <!-- Quick answer: the verdict, before the detail -->
+    <div class="border border-neon-green bg-terminal-black p-5 sm:p-6">
+      <h2 class="text-xs font-mono uppercase tracking-widest text-neon-green mb-3">Quick answer</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-mono text-sm text-gray-200 leading-relaxed">
+        <p>
+          <span class="text-neon-green font-bold uppercase block mb-1 text-xs tracking-wider"
+            >In the US</span
+          >Kalshi. Both venues are legal and CFTC-regulated, but Kalshi's fee is capped at $1.75 per
+          100 contracts at 50¢ while Polymarket US charges $2.75 below $10,000 of 30-day volume.
+        </p>
+        <p>
+          <span class="text-neon-blue font-bold uppercase block mb-1 text-xs tracking-wider"
+            >Outside the US</span
+          >Polymarket, where it serves you. It is cheaper in politics, economics and geopolitics, but
+          blocked or close-only in the UK, France, Germany, Australia and Brazil — check access before
+          anything else.
+        </p>
+      </div>
+      <p class="font-mono text-xs text-gray-500 mt-4 pt-3 border-t border-terminal-slate">
+        <a
+          href={src['kalshi-fee-page'].url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-neon-blue hover:text-white underline decoration-dotted">{src[
+            'kalshi-fee-page'
+          ].short}</a
+        >
+        ·
+        <a
+          href={src['pm-us-fees'].url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-neon-blue hover:text-white underline decoration-dotted">{src['pm-us-fees']
+            .short}</a
+        >
+        ·
+        <a
+          href={src['pm-geo'].url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-neon-blue hover:text-white underline decoration-dotted">{src['pm-geo']
+            .short}</a
+        >
+        — checked {src['kalshi-fee-page'].date} and {src['pm-geo'].date}
+      </p>
+    </div>
+
     <p class="text-lg text-gray-300 max-w-3xl font-mono leading-relaxed">
       Two different products wear the Polymarket name, and that is where most comparisons go wrong.
       This page prices all three fee schedules, checks who can actually trade where, and explains
@@ -424,8 +526,8 @@
           <li class="flex items-start gap-2">
             <span class="text-neon-green shrink-0">›</span>
             <span
-              >You trade politics, finance or tech: its 0.04 taker rate is the cheapest of the
-              three schedules — and geopolitics markets are fee-free.</span
+              >You trade non-election politics, economics or geopolitics: its 0.01 taker rate is the
+              cheapest of the three schedules, and geopolitics markets are fee-free.</span
             >
           </li>
         </ul>
@@ -467,10 +569,12 @@
       </div>
     </div>
     <p class="font-mono text-xs text-gray-400 mt-5 pt-4 border-t border-terminal-slate leading-relaxed">
-      In the US this is really Kalshi vs Polymarket US, and their fees are near-identical: $1.75 vs
-      $1.74 per 100 contracts at 50¢. Pick on market selection and cash handling, not fees. Outside
-      the US the choice is Kalshi vs Polymarket International, where fees can differ by 40% or more
-      — but access decides for you before fees get a vote.
+      In the US this is really Kalshi vs Polymarket US. At Polymarket's top tier their fees are
+      near-identical: $1.75 vs $1.74 per 100 contracts at 50¢. But below $250,000 of 30-day volume
+      Polymarket US charges 0.11 — $2.75 on the same trade — so unless you clear that volume, Kalshi
+      is the cheaper venue and market selection and cash handling decide the rest. Outside the US
+      the choice is Kalshi vs Polymarket International, where Polymarket is cheaper in politics and
+      economics — but access decides for you before fees get a vote.
     </p>
   </div>
 
@@ -610,8 +714,8 @@
       <div class="border border-terminal-slate bg-terminal-black p-4">
         <div class="text-neon-green uppercase tracking-wider mb-2">Same trade, 100 contracts</div>
         <p class="text-gray-400 leading-relaxed">
-          At 50¢: Kalshi $1.75, Polymarket US $1.74, Polymarket International $1.00 (politics) or
-          $1.75 (crypto).
+          At 50¢: Kalshi $1.75; Polymarket US $2.75 at the default tier or $1.74 at $250,000+ a
+          month; Polymarket International $1.25 at 0.05, $0.25 at 0.01, nothing on geopolitics.
         </p>
       </div>
       <div class="border border-terminal-slate bg-terminal-black p-4">
@@ -673,8 +777,10 @@
     <p class="text-gray-400 font-mono text-xs leading-relaxed mt-4">
       Two things fall out of that. First, the fee is symmetric in price: a 10¢ contract and a 90¢
       contract cost the same $0.63 per 100 on Kalshi, because 0.1 × 0.9 equals 0.9 × 0.1. Second,
-      Kalshi and Polymarket US differ by one cent on this trade. If you are a US trader, fees are not
-      your tiebreaker — market selection and how you move money are.
+      the tier you are on matters more than the venue: Kalshi's $1.68 sits above Polymarket
+      International's 0.05 rate and below its 0.01 rate, while Polymarket US's default tier adds
+      almost a dollar on the same trade. For US traders below $250,000 a month, fees currently
+      favour Kalshi.
     </p>
   </section>
 
@@ -1106,25 +1212,61 @@
     <div class="border-l-2 border-neon-green pl-5 space-y-4 font-mono text-sm text-gray-300 leading-relaxed">
       <p>
         <span class="text-white font-bold">In the US:</span> Kalshi and Polymarket US are the two
-        legal doors, both CFTC-regulated, both in dollars, both requiring KYC. Fees differ by about
-        one cent per 100 contracts. Choose on market selection, on whether you want interest on idle
-        cash, and on which app you actually enjoy using — fees will not decide it.
+        legal doors, both CFTC-regulated, both in dollars, both requiring KYC. Kalshi's standard fee
+        is capped at $1.75 per 100 contracts at 50¢; Polymarket US charges $2.75 below $10,000 of
+        30-day volume and only reaches $1.74 at $250,000+. So fees point to Kalshi under $250,000 a
+        month; above it they are a cent apart, and market selection and cash handling decide the
+        rest.
       </p>
       <p>
         <span class="text-white font-bold">Outside the US:</span> check the geoblock list before
         anything else, because Polymarket is closed to a large part of Europe and the Anglosphere and
         Kalshi's restricted list is buried in its Member Agreement. If both are open to you, Kalshi
         gives you a regulated USD account and one fee formula; Polymarket International gives you
-        self-custody, signup with an email address or a wallet, cheaper taker fees in politics and
-        finance, and fee-free
+        self-custody, signup with an email address or a wallet, cheaper taker fees in politics
+        outside elections and in economics, and fee-free
         geopolitics markets.
       </p>
       <p class="text-gray-400">
         <span class="text-white font-bold">What would change this answer:</span> fees. Polymarket US
-        replaced its fee schedule on 2026-10-19 and Kalshi last repriced on 2026-07-07, so any
-        comparison older than a quarter is worth re-checking. Access changes faster still — state
-        blocks and country blocks have both moved during 2026.
+        replaced its fee schedule on 2026-11-25, its 70% API taker rebate lapses on 2026-12-31, and
+        Kalshi last repriced on 2026-07-07 — so any comparison older than a quarter is worth
+        re-checking. Access changes faster still: state blocks and country blocks have both moved
+        during 2026.
       </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="mb-12" aria-labelledby="faq">
+    <h2
+      id="faq"
+      class="text-2xl font-black text-white uppercase tracking-tight mb-3 flex items-center"
+    >
+      <span class="text-neon-green mr-2">?</span> Questions people actually ask
+    </h2>
+    <p class="text-gray-300 font-mono text-sm leading-relaxed mb-5">
+      The same five questions, answered from the sections above — each answer keeps its source and
+      the date we read it.
+    </p>
+    <div class="space-y-4">
+      {#each faqs as faq}
+        <div class="border border-terminal-slate bg-terminal-dark p-5">
+          <h3 class="font-mono text-sm text-white font-bold mb-2">{faq.q}</h3>
+          <p class="font-mono text-xs text-gray-300 leading-relaxed">{faq.a}</p>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 mt-3">
+            {#each faq.sources as id}
+              <a
+                href={src[id].url}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-neon-blue hover:text-white underline decoration-dotted underline-offset-2 text-xs"
+                >{src[id].short} ({src[id].date})</a
+              >
+            {/each}
+          </div>
+        </div>
+      {/each}
     </div>
   </section>
 
