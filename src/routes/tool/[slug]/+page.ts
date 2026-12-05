@@ -15,20 +15,21 @@ const truncateAtWord = (s: string, max: number) => {
     return trimPunct(at > 20 ? cut.slice(0, at) : cut) + '…';
 };
 
-// The tagline is the visible half of the title, so end it on a phrase boundary
-// rather than mid-clause: take the longest clause that fits, else the sentence.
+// The tagline is the visible half of the title, so prefer the whole first
+// sentence when it is short enough to stay readable. Only fall back to the
+// longest complete clause (or a word cut) when the sentence runs long.
 const taglineFrom = (s: string) => {
     const firstSentence = trimPunct(clean(s).split(/[.!?](\s|$)/)[0]);
+    if (firstSentence.length <= 85) return firstSentence;
     const parts: string[] = [];
     const boundary = /,\s*|:\s*|;\s*|\s+(?:with|and|for|on|that|which)\s+/g;
     let m: RegExpExecArray | null;
     while ((m = boundary.exec(firstSentence)) !== null) {
         parts.push(trimPunct(firstSentence.slice(0, m.index)));
     }
-    parts.push(firstSentence);
     const fitting = parts.filter((p) => p.length >= 24 && p.length <= 60);
     if (fitting.length) return fitting[fitting.length - 1];
-    return firstSentence.length <= 80 ? firstSentence : truncateAtWord(firstSentence, 60);
+    return truncateAtWord(firstSentence, 60);
 };
 
 // Brand-led metadata. A brand query must resolve to this page, not to the
