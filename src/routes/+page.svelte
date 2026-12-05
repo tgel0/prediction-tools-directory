@@ -6,6 +6,11 @@
 
     let searchQuery = "";
 
+    // Exact-match index of every tool, rendered at the foot of the homepage.
+    // Without it only the first nine tools per category get a homepage link, so
+    // a brand query can settle on `/` instead of the tool's own page.
+    const alphabeticalTools = [...tools].sort((a, b) => a.name.localeCompare(b.name));
+
     $: filteredTools = tools.filter((tool) => {
         const matchesSearch =
             tool.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -208,5 +213,23 @@
                 </div>
             {/if}
         {/each}
+
+        <div class="border-t border-terminal-slate pt-8">
+            <h2
+                class="text-2xl font-black text-white uppercase tracking-tight flex items-center mb-4"
+            >
+                <span class="text-neon-green mr-2">#</span>ALL TOOLS A–Z
+            </h2>
+            <ul class="flex flex-wrap gap-x-4 gap-y-2 font-mono text-sm">
+                {#each alphabeticalTools as tool (tool.id)}
+                    <li>
+                        <a
+                            href="/tool/{tool.slug}"
+                            class="text-gray-400 hover:text-neon-green transition-colors"
+                        >{tool.name}</a>
+                    </li>
+                {/each}
+            </ul>
+        </div>
     {/if}
 </div>

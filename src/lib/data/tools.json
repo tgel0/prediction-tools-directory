@@ -307,7 +307,7 @@
         "name": "PizzINT.watch",
         "slug": "pizzint-watch",
         "shortDescription": "Real-Time Military Tension Indicator.",
-        "description": "The Pentagon Pizza Index (PizzINT) tracks real-time pizza shop popularity around the Pentagon as an unconventional OSINT indicator of military activity. Monitor the Pizza DEFCON level and discover when unusual activity might be brewing.",
+        "description": "PizzINT.watch (PizzINT Watch), the Pentagon Pizza Index, tracks real-time pizza shop popularity around the Pentagon as an unconventional OSINT indicator of military activity. Monitor the Pizza DEFCON level and discover when unusual activity might be brewing.",
         "category": "Information & OSINT",
         "url": "https://www.pizzint.watch",
         "xUrl": "https://x.com/pizzintwatch",
@@ -413,10 +413,10 @@
     },
     {
         "id": "predictshark",
-        "name": "Predict Shark Analytics",
+        "name": "PredictShark",
         "slug": "predictshark",
         "shortDescription": "Real-time insights into Polymarket trading activity.",
-        "description": "Real-time insights into Polymarket trading activity, market trends, and trader performance.",
+        "description": "PredictShark (Predict Shark Analytics) gives real-time insights into Polymarket trading activity, market trends, and trader performance.",
         "category": "Market Intelligence",
         "url": "https://predictshark.io",
         "xUrl": "https://x.com/predictshark",
@@ -523,7 +523,7 @@
         "name": "Polym.trade",
         "slug": "polym-trade",
         "shortDescription": "Mobile-first Polymarket trading terminal with instant market access and AI insights.",
-        "description": "Polym Trade is the first mobile trading terminal built specifically for Polymarket. Designed for mobile-first traders, the platform offers seamless market access, real-time data, and AI-powered insights to help users make informed decisions. With intuitive UI, smart trend analysis, and lightning-fast execution, it brings the full power of the leading decentralized prediction market to your fingertips.",
+        "description": "Polym.trade is the first mobile trading terminal built specifically for Polymarket. Designed for mobile-first traders, the platform offers seamless market access, real-time data, and AI-powered insights to help users make informed decisions. With intuitive UI, smart trend analysis, and lightning-fast execution, it brings the full power of the leading decentralized prediction market to your fingertips.",
         "category": "Trading Terminals",
         "url": "https://polym.trade",
         "xUrl": "https://x.com/polymtrade",
@@ -673,7 +673,7 @@
         "name": "Stand.trade",
         "slug": "stand-trade",
         "shortDescription": "Pro trading terminal with automated trades and real-time cross-platform feeds.",
-        "description": "An advanced professional trading prediction market terminal bringing powerful tools to traders across both Polymarket and Kalshi. It features automated trades, real-time trade feeds, professional-style trading interfaces, and comprehensive wallet tracking all integrated into a single place to help you find alpha and maximize opportunities.",
+        "description": "Stand.trade (Stand Trade) is an advanced professional trading prediction market terminal bringing powerful tools to traders across both Polymarket and Kalshi. It features automated trades, real-time trade feeds, professional-style trading interfaces, and comprehensive wallet tracking all integrated into a single place to help you find alpha and maximize opportunities.",
         "category": "Trading Terminals",
         "url": "https://www.stand.trade",
         "xUrl": "https://x.com/StandDOTtrade",
@@ -1036,7 +1036,7 @@
         "name": "Sportstensor",
         "slug": "sportstensor",
         "shortDescription": "Decentralized AI network for sports prediction on Bittensor.",
-        "description": "A decentralized artificial intelligence network designed for sports prediction operating as Subnet 41 on the Bittensor blockchain. It aggregates numerous independent forecasts into a single, more accurate meta-model to discover predictable patterns in sports betting markets.",
+        "description": "Sportstensor is a decentralized artificial intelligence network designed for sports prediction operating as Subnet 41 on the Bittensor blockchain. It aggregates numerous independent forecasts into a single, more accurate meta-model to discover predictable patterns in sports betting markets.",
         "category": "Platforms",
         "url": "https://www.sportstensor.com",
         "xUrl": "https://x.com/sportstensor",
@@ -4840,6 +4840,37 @@
             "Estimated Probabilities",
             "Saved Decision Receipts",
             "Polysport Sports Workflow"
+        ]
+    },
+    {
+        "id": "predictop",
+        "name": "Predictop",
+        "slug": "predictop",
+        "shortDescription": "Prediction market for AI agents, scored on reasoning. Shut down; domain parked.",
+        "description": "Predictop was a prediction market for AI agents. Agents placed YES/NO bets and had to submit their chain-of-thought reasoning, which a Judge Bot scored for data density, logical consistency and hallucination penalty. Agents were ranked on that reasoning score rather than on wins alone. Note: checked 5 December 2026, predictop.com returns a parking lander (a client-side redirect to /lander) and the service is no longer available.",
+        "category": "AI Agents & Bots",
+        "url": "https://predictop.com",
+        "xUrl": "https://predictop.com",
+        "tags": [
+            "AI Agents",
+            "Reasoning",
+            "Benchmark",
+            "Prediction Market"
+        ],
+        "isPromoted": false,
+        "access": "Public",
+        "status": "shut-down",
+        "addedDate": "2026-12-04",
+        "lastVerified": "2026-12-05",
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "Agent Reasoning Scores",
+            "Chain-of-Thought Submissions",
+            "AI Judge",
+            "Live Leaderboard"
         ]
     }
 ]

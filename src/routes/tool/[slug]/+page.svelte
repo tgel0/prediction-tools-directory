@@ -79,13 +79,8 @@
 </script>
 
 <svelte:head>
-    <title>{t.name} - predictiontools.directory</title>
-    <meta
-        name="description"
-        content={t.description.length > 155
-            ? t.description.substring(0, 152) + "..."
-            : t.description}
-    />
+    <title>{data.seoTitle}</title>
+    <meta name="description" content={data.seoDescription} />
     <link
         rel="canonical"
         href="https://predictiontools.directory/tool/{t.slug}"
@@ -93,8 +88,8 @@
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="{t.name} - Prediction Market Directory" />
-    <meta property="og:description" content={t.description.length > 155 ? t.description.substring(0, 152) + '...' : t.description} />
+    <meta property="og:title" content={data.seoTitle} />
+    <meta property="og:description" content={data.seoDescription} />
     <meta property="og:url" content="https://predictiontools.directory/tool/{t.slug}" />
     <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
     <meta property="og:site_name" content="predictiontools.directory" />
@@ -102,8 +97,8 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@predictiontools" />
-    <meta name="twitter:title" content="{t.name} - Prediction Market Directory" />
-    <meta name="twitter:description" content={t.description.length > 155 ? t.description.substring(0, 152) + '...' : t.description} />
+    <meta name="twitter:title" content={data.seoTitle} />
+    <meta name="twitter:description" content={data.seoDescription} />
     <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
 
     <!-- JSON-LD -->
@@ -298,7 +293,7 @@
                     <!-- Description -->
                     <div class="prose prose-invert prose-lg max-w-none">
                         <p class="text-gray-300 leading-relaxed text-lg font-mono">
-                            {t.description}
+                            {data.intro}
                         </p>
                     </div>
 
