@@ -18,6 +18,23 @@
     // phrase, because that is the query these pages exist to answer.
     $: alternativesLinks = data.alternativesLinks ?? [];
 
+    // Custom-index guide links. Only the tools that actually appear in that guide's table get
+    // this block; the sentence has to be true of the specific tool, so it lives here keyed by slug
+    // rather than being generated from the record.
+    const INDEX_GUIDE_ROLES: Record<string, string> = {
+        "adjacent-news":
+            "the only index provider in the directory with a published per-index methodology and a keyless public API.",
+        "polymarket":
+            "its documented Gamma, CLOB and Data API are where a self-built index gets its prices.",
+        "kalshi":
+            "its REST, WebSocket and FIX APIs supply the contract prices a custom index is calculated from.",
+        "goldsky":
+            "it streams and indexes Polymarket on-chain data, the build-it-yourself route for a custom index.",
+        "orcalayer":
+            "its indexed Polymarket fills are a ready-made input for a flow-weighted or wallet-based index."
+    };
+    $: indexGuideRole = INDEX_GUIDE_ROLES[t.slug] ?? null;
+
     let copied = false;
     async function copyToClipboard() {
         try {
@@ -318,6 +335,22 @@
                             </span>
                         </p>
                     </div>
+
+                    <!-- Custom-index guide, for the tools that appear in its table. -->
+                    {#if indexGuideRole}
+                    <div class="border border-terminal-slate bg-terminal-black p-5">
+                        <p class="text-sm font-mono text-gray-300 leading-relaxed">
+                            <span class="text-neon-green mr-2">Σ</span>
+                            <a
+                                href="/best/custom-index-creation-tools"
+                                class="text-neon-green underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
+                            >
+                                Custom index creation on prediction markets
+                            </a>
+                            <span class="text-gray-500">— {indexGuideRole}</span>
+                        </p>
+                    </div>
+                    {/if}
 
                     <!-- Direct links: exact URLs the operator asked to be listed. Never
                          tagged with utm_source, unlike the VISIT WEBSITE button. -->

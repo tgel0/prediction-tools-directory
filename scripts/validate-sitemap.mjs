@@ -20,6 +20,7 @@ const CHANGEFREQ = new Set(['always', 'hourly', 'daily', 'weekly', 'monthly', 'y
 // are the URLs that can silently fall out of the sitemap. Everything else is generated.
 const MUST_INCLUDE = [
   '/best/prediction-market-platforms',
+  '/best/custom-index-creation-tools',
   '/learn/prediction-markets',
   '/compare/predictengine-alternatives',
   '/compare/predictefy-alternatives'
