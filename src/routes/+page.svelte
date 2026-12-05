@@ -127,7 +127,7 @@
                 class="inline-flex items-center space-x-2 border border-terminal-slate hover:border-neon-green text-gray-400 hover:text-neon-green font-mono text-xs uppercase px-4 py-2 transition-colors"
             >
                 <span class="text-neon-green">Σ</span>
-                <span>Custom index tools — {CUSTOM_INDEX_EDITION} edition</span>
+                <span>Best custom index creation tools — {CUSTOM_INDEX_EDITION}</span>
             </a>
         </div>
     </div>
