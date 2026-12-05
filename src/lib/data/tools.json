@@ -4841,5 +4841,42 @@
             "Saved Decision Receipts",
             "Polysport Sports Workflow"
         ]
+    },
+    {
+        "id": "neuportal-forecast-experiment",
+        "name": "NeuPortal Forecast Experiment",
+        "slug": "neuportal-forecast-experiment",
+        "shortDescription": "Public AI forecasts on Polymarket questions, timestamped in Bitcoin and scored against the market.",
+        "description": "A public forecast experiment from NeuPortal. AI probabilities on Polymarket questions are fixed in advance, timestamped in Bitcoin through OpenTimestamps, and scored against the market price with the Brier score. The journal is open, misses included. It is a forecast record, not a trading bot.",
+        "category": "Analysis Tools",
+        "url": "https://neuportal.ai/experiment",
+        "xUrl": "https://x.com/neuportal_ai",
+        "tags": [
+            "AI",
+            "Forecasting",
+            "Brier Score",
+            "OpenTimestamps",
+            "Polymarket"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "The forecast journal is public and free to view.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-05",
+        "lastVerified": "2026-12-05",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "AI Probabilities vs Polymarket Price",
+            "Bitcoin Timestamps via OpenTimestamps",
+            "Brier Score Against the Market",
+            "Open Journal Including Misses",
+            "Proofs on GitHub"
+        ]
     }
 ]
