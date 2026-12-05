@@ -4872,5 +4872,126 @@
             "AI Judge",
             "Live Leaderboard"
         ]
+    },
+    {
+        "id": "predictengine",
+        "name": "PredictEngine",
+        "slug": "predictengine",
+        "shortDescription": "No-code Polymarket bot builder that hosts your strategy and trades from your own wallet.",
+        "description": "PredictEngine turns a strategy written in plain English, or a template, into a hosted bot that trades Polymarket, Limitless and Predict.fun around the clock from the user's own wallet. Bots can run on paper first and go live in one click, and the platform also ships a Python SDK, a REST API and an MCP server alongside Discord and Telegram front ends. The free plan runs up to five live bots; the AI builder, more bots and backtesting sit in the paid tiers, and a per-trade fee applies — 2% near 50¢ rising to 15% near 0¢ or $1 as stated on its homepage.",
+        "category": "AI Agents & Bots",
+        "url": "https://www.predictengine.ai",
+        "xUrl": "https://x.com/PredictEngineai",
+        "tags": [
+            "Polymarket",
+            "Limitless",
+            "Predict.fun",
+            "Trading Bots",
+            "No-Code",
+            "Hosted"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Freemium: the free plan trades and runs up to five live bots with no monthly charge; paid tiers buy the AI builder (the homepage pricing block shows $9/mo Starter and $49/mo Pro when read 2026-12-04, while the site's own 'now free' post lists $12.99 and $49.99). A per-trade fee applies: 2% near 50¢, rising to 15% near 0¢ or $1.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-04",
+        "lastVerified": "2026-12-04",
+        "supportedMarkets": [
+            "Polymarket",
+            "Limitless",
+            "Predict.fun"
+        ],
+        "platform": [
+            "Web",
+            "API",
+            "Discord",
+            "Telegram"
+        ],
+        "apiAccess": "REST API with keys, a Python SDK and an MCP server; bots are hosted by PredictEngine and trade from a wallet it provisions, with the key exportable.",
+        "goodFor": [
+            "Running a Polymarket bot without writing code",
+            "Hosting a strategy 24/7 from your own wallet",
+            "Testing a strategy on paper before going live"
+        ],
+        "notGoodFor": [
+            "Kalshi markets — the docs list Polymarket, Limitless and Predict.fun",
+            "Avoiding platform fees: 2% per trade near 50¢ is the stated rate"
+        ],
+        "features": [
+            "Plain-English Bot Builder",
+            "Strategy Templates",
+            "Paper Trading",
+            "24/7 Hosted Bots",
+            "Copy Trading",
+            "Python SDK and REST API",
+            "MCP Server"
+        ]
+    },
+    {
+        "id": "predictefy",
+        "name": "Predictefy",
+        "slug": "predictefy",
+        "shortDescription": "Unified API, SDK and terminal across 16 prediction-market venues, with arbitrage feeds.",
+        "description": "Predictefy normalises 16 prediction-market venues — Polymarket, Kalshi, Polymarket US, Novig, Gemini, Limitless, Opinion, Predict.fun, Myriad, SX Bet, Hyperliquid, Rain, Pascal, PRED, XO and PredictStreet — behind one REST API, SDK and MCP server, with order books, trade tapes and OHLCV history back to 2020. It matches the same market across venues, and its arbitrage endpoints check live asks, depth, fees, gas and resolution equivalence before calling a gap executable; every other comparison is labelled indicative. Execution is non-custodial: Predictefy builds an unsigned venue-shaped order and the caller signs it. A hosted terminal and arbitrage scanner run on the same data.",
+        "category": "Infrastructure & APIs",
+        "url": "https://predictefy.com",
+        "xUrl": "https://x.com/Predictefy",
+        "tags": [
+            "API",
+            "SDK",
+            "Cross-Venue",
+            "Arbitrage",
+            "Market Data",
+            "MCP"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Freemium: Free is $0 with 25,000 credits/month, 60 requests/min and paper trading; Builder is $48.88/month and Pro $149/month when read 2026-12-04. Arbitrage feeds, history replay and conditional orders start at Pro. Credits are endpoint-weighted — metadata 1, order submissions 5, executable arbitrage 15.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-04",
+        "lastVerified": "2026-12-04",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi",
+            "Polymarket US",
+            "Novig",
+            "Gemini",
+            "Limitless",
+            "Opinion",
+            "Predict.fun",
+            "Myriad",
+            "SX Bet",
+            "Hyperliquid",
+            "Rain",
+            "Pascal",
+            "PRED",
+            "XO Markets",
+            "PredictStreet"
+        ],
+        "platform": [
+            "Web",
+            "API",
+            "MCP"
+        ],
+        "apiAccess": "REST API with 108 operations across 13 areas, an SDK, WebSocket streams on 12 of the 16 venues and an MCP server; keys come from the portal and execution is non-custodial.",
+        "goodFor": [
+            "One integration across 16 venues",
+            "Checking cross-venue gaps before calling them arbitrage",
+            "Non-custodial order routing"
+        ],
+        "notGoodFor": [
+            "Arbitrage feeds on the free plan — they start at Pro",
+            "Hands-off execution: you sign each order yourself"
+        ],
+        "features": [
+            "Unified REST API",
+            "SDK and WebSocket Streams",
+            "Cross-Venue Market Matching",
+            "Executable Arbitrage Checks",
+            "Non-Custodial Order Routing",
+            "MCP Server"
+        ]
     }
 ]

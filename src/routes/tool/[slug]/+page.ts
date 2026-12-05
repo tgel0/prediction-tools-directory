@@ -1,6 +1,7 @@
 import { error } from '@sveltejs/kit';
 import tools from '$lib/data/tools.json';
 import { compareLinksFor } from '$lib/data/compare';
+import { alternativesLinksFor } from '$lib/data/alternatives';
 import type { PageLoad, EntryGenerator } from './$types';
 
 const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
@@ -79,7 +80,10 @@ export const load: PageLoad = ({ params }) => {
         ...seoFor(tool),
         // Driven by `compareWith` on the record: one link per researched pair, so a new
         // pair shows up on both profiles without touching this page.
-        compareLinks: compareLinksFor(tool.slug)
+        compareLinks: compareLinksFor(tool.slug),
+        // "X alternatives" pages for this tool, from the editorial alternatives catalogue.
+        // Anchor text carries the exact query phrase, which is where these queries land.
+        alternativesLinks: alternativesLinksFor(tool.slug)
     };
 };
 

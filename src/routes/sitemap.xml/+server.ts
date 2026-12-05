@@ -1,6 +1,7 @@
 import tools from '$lib/data/tools.json';
 import { categoryToSlug } from '$lib/data/schema';
 import { comparePairs } from '$lib/data/compare';
+import { alternativesPages, alternativesProblems } from '$lib/data/alternatives';
 
 export const prerender = true;
 
@@ -35,6 +36,14 @@ export async function GET() {
     const editorialPages = [
         '/best/prediction-market-platforms'
     ];
+
+    // Alternatives pages are written by hand in alternatives.ts rather than derived from
+    // `compareWith`, so this build step is what asserts their subject and alternative slugs
+    // still exist in tools.json — a missing one would ship a table with an empty column.
+    const alternativeProblems = alternativesProblems();
+    if (alternativeProblems.length > 0) {
+        throw new Error(`Alternatives pages reference missing tools: ${alternativeProblems.join('; ')}`);
+    }
 
     // Reference pages that explain the market rather than list tools. They change when the law
     // does, which is more often than a monthly edition but less often than the directory.
@@ -92,6 +101,14 @@ export async function GET() {
             loc: `${site}${page}`,
             changefreq: 'monthly',
             priority: '0.9'
+        })),
+        // Alternatives pages carry the date their facts were checked, so lastmod comes from the
+        // page rather than from a tool record.
+        ...alternativesPages().map(page => ({
+            loc: `${site}/compare/${page.slug}`,
+            changefreq: 'monthly',
+            priority: '0.8',
+            lastmod: page.checked
         })),
         ...referencePages.map(page => ({
             loc: `${site}${page}`,

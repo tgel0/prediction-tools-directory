@@ -14,6 +14,10 @@
     // researched pair appears on both profiles without editing this component.
     $: compareLinks = data.compareLinks ?? [];
 
+    // Alternatives pages this tool is the subject of. Anchor text is the exact "X alternatives"
+    // phrase, because that is the query these pages exist to answer.
+    $: alternativesLinks = data.alternativesLinks ?? [];
+
     let copied = false;
     async function copyToClipboard() {
         try {
@@ -350,6 +354,25 @@
                             <a
                                 href={link.href}
                                 class="text-neon-green underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
+                            >
+                                {link.label}
+                            </a>
+                            <span class="text-gray-500">
+                                — {link.blurb}.
+                            </span>
+                        </p>
+                    </div>
+                    {/each}
+                    {/if}
+
+                    {#if alternativesLinks.length > 0}
+                    {#each alternativesLinks as link}
+                    <div class="border border-neon-blue/30 bg-terminal-black p-5">
+                        <p class="text-sm font-mono text-gray-300 leading-relaxed">
+                            <span class="text-neon-blue mr-2">⇄</span>
+                            <a
+                                href={link.href}
+                                class="text-neon-blue underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
                             >
                                 {link.label}
                             </a>
