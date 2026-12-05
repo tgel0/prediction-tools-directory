@@ -4841,5 +4841,42 @@
             "Saved Decision Receipts",
             "Polysport Sports Workflow"
         ]
+    },
+    {
+        "id": "polyfollow",
+        "name": "Polyfollow",
+        "slug": "polyfollow",
+        "shortDescription": "Web app that copies chosen Polymarket traders into your own trading wallet, with per-copy limits.",
+        "description": "A Polymarket copy-trading web app. Users research traders with wallet profiles, P&L history, category leaderboards and a whale tracker, then copy their buys and sells into a dedicated trading wallet with sizing, budget, odds, liquidity and stop-loss rules. Practice copies with virtual money are available before using real funds.",
+        "category": "AI Agents & Bots",
+        "url": "https://www.polyfollow.com",
+        "xUrl": "https://x.com/polyfollowcom",
+        "tags": [
+            "Copy Trading",
+            "Leaderboard",
+            "Whale Tracking",
+            "Automation"
+        ],
+        "isPromoted": false,
+        "pricing": "Paid",
+        "pricingDetails": "No subscription. Copied orders carry a builder fee of 1% on taker fills and 0.5% on maker fills, plus Polymarket's own fees. The trading wallet's key is kept encrypted on Polyfollow's servers and can be exported.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-05",
+        "lastVerified": "2026-12-05",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Copy Trading",
+            "Trader Profiles",
+            "Category Leaderboards",
+            "Whale Tracker",
+            "Copy Simulator",
+            "Per-copy Risk Limits"
+        ]
     }
 ]
