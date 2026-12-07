@@ -5737,5 +5737,220 @@
             "Fee-Aware Price Gaps",
             "Two-Sided Execution"
         ]
+    },
+    {
+        "id": "dg3",
+        "name": "DG3",
+        "slug": "dg3",
+        "shortDescription": "Keyboard-first Polymarket terminal: EV detection, signals and fast execution.",
+        "description": "DG3 is a Polymarket terminal built for speed of use rather than browsing: a keyboard-first interface with real-time expected-value detection, signal analysis and sub-100ms execution, aimed at finding a mispriced market before the crowd does. Sportsbook, poker and combo markets sit alongside, and alpha access is currently open.",
+        "category": "Trading Terminals",
+        "url": "https://dg3.trade",
+        "xUrl": "https://x.com/DG3_terminal",
+        "tags": [
+            "Polymarket",
+            "Terminal",
+            "EV Detection",
+            "Execution",
+            "Sports"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Alpha access open; paid tiers are not published on the landing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "EV Detection",
+            "Signal Analysis",
+            "Sub-100ms Execution",
+            "Keyboard-First Interface",
+            "Combo Markets"
+        ]
+    },
+    {
+        "id": "coinpilot",
+        "name": "Coinpilot",
+        "slug": "coinpilot",
+        "shortDescription": "AI copy trading across Hyperliquid perps, stock perps, Polymarket and memecoins.",
+        "description": "Coinpilot copies other traders automatically, and unlike the Polymarket-only tools it does so across asset classes: Hyperliquid perps, stock perps, memecoins and Polymarket prediction markets from one app. Wallets are self-custodial, risk limits are set per strategy, and the iOS and Android apps are free to download.",
+        "category": "AI Agents & Bots",
+        "url": "https://coinpilot.com",
+        "xUrl": "https://x.com/trycoinpilot",
+        "tags": [
+            "Copy Trading",
+            "Polymarket",
+            "Hyperliquid",
+            "Mobile",
+            "AI"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free app on iOS and Android; paid tiers are not listed on the landing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "iOS",
+            "Android"
+        ],
+        "features": [
+            "Copy Trading",
+            "Self-Custodial Wallets",
+            "Risk Limits",
+            "Multi-Asset Coverage"
+        ]
+    },
+    {
+        "id": "polyoracle",
+        "name": "PolyOracle",
+        "slug": "polyoracle",
+        "shortDescription": "AI news-detection pipeline that trades Polymarket ahead of the crowd.",
+        "description": "PolyOracle watches news for signals on Polymarket markets and trades the gap between the headline and the price, with a focus on niche markets where the reaction is slower. The pitch is speed of reading rather than size of position: real-time news detection, an edge estimate per market, and execution in one pipeline.",
+        "category": "AI Agents & Bots",
+        "url": "https://polyoracle.io",
+        "xUrl": "https://x.com/polyoracle_ai",
+        "tags": [
+            "Polymarket",
+            "AI",
+            "News",
+            "Trading Bot",
+            "Automation"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published price list on the landing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "News Detection",
+            "Edge Estimation",
+            "Automated Execution",
+            "Niche-Market Focus"
+        ]
+    },
+    {
+        "id": "olympus",
+        "name": "Olympus",
+        "slug": "olympus",
+        "shortDescription": "Polymarket copy-trading terminal with ratios, caps, filters and backtesting.",
+        "description": "Olympus mirrors other Polymarket wallets with controls the user sets: a copy ratio per trader, caps on exposure, filters on which trades to follow, and backtesting before a wallet is followed for real. Funds stay non-custodial, and the terminal adds perps, leverage, sports and combo markets beside the copy engine.",
+        "category": "Trading Terminals",
+        "url": "https://www.olympusx.app/",
+        "xUrl": "https://x.com/olympusappX",
+        "tags": [
+            "Polymarket",
+            "Copy Trading",
+            "Terminal",
+            "Backtesting",
+            "Non-Custodial"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free to start; paid tiers are not listed on the landing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Copy Trading",
+            "Copy Ratios and Caps",
+            "Wallet Backtesting",
+            "Non-Custodial Funds",
+            "Combo Markets"
+        ]
+    },
+    {
+        "id": "spend-market",
+        "name": "Spend Market",
+        "slug": "spend-market",
+        "shortDescription": "Consumer-spending prediction markets resolved on verified transaction data.",
+        "description": "Spend Market runs prediction markets on what consumers actually buy: spending and trend questions across more than a hundred brands in food, retail, technology, health, travel and finance, resolved against verified transaction data rather than headlines. Markets are grouped by sector, and the site publishes how each one resolves.",
+        "category": "Platforms",
+        "url": "https://spend.market",
+        "xUrl": "https://x.com/spendmarket",
+        "tags": [
+            "Consumer Data",
+            "Prediction Market",
+            "Transaction Data",
+            "Brands"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published fee schedule on the site.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Spend Market"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Consumer Spending Markets",
+            "Verified Transaction Data",
+            "Sector Grouping",
+            "Published Resolution Rules"
+        ]
+    },
+    {
+        "id": "overtime",
+        "name": "Overtime",
+        "slug": "overtime",
+        "shortDescription": "Fully on-chain sportsbook with prediction-market mechanics.",
+        "description": "Overtime is an on-chain sportsbook: markets on matches and outrights settle through smart contracts rather than a house book, with positions tradeable before resolution. It runs as a web app and is one of the longer-standing on-chain sports venues, with its own documentation covering market creation and settlement.",
+        "category": "Platforms",
+        "url": "https://www.overtime.io/",
+        "xUrl": "https://x.com/Overtime_io",
+        "tags": [
+            "Sports",
+            "On-Chain",
+            "Sportsbook",
+            "Settlement"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published fee schedule on the landing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Overtime"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "On-Chain Settlement",
+            "Sports Markets",
+            "Outrights",
+            "Tradeable Positions"
+        ]
     }
 ]
