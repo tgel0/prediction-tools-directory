@@ -5294,5 +5294,229 @@
             "Signals",
             "API"
         ]
+    },
+    {
+        "id": "polypulse",
+        "name": "PolyPulse",
+        "slug": "polypulse",
+        "shortDescription": "Whale alerts across Kalshi and Polymarket, plus auto-trade bots and a bot builder.",
+        "description": "PolyPulse watches whale activity on both Kalshi and Polymarket and can trade on what it finds: real-time alerts on Telegram and push, auto-trade bots that follow large positions, a 15-minute BTC scalper, and a no-code Bot Builder for assembling your own. Near-certain trades at 97 cents and above are dropped from the feed on the grounds that they are size rather than a view. Free tier with paid plans above it.",
+        "category": "AI Agents & Bots",
+        "url": "https://www.polypulse.app/",
+        "xUrl": "https://x.com/PolyPulseAlerts",
+        "tags": [
+            "Kalshi",
+            "Polymarket",
+            "Whale Alerts",
+            "Trading Bots",
+            "Telegram"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier; paid plans from $29/mo to $199/mo, with a free 24-hour trial of the top tier.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Kalshi",
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "Telegram"
+        ],
+        "features": [
+            "Dual-Venue Whale Alerts",
+            "Auto-Trade Bots",
+            "15-Minute BTC Bot",
+            "No-Code Bot Builder",
+            "Telegram Alerts"
+        ]
+    },
+    {
+        "id": "liquary",
+        "name": "Liquary",
+        "slug": "liquary",
+        "shortDescription": "Self-custodial terminal combining Hyperliquid perps and spot with prediction markets.",
+        "description": "Liquary puts perps, spot and prediction markets in one self-custodial terminal built on Hyperliquid: sign up with an email, keep your own keys, and move between a leveraged position and a sports or macro prediction without changing accounts. The trading view carries roughly 235 live markets alongside order books and a command palette, and it runs as a web app rather than a download.",
+        "category": "Platforms",
+        "url": "https://liquary.xyz",
+        "xUrl": "https://x.com/liquary_xyz",
+        "tags": [
+            "Hyperliquid",
+            "Perps",
+            "Prediction Markets",
+            "Self-Custody",
+            "Terminal"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published fee schedule on the site; the terminal is self-custodial and signs up with an email or a wallet.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Liquary"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Prediction Markets",
+            "Perps and Spot",
+            "Self-Custody",
+            "Email Signup",
+            "Command Palette"
+        ]
+    },
+    {
+        "id": "chironus",
+        "name": "Chironus",
+        "slug": "chironus",
+        "shortDescription": "Prediction-market research toolkit: scanner, category pages, paper trading and case studies.",
+        "description": "Chironus is built around process rather than signals: a market scanner sorted by category, explainers and a glossary, a paper-trading dashboard to test an approach, and case studies that run popular strategies and publish the results. It covers climate, economics, politics and sport across Kalshi and Polymarket, and is adding a network of verified experts who write up their own methods.",
+        "category": "Analysis Tools",
+        "url": "https://chironus.com",
+        "xUrl": "https://x.com/askchironus",
+        "tags": [
+            "Research",
+            "Paper Trading",
+            "Kalshi",
+            "Polymarket",
+            "Education"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier; paid plans sit in the $10-20/mo range.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Kalshi",
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Market Scanner",
+            "Paper Trading",
+            "Category Research",
+            "Strategy Case Studies",
+            "Glossary"
+        ]
+    },
+    {
+        "id": "lazyedge",
+        "name": "LazyEdge",
+        "slug": "lazyedge",
+        "shortDescription": "NBA and NFL model prices set against the live market, repriced during play.",
+        "description": "LazyEdge prices every NBA and NFL game and shows that number beside the live prediction-market price, then keeps repricing while the game runs: on every play for the NBA and roughly every ten seconds for the NFL. It is a data terminal rather than a sportsbook, and the same numbers reach your own code through an API and an MCP connector. One winner on a slate is free each day, and the weekly NFL pick'em is free to play.",
+        "category": "Market Intelligence",
+        "url": "https://lazyedge.net",
+        "xUrl": "https://x.com/LazyEdgeSports",
+        "tags": [
+            "NBA",
+            "NFL",
+            "Sports",
+            "Model Pricing",
+            "API"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free: one priced winner a day and the weekly NFL pick'em. The API, MCP connector and full slate are paid.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "Live Model Pricing",
+            "Play-by-Play Repricing",
+            "API and MCP",
+            "Sealed Prediction Records",
+            "Desktop App"
+        ]
+    },
+    {
+        "id": "dozor",
+        "name": "Dozor",
+        "slug": "dozor",
+        "shortDescription": "Esports arbitrage scanner across 27 bookmakers plus Polymarket and Kalshi.",
+        "description": "Dozor scans esports odds for arbitrage between bookmakers and the prediction exchanges: 27 bookmakers alongside Polymarket and Kalshi, more than 35 market types from match winners to round handicaps and kill totals, and a live ROI figure on every price. Calculators for arbitrage, margin, datching, hedging and Kelly sit beside the scanner, and the interface is available in Russian, English, Spanish and Portuguese.",
+        "category": "Analysis Tools",
+        "url": "https://dozor.bet",
+        "xUrl": "https://x.com/dozorbet",
+        "tags": [
+            "Esports",
+            "Arbitrage",
+            "Bookmakers",
+            "Kalshi",
+            "Polymarket"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier without a card; PRO from 120 RUB per day.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Kalshi",
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Esports Arbitrage Scanner",
+            "Bookmaker Coverage",
+            "Arbitrage Calculators",
+            "Live ROI per Price"
+        ]
+    },
+    {
+        "id": "arbprediction",
+        "name": "ArbPrediction",
+        "slug": "arbprediction",
+        "shortDescription": "Arbitrage terminal scanning Polymarket, Kalshi, Predict.fun and Limitless.",
+        "description": "ArbPrediction scans four exchanges in real time and surfaces the price differences that survive each venue's own fees, across Polymarket, Kalshi, Predict.fun and Limitless. It reports live open interest and 24-hour volume across the venues it covers, and the terminal is free to use through the end of 2026 with no card.",
+        "category": "Analysis Tools",
+        "url": "https://arbprediction.com",
+        "xUrl": "https://x.com/arbprediction",
+        "tags": [
+            "Arbitrage",
+            "Polymarket",
+            "Kalshi",
+            "Limitless",
+            "Terminal"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free for everyone through the end of 2026, no card required.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi",
+            "Predict.fun",
+            "Limitless"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Cross-Venue Arbitrage",
+            "Fee-Adjusted Pricing",
+            "Live Open Interest",
+            "Volume Aggregation"
+        ]
     }
 ]
