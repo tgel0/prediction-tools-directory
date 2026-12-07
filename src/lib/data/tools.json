@@ -5518,5 +5518,224 @@
             "Live Open Interest",
             "Volume Aggregation"
         ]
+    },
+    {
+        "id": "oxygendelta",
+        "name": "Oxygen Delta",
+        "slug": "oxygendelta",
+        "shortDescription": "Free arbitrage scanner across Polymarket, Kalshi and three more venues.",
+        "description": "Oxygen Delta is a free scanner for price differences between prediction venues. It watches Polymarket, Kalshi, Predict.fun, Opinion and Probable and surfaces the pairs where the same event is quoted at different prices, so an arbitrage can be judged before either leg is taken. The product is a web app with no published price.",
+        "category": "Analysis Tools",
+        "url": "https://oxygendelta.com",
+        "xUrl": "https://x.com/Oxygen_Delta",
+        "tags": [
+            "Arbitrage",
+            "Polymarket",
+            "Kalshi",
+            "Scanner",
+            "Free"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free to use; the site publishes no paid tier.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi",
+            "Predict.fun",
+            "Opinion",
+            "Probable"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Cross-Venue Scanning",
+            "Arbitrage Detection",
+            "Five Venues",
+            "Live Prices"
+        ]
+    },
+    {
+        "id": "magicmarkets",
+        "name": "MagicMarkets",
+        "slug": "magicmarkets",
+        "shortDescription": "Sports prediction market with in-play prices, a single book and zero commission.",
+        "description": "MagicMarkets is a sports prediction market rather than an aggregator: one book per fixture with a price for each outcome, in-play as well as pre-match, and zero commission on trades. Coverage runs from NFL, NBA and soccer to tennis, cricket, darts, esports and politics, and prices are quoted in cents like the rest of the sector.",
+        "category": "Platforms",
+        "url": "https://magicmarkets.com",
+        "xUrl": "https://x.com/magicmarkets",
+        "tags": [
+            "Sports",
+            "Prediction Market",
+            "In-Play",
+            "Zero Commission"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Zero commission on trades, as stated on the site; standard market pricing applies.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "MagicMarkets"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Sports Markets",
+            "In-Play Trading",
+            "Zero Commission",
+            "Multi-Sport Coverage"
+        ]
+    },
+    {
+        "id": "inflection",
+        "name": "Inflection",
+        "slug": "inflection",
+        "shortDescription": "Exchange for minutes-long up/down markets on crypto and real-world assets.",
+        "description": "Inflection runs short-duration markets: buy Up or Down on a strike, and it settles in as little as a minute, with one-, five- and fifteen-minute intervals on crypto and real-world assets. Orders are share-based and priced in cents, and the exchange publishes market data, order books and trades over a documented API and a WebSocket feed.",
+        "category": "Platforms",
+        "url": "https://inflection.exchange",
+        "xUrl": "https://x.com/Inflection_X",
+        "tags": [
+            "Short-Duration",
+            "Crypto",
+            "API",
+            "Exchange",
+            "WebSocket"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published fee schedule on the site.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Inflection"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "Minutes-Long Markets",
+            "1/5/15-Minute Intervals",
+            "API and WebSocket Feed",
+            "Order Book Depth"
+        ]
+    },
+    {
+        "id": "mnx",
+        "name": "MNX",
+        "slug": "mnx",
+        "shortDescription": "Exchange for AI-company markets, IPO futures and compute, with predictions alongside.",
+        "description": "MNX is an exchange built around AI companies as the underlying: markets on lab performance and revenue, IPO futures for OpenAI, Anthropic, DeepSeek, Moonshot and Z.ai, GPU and compute pricing, and prediction markets sitting alongside stocks, crypto and commodities. Each market carries price, volume, open interest and 24-hour change, with a leaderboard and documented API.",
+        "category": "Platforms",
+        "url": "https://mnx.fi",
+        "xUrl": "https://x.com/MNX_fi",
+        "tags": [
+            "AI",
+            "IPO Futures",
+            "Exchange",
+            "Compute",
+            "Predictions"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published fee schedule on the landing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "MNX"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "AI Company Markets",
+            "IPO Futures",
+            "Compute Markets",
+            "Prediction Markets",
+            "Leaderboard"
+        ]
+    },
+    {
+        "id": "offmarket",
+        "name": "OffMarket",
+        "slug": "offmarket",
+        "shortDescription": "Trade Polymarket markets with positions that are not publicly linked to your account.",
+        "description": "OffMarket is a separate front end for Polymarket in which positions are not publicly tied to your account: same markets, same order book and same odds, but the trade is not readable against your identity the way a direct Polymarket position is. You sign in with Google or a wallet, deposit USDC, and trade from there.",
+        "category": "Trading Terminals",
+        "url": "https://offmarket.cx",
+        "xUrl": "https://x.com/OffMarketcx",
+        "tags": [
+            "Polymarket",
+            "Privacy",
+            "Trading",
+            "USDC"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No published fee schedule on the site.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Unlinked Positions",
+            "Polymarket Order Book",
+            "USDC Deposits",
+            "Wallet or Google Sign-In"
+        ]
+    },
+    {
+        "id": "arbtrader",
+        "name": "ArbTrader",
+        "slug": "arbtrader",
+        "shortDescription": "Whale tracker, AI research and fee-aware price gaps in one terminal.",
+        "description": "ArbTrader combines three things on one screen: a live feed of large bets, an AI that researches a market in about a minute and cites its sources, and a gap finder that prices the same event across Kalshi, Polymarket and other venues after each one's own fees, with both sides placed from a single tap. It states that it never holds funds, that keys stay in the browser, and that its own results include the losses. Priced per day rather than per month.",
+        "category": "Trading Terminals",
+        "url": "https://arbtrader.co",
+        "xUrl": "https://x.com/arbtraderco",
+        "tags": [
+            "Arbitrage",
+            "Kalshi",
+            "Polymarket",
+            "Whale Tracking",
+            "AI Research"
+        ],
+        "isPromoted": false,
+        "pricing": "Paid",
+        "pricingDetails": "From $1.48 a day; a live demo is available before signing up.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Kalshi",
+            "Polymarket"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Whale Tracker",
+            "AI Market Research",
+            "Fee-Aware Price Gaps",
+            "Two-Sided Execution"
+        ]
     }
 ]
