@@ -5067,5 +5067,232 @@
             "Open Journal Including Misses",
             "Proofs on GitHub"
         ]
+    },
+    {
+        "id": "eloedge",
+        "name": "EloEdge",
+        "slug": "eloedge",
+        "shortDescription": "Prediction-market data piped into AI agents over MCP, plus a JSON API and SQL.",
+        "description": "EloEdge serves prediction-market data to software rather than screens: one MCP URL, a JSON API and a full SQL catalogue over 19 datasets, including live prices and every settled market, so an agent in Claude, Cursor or a custom stack can query the record directly. It reports about 6.7 billion rows and roughly 12,900 markets watched live. Every live page is free to read by hand; the API, the MCP server and the push stream are paid.",
+        "category": "Infrastructure & APIs",
+        "url": "https://eloedge.com",
+        "xUrl": "https://x.com/eloedge",
+        "tags": [
+            "API",
+            "MCP",
+            "Data",
+            "SQL",
+            "AI Agents"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Live pages free. Plus is free for 7 days with a card, then $20/mo for 12 months and $50/mo after; Pro covers heavier use.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "MCP Server",
+            "JSON API",
+            "SQL Catalogue",
+            "Live Push Stream",
+            "Settled Market History"
+        ]
+    },
+    {
+        "id": "poly-helper",
+        "name": "Poly Helper",
+        "slug": "poly-helper",
+        "shortDescription": "Chrome and Brave extension that layers crypto, sports and market context onto Polymarket.",
+        "description": "Poly Helper is a browser extension for Chrome and Brave that adds context panels to Polymarket without leaving the page: live crypto prices with ATH distance, ETF flows and derivatives, a pre-market panel for token-launch and FDV markets, an X feed filtered to the market being read, and top-holder PnL. It carries Polymarket's Builders badge, and the extension itself is free.",
+        "category": "Analysis Tools",
+        "url": "https://polyhelper.io",
+        "xUrl": "https://x.com/Poly_Helper",
+        "tags": [
+            "Chrome Extension",
+            "Polymarket",
+            "Context",
+            "Analytics"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free browser extension; no account or payment is required to install it.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "Chrome extension"
+        ],
+        "features": [
+            "Browser Extension",
+            "Crypto Context Panel",
+            "Pre-Market Panel",
+            "X Feed",
+            "Top Holders PnL"
+        ]
+    },
+    {
+        "id": "polybot",
+        "name": "PolyBot",
+        "slug": "polybot",
+        "shortDescription": "Telegram bot for Polymarket: copy trading, automated strategies and a Safe wallet.",
+        "description": "PolyBot trades Polymarket from Telegram. You fund a wallet from Polygon, Solana, Base, Ethereum, Bitcoin or BNB with a $1 minimum and no gas needed to trade, browse a leaderboard ranked by P&L, and mirror a trader's positions as they open them. Beyond copying it runs automated strategies with risk controls and alerts, and positions sit in a Safe wallet the user controls.",
+        "category": "AI Agents & Bots",
+        "url": "https://polybot.trading",
+        "xUrl": "https://x.com/TradePolyBot",
+        "tags": [
+            "Telegram",
+            "Polymarket",
+            "Copy Trading",
+            "Trading Bot"
+        ],
+        "isPromoted": false,
+        "pricingDetails": "No public price list on the site; deposits start at $1 and the bot runs from Telegram.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Telegram",
+            "Web"
+        ],
+        "features": [
+            "Telegram Trading",
+            "Copy Trading",
+            "Automated Strategies",
+            "Risk Controls",
+            "Safe Wallet"
+        ]
+    },
+    {
+        "id": "virgil",
+        "name": "Virgil",
+        "slug": "virgil",
+        "shortDescription": "Makes Polymarket's public trade record readable, on the web and iPhone.",
+        "description": "Every Polymarket fill is already public but hard to read, and Virgil turns that record into something followable: who bought, how much and at what price, split into whales, traders, your own edge and a live pulse. It covers Polymarket and Kalshi, ships as an iPhone app alongside the web product, and keeps a free tier with a 7-day trial of Virgil PRO.",
+        "category": "Market Intelligence",
+        "url": "https://www.virgilterminal.com/",
+        "xUrl": "https://x.com/virgilmarkets",
+        "tags": [
+            "Polymarket",
+            "Kalshi",
+            "Whale Tracking",
+            "iOS",
+            "Transparency"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free tier; Virgil PRO is 7 days free, then $19.99/mo.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web",
+            "iOS"
+        ],
+        "features": [
+            "Trade Transparency",
+            "Whale Tracking",
+            "Wallet Profiles",
+            "Own-Edge Analytics",
+            "iOS App"
+        ]
+    },
+    {
+        "id": "polytrackers",
+        "name": "PolyTrackers",
+        "slug": "polytrackers",
+        "shortDescription": "Polymarket whale alerts, copy trading and paper trading with virtual funds.",
+        "description": "PolyTrackers follows large Polymarket positions in real time and lets you test a strategy before committing: paper trading runs on $10,000 of virtual funds against live markets, while the paid path copies the wallets you choose with real capital. Anomaly detection, market browsing and an API sit alongside, and the site states plainly that it is not affiliated with Polymarket.",
+        "category": "Market Intelligence",
+        "url": "https://polytrackers.com",
+        "xUrl": "https://x.com/polytrackers",
+        "tags": [
+            "Polymarket",
+            "Whale Tracking",
+            "Copy Trading",
+            "Paper Trading",
+            "API"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free to start with no card; paper trading uses virtual funds. Copy trading and the API are on paid plans.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "Whale Alerts",
+            "Copy Trading",
+            "Paper Trading",
+            "Anomaly Detection",
+            "API"
+        ]
+    },
+    {
+        "id": "pmwallets",
+        "name": "PMWallets",
+        "slug": "pmwallets",
+        "shortDescription": "Polymarket leaderboard and smart-money tracker with a win-rate confidence floor.",
+        "description": "PMWallets ranks Polymarket wallets on what they actually won rather than raw volume, then filters them by activity, realised PnL, maker or taker style, fill size and category. Its win-rate filter uses the lower bound of a 95% interval instead of the headline percentage, so three wins from three does not clear a 60% floor, and breakeven and dust positions are excluded from the count. Signals, a personal feed and a documented API sit alongside the leaderboard.",
+        "category": "Market Intelligence",
+        "url": "https://pmwallets.com",
+        "xUrl": "https://x.com/pmwallets",
+        "tags": [
+            "Polymarket",
+            "Leaderboard",
+            "Smart Money",
+            "Statistics",
+            "API"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Free to start; paid plans are listed on the pricing page.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-11-15",
+        "lastVerified": "2026-12-06",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "Wallet Leaderboard",
+            "Smart-Money Filters",
+            "Win-Rate Confidence Floor",
+            "Signals",
+            "API"
+        ]
     }
 ]
