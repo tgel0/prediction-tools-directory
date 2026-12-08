@@ -4152,6 +4152,7 @@
             "AI Agents"
         ],
         "isPromoted": false,
+        "pricing": "Custom",
         "pricingDetails": "No public price list: an API key is issued from the dashboard, matching calls are hosted by Layer, and order flow stays between the caller and each venue.",
         "access": "Public",
         "status": "active",
@@ -4193,6 +4194,7 @@
             "Simulation"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No public price list: agents register for an API key and trade in simulation with a virtual $SIM wallet.",
         "access": "Public",
         "status": "active",
@@ -4233,6 +4235,7 @@
             "API"
         ],
         "isPromoted": false,
+        "pricing": "Freemium",
         "pricingDetails": "No public price list: the terminal is open to sign up, and the enterprise API is licensed separately.",
         "access": "Public",
         "status": "active",
@@ -4269,6 +4272,7 @@
             "Mobile App"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No platform fee is stated; the pitch is venue pricing rather than a subscription, and the app's points programme is a promotion rather than a product feature.",
         "access": "Public",
         "status": "active",
@@ -4455,6 +4459,7 @@
             "Chrome Extension"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule: markets are free to browse, the extension adds points for participation, and trading terms sit in the site's own market rules.",
         "access": "Public",
         "status": "active",
@@ -4643,6 +4648,10 @@
         "status": "active",
         "addedDate": "2026-11-19",
         "lastVerified": "2026-12-07",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
         "platform": [
             "API"
         ],
@@ -5091,7 +5100,7 @@
         "pricingDetails": "Live pages free. Plus is free for 7 days with a card, then $20/mo for 12 months and $50/mo after; Pro covers heavier use.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket",
@@ -5129,7 +5138,7 @@
         "pricingDetails": "Free browser extension; no account or payment is required to install it.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5162,10 +5171,11 @@
             "Trading Bot"
         ],
         "isPromoted": false,
+        "pricing": "Custom",
         "pricingDetails": "No public price list on the site; deposits start at $1 and the bot runs from Telegram.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5203,7 +5213,7 @@
         "pricingDetails": "Free tier; Virgil PRO is 7 days free, then $19.99/mo.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket",
@@ -5242,7 +5252,7 @@
         "pricingDetails": "Free to start with no card; paper trading uses virtual funds. Copy trading and the API are on paid plans.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5280,7 +5290,7 @@
         "pricingDetails": "Free to start; paid plans are listed on the pricing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5318,7 +5328,7 @@
         "pricingDetails": "Free tier; paid plans from $29/mo to $199/mo, with a free 24-hour trial of the top tier.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Kalshi",
@@ -5353,10 +5363,11 @@
             "Terminal"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule on the site; the terminal is self-custodial and signs up with an email or a wallet.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Liquary"
@@ -5393,7 +5404,7 @@
         "pricingDetails": "Free tier; paid plans sit in the $10-20/mo range.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Kalshi",
@@ -5431,7 +5442,7 @@
         "pricingDetails": "Free: one priced winner a day and the weekly NFL pick'em. The API, MCP connector and full slate are paid.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "platform": [
             "Web",
@@ -5466,7 +5477,7 @@
         "pricingDetails": "Free tier without a card; PRO from 120 RUB per day.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Kalshi",
@@ -5503,7 +5514,7 @@
         "pricingDetails": "Free for everyone through the end of 2026, no card required.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket",
@@ -5542,7 +5553,7 @@
         "pricingDetails": "Free to use; the site publishes no paid tier.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket",
@@ -5581,7 +5592,7 @@
         "pricingDetails": "Zero commission on trades, as stated on the site; standard market pricing applies.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "MagicMarkets"
@@ -5613,10 +5624,11 @@
             "WebSocket"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule on the site.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Inflection"
@@ -5649,10 +5661,11 @@
             "Predictions"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule on the landing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "MNX"
@@ -5685,10 +5698,11 @@
             "USDC"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule on the site.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5724,7 +5738,7 @@
         "pricingDetails": "From $1.48 a day; a live demo is available before signing up.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Kalshi",
@@ -5761,7 +5775,7 @@
         "pricingDetails": "Alpha access open; paid tiers are not published on the landing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5798,7 +5812,7 @@
         "pricingDetails": "Free app on iOS and Android; paid tiers are not listed on the landing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5832,10 +5846,11 @@
             "Automation"
         ],
         "isPromoted": false,
+        "pricing": "Custom",
         "pricingDetails": "No published price list on the landing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5871,7 +5886,7 @@
         "pricingDetails": "Free to start; paid tiers are not listed on the landing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Polymarket"
@@ -5903,10 +5918,11 @@
             "Brands"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule on the site.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Spend Market"
@@ -5937,10 +5953,11 @@
             "Settlement"
         ],
         "isPromoted": false,
+        "pricing": "Free",
         "pricingDetails": "No published fee schedule on the landing page.",
         "access": "Public",
         "status": "active",
-        "addedDate": "2026-11-15",
+        "addedDate": "2026-12-07",
         "lastVerified": "2026-12-06",
         "supportedMarkets": [
             "Overtime"
