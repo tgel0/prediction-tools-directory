@@ -1642,37 +1642,39 @@
         "id": "polycool",
         "name": "PolyCool",
         "slug": "polycool",
-        "shortDescription": "Copy Top Polymarket Traders in One Tap.",
-        "description": "The mobile app to copy top Polymarket traders. Insider signals, smart feed, and one-tap trading.",
+        "shortDescription": "Trade Polymarket from Android or Telegram, with one-tap copy of live smart money.",
+        "description": "Polycool trades Polymarket from a phone or from inside Telegram: a non-custodial wallet is created in the app, markets are traded directly, and live smart-money activity can be mirrored automatically. It carries Polymarket's certified-partner badge, ships on Android and Telegram, and is currently in free beta.",
         "category": "AI Agents & Bots",
-        "url": "https://polycool.live",
+        "url": "https://polycoolapp.com/",
         "xUrl": "https://x.com/PolycoolApp",
         "tags": [
-            "Wallet Tracking",
-            "Insiders",
             "Copy Trading",
-            "Mobile"
+            "Polymarket",
+            "Mobile",
+            "Telegram",
+            "Smart Money"
         ],
         "isPromoted": false,
         "pricing": "Free",
-        "pricingDetails": "Free to use. One-tap copy trading mobile app.",
+        "pricingDetails": "Free while in beta.",
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-08",
         "supportedMarkets": [
             "Polymarket"
         ],
         "platform": [
             "Web",
-            "Mobile"
+            "Android",
+            "Telegram"
         ],
         "features": [
             "Copy Trading",
-            "One-tap Trading",
-            "Insider Signals",
-            "Smart Feed",
-            "Mobile App"
+            "Live Smart-Money",
+            "Non-Custodial Wallet",
+            "Polymarket Markets",
+            "Telegram Access"
         ]
     },
     {
