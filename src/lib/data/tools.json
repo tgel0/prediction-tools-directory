@@ -22,7 +22,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-01",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "blockchain": [
             "Polygon"
         ],
@@ -82,7 +82,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-01",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Kalshi"
         ],
@@ -200,7 +200,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "blockchain": [
             "Blast L2",
             "BNB Chain"
@@ -238,7 +238,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-01",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "blockchain": [
             "Base"
         ],
@@ -1091,7 +1091,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-01",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Manifold"
         ],
@@ -1401,7 +1401,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1512,7 +1512,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1584,7 +1584,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-03",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1620,7 +1620,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-15",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket",
             "Pascal.trade"
@@ -1660,7 +1660,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1733,7 +1733,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1772,7 +1772,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -1811,7 +1811,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -1847,7 +1847,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -1921,7 +1921,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-25",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -1956,7 +1956,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -2027,7 +2027,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-25",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
@@ -2066,7 +2066,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-03-20",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2100,7 +2100,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-04-01",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "blockchain": [
             "Polygon"
         ],
@@ -2175,7 +2175,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-04-01",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2245,7 +2245,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-04-01",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2281,7 +2281,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-04-01",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2315,7 +2315,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-04-01",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "blockchain": [
             "BNB Chain"
         ],
@@ -2354,7 +2354,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-06-01",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Kalshi",
             "Polymarket"
@@ -2435,7 +2435,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-06-25",
-        "lastVerified": "2026-12-04",
+        "lastVerified": "2026-12-09",
         "blockchain": [
             "Sui"
         ],
@@ -3434,7 +3434,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-10-04",
-        "lastVerified": "2026-12-08",
+        "lastVerified": "2026-12-09",
         "supportedMarkets": [
             "Hyperliquid HIP-4"
         ],
