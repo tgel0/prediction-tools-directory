@@ -6,7 +6,7 @@
   // LAST_UPDATED together, re-check every source below, and update BEST_OF_NEXT_EDITION.
   // Every link label reads the same constants, so no other page can drift behind this one.
   const EDITION = BEST_OF_EDITION;
-  const LAST_UPDATED = '2026-11-03';
+  const LAST_UPDATED = '2026-12-11';
   const NEXT_EDITION = BEST_OF_NEXT_EDITION;
 
   type Source = {
@@ -26,15 +26,15 @@
       short: 'Kalshi fee schedule',
       label: 'Kalshi — Fee schedule (live page)',
       url: 'https://kalshi.com/fee-schedule',
-      date: '2026-11-03',
-      note: 'Standard taker multiplier 1, fee range $0.07–$1.75 per 100 contracts. Page listed "no upcoming fee changes scheduled" when read.'
+      date: '2026-12-11',
+      note: 'Standard taker multiplier 1, fee range $0.07–$1.75 per 100 contracts. Page listed "no upcoming fee changes scheduled" when read. Its non-standard table lists 160 series with maker fees or a different multiplier.'
     },
     {
       id: 'kalshi-fee-pdf',
       short: 'Kalshi fee PDF',
       label: 'Kalshi — Fee Schedule (PDF)',
       url: 'https://kalshi.com/docs/kalshi-fee-schedule.pdf',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'Document states "Last updated and effective: July 7, 2026".'
     },
     {
@@ -42,29 +42,29 @@
       short: 'Kalshi API docs',
       label: 'Kalshi — API documentation (REST, WebSocket, FIX)',
       url: 'https://docs.kalshi.com/',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'kalshi-intl',
       short: 'Kalshi international',
       label: 'Kalshi Help Center — Can I trade on Kalshi from outside the United States?',
       url: 'https://help.kalshi.com/en/articles/14026044-can-i-trade-on-kalshi-from-outside-the-united-states',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'kalshi-member-agreement',
       short: 'Kalshi Member Agreement',
       label: 'Kalshi — Member Agreement (restricted jurisdictions)',
       url: 'https://kalshi.com/docs/kalshi-member-agreement.pdf',
-      date: '2026-11-03',
-      note: 'Version dated 2026-10-01. The restricted list is Section VI and runs to 55 jurisdictions this version; it changes between versions, so check the version date on the PDF.'
+      date: '2026-12-11',
+      note: 'Version dated 2026-10-01. The restricted list is Section VI and runs to 58 jurisdictions in this version — Germany is not among them — so the list has to be counted from the PDF, not assumed from the previous edition.'
     },
     {
       id: 'kalshi-lip',
       short: 'Kalshi liquidity programme',
       label: 'Kalshi Help Center — Liquidity Incentive Program',
       url: 'https://help.kalshi.com/en/articles/13823851-liquidity-incentive-program',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'Program end date 2027-01-01. US members only — international users are ineligible for rewards.'
     },
     {
@@ -73,74 +73,75 @@
       label: 'CoinDesk — "Kalshi off-limits in multiple states"',
       url: 'https://www.coindesk.com/news-analysis/2026/08/21/kalshi-off-limits-in-multiple-states-as-prediction-markets-cftc-team-up-for-battle',
       date: '2026-10-21',
-      note: 'Article published 2026-08-22. The publisher now blocks automated re-reads, so this is the last date it was read.'
+      note: 'Article published 2026-08-22. The publisher meters automated re-reads: the page loads the lede and then a paywall counter, so this is the last date it was read in full.'
     },
     {
       id: 'pm-fees',
       short: 'Polymarket fees',
       label: 'Polymarket Documentation — Fees (category table)',
       url: 'https://docs.polymarket.com/trading/fees',
-      date: '2026-11-03'
+      date: '2026-12-11',
+      note: 'Flat rates per category: 0.05 for sports, finance, tech, election politics, combos and other, 0.01 for the rest, 0 for geopolitics. The table carries no effective date of its own; these rates replaced the 0.04–0.07 range the previous edition quoted.'
     },
     {
       id: 'pm-geo',
       short: 'Polymarket geoblocks',
       label: 'Polymarket Documentation — Geographic Restrictions',
       url: 'https://docs.polymarket.com/api-reference/geoblock',
-      date: '2026-11-03',
-      note: 'Three tiers: full block, close-only on frontend and API, close-only on the frontend. More than forty jurisdictions sit in the first two.'
+      date: '2026-12-11',
+      note: 'Three tiers: full block, close-only on frontend and API, close-only on the frontend. Seven OFAC jurisdictions sit in the first and 39 in the second; the frontend-only list is Ireland, Japan, Malta (sports only), the Netherlands and South Korea.'
     },
     {
       id: 'pm-rebates',
       short: 'Polymarket maker rebates',
       label: 'Polymarket Documentation — Maker Rebates Program',
       url: 'https://docs.polymarket.com/programs/maker-rebates',
-      date: '2026-11-03',
-      note: 'Rebates paid daily in pUSD, funded by taker fees; category shares run 15% (sports) to 25% (most others), 20% on crypto and none on combos.'
+      date: '2026-12-11',
+      note: 'Rebates paid daily in pUSD, funded by taker fees. Tiers are volume-based now: nothing below $200,000 of 30-day maker weighted volume, then 3%, 7%, 10% and 15% of the taker fees your fills generated. Combos and zero-fee markets earn none.'
     },
     {
       id: 'pm-api',
       short: 'Polymarket API docs',
       label: 'Polymarket Documentation — APIs, SDKs and tools',
       url: 'https://docs.polymarket.com/',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'pm-markets',
       short: 'Polymarket markets',
       label: 'Polymarket — live markets',
       url: 'https://polymarket.com/markets',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'pm-us-fees',
       short: 'Polymarket US fee schedule',
       label: 'Polymarket US Documentation — Fee Schedule',
       url: 'https://docs.polymarket.us/fees',
-      date: '2026-11-03',
-      note: 'Taker coefficient 0.0695 (Table Tennis 0.10), maker rebate tiers from $10m of prior-month maker volume, weekly taker rebates. Combo curve coefficient raised from 0.06 to 0.085 at 10pm ET on 2026-10-28.'
+      date: '2026-12-11',
+      note: 'Schedule effective 2026-11-25. Taker coefficient is tiered by 30-day volume — 0.11 below $10,000, 0.10, 0.09, 0.0695 at $250,000+ — and API traders pay a flat 0.0695 with a 70% rebate through 2026-12-31. The combo curve is back at 0.06 and gains a 0.60 × p⁸ term at 1:00 PM ET on 2026-12-11. Taker rebates are paid daily, 3% to 30%.'
     },
     {
       id: 'pm-us-docs',
       short: 'Polymarket US docs',
       label: 'Polymarket US Documentation',
       url: 'https://docs.polymarket.us/',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'rh-fees',
       short: 'Robinhood event contracts overview',
       label: 'Robinhood Help Center — Event contracts overview',
       url: 'https://robinhood.com/us/en/support/articles/event-contracts-overview/',
-      date: '2026-11-03',
-      note: 'Probability-weighted commission from 2026-06-01; Maryland, Michigan and Nevada residents cannot trade sports contracts. Eligibility and state restrictions on the same page.'
+      date: '2026-12-11',
+      note: 'Probability-weighted commission from 2026-06-01. Maryland, Michigan and Nevada residents cannot trade sports contracts; Ohio and Louisiana cannot open new sports contracts; Utah cannot open new contracts in sports, culture, elections or politics. Eligibility and state restrictions on the same page.'
     },
     {
       id: 'rh-trading',
       short: 'Robinhood trading event contracts',
       label: 'Robinhood Help Center — Trading event contracts',
       url: 'https://robinhood.com/us/en/support/articles/trading-event-contracts/',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'States prediction markets are mobile-app only, view-only on web, and not available in Robinhood Legend.'
     },
     {
@@ -148,29 +149,29 @@
       short: 'Robinhood event contract mechanics',
       label: 'Robinhood Help Center — How event contracts work',
       url: 'https://robinhood.com/us/en/support/articles/how-event-contracts-work/',
-      date: '2026-11-03',
-      note: 'Disclosures name KalshiEX, ForecastEX, Rothera and NADEX. The event-contracts overview on the same site also names Crypto.com Derivatives North America, so the two pages do not list the same partners.'
+      date: '2026-12-11',
+      note: 'Disclosures on this page and on the event-contracts overview now name the same four venues — KalshiEX, ForecastEX, Rothera and Crypto.com Derivatives North America. NADEX has dropped off both pages since the last edition.'
     },
     {
       id: 'rh-launch',
       short: 'Robinhood prediction markets launch',
       label: 'Robinhood Newsroom — Robinhood Launches Prediction Markets Hub (2025-03-17)',
       url: 'https://robinhood.com/us/en/newsroom/robinhood-prediction-markets-hub',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'rh-football',
       short: 'Robinhood football launch',
       label: 'Robinhood Newsroom — Pro and College Football Prediction Markets (2025-08-19)',
       url: 'https://robinhood.com/newsroom/pro-and-college-football-prediction-markets',
-      date: '2026-11-03'
+      date: '2026-12-11'
     },
     {
       id: 'rh-cryptocom',
       short: 'Robinhood / Crypto.com routing',
       label: 'Robinhood Newsroom — Teams Up With Crypto.com and OG.com (2026-09-08)',
       url: 'https://robinhood.com/us/en/newsroom/robinhood-cryptocom/',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'Football contracts routed to OG.com from 2026-09-08; Rothera routing began in June 2026.'
     },
     {
@@ -178,7 +179,7 @@
       short: 'Robinhood Legend market data',
       label: 'Robinhood Help Center — Market data sources for Robinhood Legend',
       url: 'https://robinhood.com/us/en/support/articles/market-data-sources-for-robinhood-legend/',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'States event contract positions do not appear in Legend.'
     },
     {
@@ -186,7 +187,7 @@
       short: 'Robinhood developer docs',
       label: 'Robinhood — Developer documentation (Crypto Trading API)',
       url: 'https://docs.robinhood.com/',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'Covers the Robinhood Crypto Trading API only. No event-contract section.'
     },
     {
@@ -194,7 +195,7 @@
       short: 'Robinhood prediction markets library',
       label: 'Robinhood Learn — Prediction markets explained',
       url: 'https://robinhood.com/us/en/learn/prediction-markets/',
-      date: '2026-11-03',
+      date: '2026-12-11',
       note: 'Its category guides (sports, politics, economics, climate, entertainment, technology, education, crypto) are the basis for the market-types column.'
     }
   ];
@@ -243,7 +244,7 @@
       markets: 'Elections and midterms, politics, sports, culture, crypto, commodities, climate, economics, finance, tech and science, mentions.',
       marketSources: ['kalshi-fees'],
       eligibility:
-        'US residents, plus the countries its Member Agreement still allows — the restricted list is Section VI of that document, not the marketing site, and runs to 55 jurisdictions in the current version, the UK, France, Germany, Italy and Australia among them. Sports contracts are blocked in several US states where regulators have won court orders.',
+        'US residents, plus the countries its Member Agreement still allows — the restricted list is Section VI of that document, not the marketing site, and runs to 58 jurisdictions in the current version, the UK, France, Italy, Poland and Australia among them. Sports contracts are blocked in several US states where regulators have won court orders.',
       eligibilitySources: ['kalshi-intl', 'kalshi-member-agreement', 'coindesk-states'],
       liquidity:
         'Runs a Liquidity Incentive Program — US members only, and dated to end 2027-01-01 — and keeps maker fees at zero on most of the book, a signal it is buying depth rather than charging for it.',
@@ -260,17 +261,17 @@
       product: 'International, on-chain venue',
       accent: 'neon-green',
       bestFor: 'Traders outside the US who want self-custody, crypto rails and politics or geopolitics markets.',
-      fees: '0.04–0.07 × shares × p × (1 − p) — $1.00 per 100 at 50¢ in politics, $1.75 in crypto',
+      fees: '0.01 or 0.05 × shares × p × (1 − p) by category — $0.25 per 100 at 50¢ in most categories, $1.25 in sports, finance, tech and election politics, nothing in geopolitics',
       feeNote:
-        'Makers are never charged. Geopolitics and world-events markets are fee-free, and there are no Polymarket fees to deposit or withdraw USDC.',
+        'Makers are never charged. Geopolitics markets are fee-free, every combo pays the 0.05 combo rate whatever its legs, and there are no Polymarket fees to deposit or withdraw USDC.',
       feeSources: ['pm-fees'],
-      markets: 'Politics, geopolitics, sports, crypto, economics, finance, culture, tech, weather.',
+      markets: 'Politics, geopolitics, sports, esports, crypto, economics, finance, culture, tech, weather, mentions and combos.',
       marketSources: ['pm-fees', 'pm-markets'],
       eligibility:
-        'Outside the US, and only in the jurisdictions its geoblock still serves. More than forty are close-only or fully blocked — the UK, France, Germany, Italy, Poland, Belgium, Australia, Brazil and Singapore among them — and Ireland, Japan, the Netherlands and South Korea are close-only on the frontend while the API stays open. An email address or a wallet is enough to open an account.',
+        'Outside the US, and only in the jurisdictions its geoblock still serves. Seven OFAC-listed places and 39 countries are blocked or close-only on both frontend and API — the UK, France, Italy, Poland, Belgium, Australia, Brazil and Singapore among them — and Ireland, Japan, Malta (sports only), the Netherlands and South Korea are close-only on the frontend while the API stays open. An email address or a wallet is enough to open an account.',
       eligibilitySources: ['pm-geo'],
       liquidity:
-        'Taker fees fund a maker rebate paid daily in pUSD — 25% of the fee in most categories, 20% in crypto, 15% in sports and nothing on combos — and takers earn a tiered rebate of 3% to 50% by 30-day weighted volume.',
+        'Taker fees fund a maker rebate paid daily in pUSD, but it is now tiered by volume: nothing below $200,000 of 30-day maker weighted volume, rising to 15% of the fees your fills generated at $10m and above. Takers earn their own daily rebate — 10% at $200,000 of weighted volume, up to 60% at $75m.',
       liquiditySources: ['pm-rebates'],
       api: 'Yes. Documented CLOB API with SDKs; the same docs cover market data and order placement.',
       apiSources: ['pm-api'],
@@ -284,21 +285,21 @@
       product: 'CFTC-regulated US venue',
       accent: 'neon-green',
       bestFor: 'US traders who want Polymarket-style markets in USD with KYC and no wallet.',
-      fees: '0.0695 × contracts × p × (1 − p) — $1.74 per 100 at 50¢; table tennis 0.10; a 50¢ combo costs $2.00',
+      fees: 'Θ × contracts × p × (1 − p), Θ 0.11 below $10,000 of 30-day taker volume, then 0.10, 0.09 and 0.0695 at $250,000 — $2.75 per 100 at 50¢ for a small app account, $1.74 at the top tier; API traders flat 0.0695 with a 70% rebate',
       feeNote:
-        'Combos take a second curve that adds 0.085 × (1 − p)⁴ to the same expression, raised from 0.06 on 2026-10-28. Maker rebate runs from −0.0035 to −0.0104 by volume tier and is applied at the trade, but the bottom tier — under $10m of prior-month maker volume — pays nothing. Taker rebates are paid weekly by tier.',
+        'Combos take a second curve that adds 0.06 × (1 − p)⁴ to the same expression, and from 1:00 PM ET on 2026-12-11 a 0.60 × p⁸ term on top of that — $1.92 becoming $1.98 for a 50¢ 100-lot, $0.63 becoming $2.95 at 90¢. Maker rebate runs from −0.0035 to −0.0104 by tier and is applied at the trade, but the bottom tier — under $10m of prior-month maker volume — pays nothing. Taker rebates are paid daily, 3% to 30% by volume.',
       feeSources: ['pm-us-fees'],
       markets: 'Sports including table tennis, crypto, politics and economics — the categories its own fee schedule prices.',
       marketSources: ['pm-us-fees'],
       eligibility: 'US residents, with identity verification and a USD account.',
       eligibilitySources: ['pm-us-docs', 'pm-us-fees'],
       liquidity:
-        'Pays makers a tiered rebate and takers a weekly rebate, both scaled to the previous month’s volume; combo fills earn no maker rebate at all.',
+        'Pays makers a tiered rebate of up to about 15% and takers a daily rebate of 3% to 30%, both scaled to the previous month’s volume; combo fills earn no maker rebate. API takers get 70% of their fee back through 2026-12-31, which is the cheapest route on the venue while it runs.',
       liquiditySources: ['pm-us-fees'],
       api: 'Yes, but separate from the international docs — Polymarket US publishes its own documentation site.',
       apiSources: ['pm-us-docs'],
       watchOut:
-        'The fee schedule was rewritten on 2026-10-19 and the combo curve rose again on 2026-10-28, so any comparison written before those dates quotes numbers that no longer apply.'
+        'The schedule was rewritten effective 2026-11-25, with a combo term arriving at 1:00 PM ET on 2026-12-11. A fee comparison written before those dates quotes numbers, and tiers, that no longer apply.'
     },
     {
       slug: 'robinhood',
@@ -315,10 +316,10 @@
       markets: 'Sports and football, politics and elections, economics and financial data, crypto, climate and weather, commodities, entertainment, technology and education, plus custom combos of up to 10 legs on football and basketball.',
       marketSources: ['rh-learn', 'rh-fees'],
       eligibility:
-        'US residents 18+, with an individual brokerage account plus a separately approved derivatives account. Maryland, Michigan and Nevada residents cannot trade sports contracts.',
+        'US residents 18+, with an individual brokerage account plus a separately approved derivatives account. Maryland, Michigan and Nevada residents cannot trade sports contracts; Ohio and Louisiana residents cannot open new ones; Utah residents cannot open new contracts in sports, culture, elections or politics.',
       eligibilitySources: ['rh-fees'],
       liquidity:
-        'Routes orders to KalshiEX, ForecastEX, Rothera and NADEX — and, for a selection of football contracts since 2026-09-08, to Crypto.com’s Derivatives North America, which trades as OG.com — instead of running a book. 13.6 billion contracts traded on Robinhood in Q2 2026.',
+        'Routes orders to KalshiEX, ForecastEX and Rothera — and, for a selection of football contracts since 2026-09-08, to Crypto.com’s Derivatives North America, which trades as OG.com — instead of running a book. 13.6 billion contracts traded on Robinhood in Q2 2026.',
       liquiditySources: ['rh-how', 'rh-cryptocom'],
       api: 'No. There is no published event-contract API, and trading is mobile-app only — view-only on web, absent from Legend.',
       apiSources: ['rh-trading', 'rh-legend', 'rh-docs'],
@@ -430,34 +431,40 @@
     </h2>
     <div class="border-l-2 border-neon-green pl-5 space-y-3 font-mono text-sm text-gray-300 leading-relaxed">
       <p>
-        Polymarket US made combos dearer. The coefficient on the second term of its combo curve went
-        from 0.06 to 0.085 at 10pm ET on 2026-10-28, so a 100-contract combo at 50¢ now costs $2.00
-        rather than $1.92, and a 10¢ combo $1.18 rather than $1.02. The standard 0.0695 taker
-        coefficient did not move
+        Polymarket rewrote its fee table, and the range is gone. Every category now carries one flat
+        rate: 0.05 for sports, finance, tech, election politics, combos and anything unclassified,
+        0.01 for economics, culture, weather, mentions, other crypto and non-election politics, and
+        nothing at all on geopolitics. A 100-contract politics trade at 50¢ that cost $1.00 in
+        October now costs $0.25, and the same trade in crypto fell from $1.75 to $0.25 — only the
+        five- and fifteen-minute bitcoin markets keep the 0.05 rate at $1.25. Its maker rebate moved
+        with it: instead of a 15–25% share of the fee by category, it is now nothing below $200,000 of
+        30-day maker volume and 3%, 7%, 10% or 15% above it, while taker rebates run from 10% to 60%
+        <a href={src['pm-fees'].url} target="_blank" rel="noopener noreferrer"
+          class="text-neon-green underline decoration-dotted underline-offset-2">(Polymarket, {src['pm-fees'].date})</a>.
+      </p>
+      <p>
+        Polymarket US went the other way for small accounts. The flat 0.0695 coefficient became a
+        tier: an app or web trader under $10,000 of 30-day volume now pays 0.11, which is $2.75 per
+        100 at 50¢ rather than $1.74, and only accounts above $250,000 reach 0.0695. API traders keep
+        the flat 0.0695 and get 70% of it rebated through 2026-12-31. Combos came back down — the
+        October curve of 0.085 is 0.06 again, $1.92 rather than $2.00 — and then get dearer at the
+        extremes from 1:00 PM ET today, when a 0.60 × p⁸ term joins the formula: $1.98 at 50¢, $2.95
+        at 90¢
         <a href={src['pm-us-fees'].url} target="_blank" rel="noopener noreferrer"
           class="text-neon-green underline decoration-dotted underline-offset-2">(Polymarket US, {src['pm-us-fees'].date})</a>.
-        Its maker rebate is tiered as well: a maker under $10m of prior-month volume now gets nothing
-        back, where every maker used to receive a flat rebate.
       </p>
       <p>
-        Robinhood closed Michigan. Maryland, Michigan and Nevada residents cannot trade sports
-        contracts at all — Michigan had been close-only since September
+        Robinhood added three states to its no-new-contracts list: Ohio and Louisiana for sports,
+        Utah for sports, culture, elections and politics, alongside the existing Maryland, Michigan
+        and Nevada sports block. Its partner disclosures now name four venues — KalshiEX,
+        ForecastEX, Rothera and Crypto.com Derivatives North America — and no longer NADEX
         <a href={src['rh-fees'].url} target="_blank" rel="noopener noreferrer"
           class="text-neon-green underline decoration-dotted underline-offset-2">(Robinhood, {src['rh-fees'].date})</a>.
-        Polymarket's geoblock page now sorts jurisdictions into three tiers — full block, close-only
-        on frontend and API, and close-only on the frontend — with more than forty in the first two
-        <a href={src['pm-geo'].url} target="_blank" rel="noopener noreferrer"
-          class="text-neon-green underline decoration-dotted underline-offset-2">(Polymarket, {src['pm-geo'].date})</a>.
-      </p>
-      <p>
-        Kalshi held still on price: the schedule listed no upcoming changes, the standard taker
-        multiplier is still 1, and the fee PDF is still the 2026-07-07 version
-        <a href={src['kalshi-fees'].url} target="_blank" rel="noopener noreferrer"
-          class="text-neon-green underline decoration-dotted underline-offset-2">(Kalshi, {src['kalshi-fees'].date})</a>.
-        Its Member Agreement names 55 restricted jurisdictions, India among them
+        Kalshi held still on price: no upcoming changes, the multiplier is still 1, and the fee PDF
+        is still the 2026-07-07 version. One correction from us, though — its Member Agreement names
+        58 restricted jurisdictions, not 55, and Germany is not among them
         <a href={src['kalshi-member-agreement'].url} target="_blank" rel="noopener noreferrer"
-          class="text-neon-green underline decoration-dotted underline-offset-2">(Kalshi, {src['kalshi-member-agreement'].date})</a>,
-        and the Liquidity Incentive Program is US-only and dated to end 2027-01-01.
+          class="text-neon-green underline decoration-dotted underline-offset-2">(Kalshi, {src['kalshi-member-agreement'].date})</a>.
       </p>
     </div>
   </section>
@@ -597,8 +604,9 @@
       <div class="border border-terminal-slate bg-terminal-black p-4">
         <div class="text-neon-green uppercase tracking-wider mb-2">Same trade, four venues</div>
         <p class="text-gray-400 leading-relaxed">
-          100 contracts at 50¢: Kalshi $1.75, Polymarket US $1.74, Polymarket International $1.00 in
-          politics and $1.75 in crypto, Robinhood $1.00 before exchange fees.
+          100 contracts at 50¢: Kalshi $1.75, Polymarket US $2.75 at the retail tier and $1.74 at the
+          top one, Polymarket International $0.25 in most categories and $1.25 in sports or election
+          politics, Robinhood $1.00 before exchange fees.
         </p>
       </div>
       <div class="border border-terminal-slate bg-terminal-black p-4">
