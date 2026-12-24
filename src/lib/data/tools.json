@@ -7873,5 +7873,58 @@
       "Fixed vs. Trailing Drawdown Calculator",
       "Two-Stage Prop Challenge Simulator"
     ]
+  },
+  {
+    "id": "edgeforager",
+    "name": "EdgeForager",
+    "slug": "edgeforager",
+    "shortDescription": "Open-source local desktop tool that monitors Polymarket and Kalshi every 10 minutes for price moves and liquidity.",
+    "description": "EdgeForager is a free, open-source (Apache-2.0) Rust tool for self-hosted market research across Polymarket, Kalshi, stocks, ETFs, commodities, and crypto. Its prediction-market starter watch scans politics, elections, AI, and economic contracts every 10 minutes without model calls, flagging >15% relative moves (10¢–90¢, with at least $100 at the best YES and NO asks) in a local desktop dashboard with related headlines or venue rules and optional Telegram alerts on Linux. Research-only: no wallet, no signing keys, and no trade execution.",
+    "category": "Data & Analytics",
+    "url": "https://github.com/weijianzhg/edgeforager",
+    "xUrl": "https://x.com/Weijian",
+    "xHandle": "@Weijian",
+    "websiteName": "EdgeForager",
+    "tags": [
+      "Polymarket",
+      "Kalshi",
+      "Price Alerts",
+      "Liquidity",
+      "Open Source"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free and open source (Apache-2.0). The 10-minute prediction-market watch makes no model calls; desktop setup uses OpenClaw for an initial ticker analysis, which can run on a free local model or a paid hosted provider if chosen.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-24",
+    "lastVerified": "2026-12-24",
+    "apiAccess": "None; local Rust desktop dashboard and Linux Telegram alerts polling public Polymarket and Kalshi market data.",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "platform": [
+      "Desktop",
+      "Telegram"
+    ],
+    "features": [
+      "10-minute Polymarket and Kalshi price-move watch without model calls",
+      "Top-of-book YES/NO liquidity display ($100+ threshold)",
+      "Related news headlines and venue contract rules",
+      "Prebuilt installers for Linux, macOS, and Windows",
+      "Optional scheduled scans and Telegram alerts on Linux (OpenClaw + NVIDIA OpenShell)",
+      "Research-only with no wallet or order execution"
+    ],
+    "links": [
+      {
+        "label": "Homepage",
+        "url": "https://tunedtensor.com/edgeforager"
+      },
+      {
+        "label": "v0.3.0 Release",
+        "url": "https://github.com/weijianzhg/edgeforager/releases/tag/v0.3.0"
+      }
+    ]
   }
 ]
