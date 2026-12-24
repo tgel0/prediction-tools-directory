@@ -7794,11 +7794,11 @@
     "name": "ProbCall",
     "slug": "probcall",
     "shortDescription": "Free CALL/SKIP alerts for Polymarket BTC 5-minute Up/Down, on Telegram and TradingView.",
-    "description": "ProbCall posts free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets through a Telegram channel and a free TradingView indicator. Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on a public record at probcall.com/record. Informational only, not financial advice.",
+    "description": "ProbCall posts free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets through a Telegram channel and a free TradingView indicator. Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on a public record at probcall.com/record. It also offers a paid local desktop Trading Bot for Windows, macOS, and Linux. Informational only, not financial advice.",
     "category": "News & Signals",
     "url": "https://probcall.com/",
-    "xUrl": "https://x.com/ProbCall",
-    "xHandle": "@ProbCall",
+    "xUrl": "https://x.com/Probcall",
+    "xHandle": "@Probcall",
     "websiteName": "ProbCall",
     "tags": [
       "Alerts",
@@ -7808,8 +7808,8 @@
       "TradingView"
     ],
     "isPromoted": false,
-    "pricing": "Free",
-    "pricingDetails": "Free: the Telegram alert channel and the TradingView indicator cost nothing.",
+    "pricing": "Freemium",
+    "pricingDetails": "Freemium: the Telegram alerts channel is free, along with an optional free TradingView indicator and the public track record. A paid local desktop Trading Bot is available with a 7-day free trial, then €99/mo or €990/yr (VAT incl.).",
     "access": "Public",
     "status": "active",
     "addedDate": "2026-12-23",
@@ -7819,13 +7819,15 @@
     ],
     "platform": [
       "Web",
-      "Telegram"
+      "Telegram",
+      "Desktop"
     ],
     "features": [
       "Telegram CALL or SKIP alerts",
       "TradingView indicator",
       "WIN, LOSS or NO FILL follow-up per CALL",
-      "Public record of every call"
+      "Public record of every call",
+      "Optional paid desktop Trading Bot"
     ],
     "links": [
       {
