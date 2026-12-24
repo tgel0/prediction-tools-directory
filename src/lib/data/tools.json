@@ -7835,5 +7835,43 @@
         "url": "https://probcall.com/record"
       }
     ]
+  },
+  {
+    "id": "polyprop-calculators",
+    "name": "PolyProp Calculators",
+    "slug": "polyprop-calculators",
+    "shortDescription": "Seven free calculators for prediction markets: pricing, exits after fees, EV, sizing, odds, drawdown, prop challenges.",
+    "description": "PolyProp Calculators is a suite of seven free, client-side web calculators for prediction market and simulated prop trading math: contract price and break-even probability, early-exit profit after fees, expected value, position sizing, odds conversion (percentage, decimal, American), fixed vs. trailing drawdown, and a two-stage prop challenge simulator. All calculations run locally in the browser with no login or wallet required, alongside educational guides from the PolyProp waitlist site.",
+    "category": "Data & Analytics",
+    "url": "https://polyprop.app/tools",
+    "xUrl": "https://x.com/PolyPropApp",
+    "xHandle": "@PolyPropApp",
+    "websiteName": "PolyProp",
+    "tags": [
+      "Calculators",
+      "Probability",
+      "Risk Management",
+      "Prop Trading"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "All seven calculators and guides on polyprop.app/tools are free to use in-browser with no login or wallet. The parent PolyProp simulated prop-firm challenge is on a pre-launch waitlist with proposed $79-$849 one-time entry fees.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-24",
+    "lastVerified": "2026-12-24",
+    "apiAccess": "None; all seven calculators run client-side in the browser.",
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Contract Price Calculator",
+      "Early-Exit Profit Calculator",
+      "Expected Value Calculator",
+      "Position Size Calculator",
+      "Odds Converter",
+      "Fixed vs. Trailing Drawdown Calculator",
+      "Two-Stage Prop Challenge Simulator"
+    ]
   }
 ]
