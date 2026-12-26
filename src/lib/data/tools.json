@@ -7978,5 +7978,40 @@
         "url": "https://github.com/tibo-official/polyedge-audit/releases/tag/v0.2.0"
       }
     ]
+  },
+  {
+    "id": "wherewhalesbet",
+    "name": "WhereWhalesBet",
+    "slug": "wherewhalesbet",
+    "shortDescription": "Read-only whale trades, leaderboards and consensus across Kalshi, Polymarket, Manifold, Limitless and PredictIt.",
+    "description": "WhereWhalesBet is a read-only prediction market analytics platform (web, iOS, and REST API) that aggregates public whale trades, top-trader leaderboards, open positions, position changes, trader consensus, and cross-venue price comparisons. It tracks trader-level positions and large trades on Kalshi, Polymarket, Manifold, and Limitless, plus prices and movers on PredictIt and Polymarket US. Paid plans also include live crypto candlestick charts (BTC, ETH, SOL, XRP, DOGE, BNB) paired with related Kalshi and Polymarket markets, 24-hour What's Hot / What's Not feeds, and ESPN-sourced sportsbook odds views.",
+    "category": "Data & Analytics",
+    "url": "https://wherewhalesbet.com",
+    "xUrl": "https://x.com/WhereWhalesBet",
+    "xHandle": "@WhereWhalesBet",
+    "websiteName": "WhereWhalesBet",
+    "tags": ["Kalshi", "Polymarket", "Whale Tracking", "Leaderboards", "Cross-Venue"],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Limited public preview (homepage live preview, Top 20 whale bets, and sportsbook odds board) and free iOS app download. Full dashboards require a 3-day free trial (card required): Pro $28/year, Elite $43/year, and API $84.99/month.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-26",
+    "lastVerified": "2026-12-26",
+    "apiAccess": "Paid read-only JSON REST API on the API plan ($84.99/month) with personal API key (2FA required), up to 60 requests/minute and 20,000 requests/day.",
+    "supportedMarkets": ["Kalshi", "Polymarket", "Manifold", "Limitless", "PredictIt", "Polymarket US"],
+    "platform": ["Web", "iOS", "API"],
+    "features": [
+      "Whale open positions, position-change feed, and trader profiles",
+      "Real-time big-trade tape across Kalshi, Polymarket, Manifold, and Limitless",
+      "Trader consensus board and ranked leaderboards",
+      "Cross-venue same-event price comparison (including PredictIt and Polymarket US)",
+      "Live crypto candlestick charts (BTC, ETH, SOL, XRP, DOGE, BNB) with related prediction markets",
+      "Read-only JSON REST API (API plan)"
+    ],
+    "links": [
+      {"label": "App Store", "url": "https://apps.apple.com/us/app/wherewhalesbet/id6845803028"},
+      {"label": "API Docs", "url": "https://wherewhalesbet.com/docs/api"}
+    ]
   }
 ]
