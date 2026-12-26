@@ -7926,5 +7926,48 @@
         "url": "https://github.com/weijianzhg/edgeforager/releases/tag/v0.3.0"
       }
     ]
+  },
+  {
+    "id": "event-ledger",
+    "name": "Event Ledger",
+    "slug": "event-ledger",
+    "shortDescription": "Yearly Kalshi and Polymarket profit and loss for tax time, worked out in your browser.",
+    "description": "Event Ledger works out a trader's year from a Polymarket wallet address or a Kalshi export. It shows realized profit and loss, fees, and wins and losses as capital gains, Section 1256 and wagering views. The math runs in the browser, so trades are not uploaded. Not tax advice.",
+    "category": "Data & Analytics",
+    "url": "https://eventledger.turleydesigns.com/",
+    "xUrl": "https://eventledger.turleydesigns.com/",
+    "websiteName": "Event Ledger",
+    "tags": [
+      "Tax",
+      "Polymarket",
+      "Kalshi",
+      "Profit and loss"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "The yearly profit and loss view is free with no account. A full records packet is paid.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-26",
+    "lastVerified": "2026-12-26",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Reads a Polymarket wallet address or a Kalshi export",
+      "Capital gains, Section 1256 and wagering views",
+      "Runs in the browser, no account",
+      "Sample year to try first"
+    ],
+    "links": [
+      {
+        "label": "How accurate it is",
+        "url": "https://eventledger.turleydesigns.com/accuracy"
+      }
+    ]
   }
 ]
