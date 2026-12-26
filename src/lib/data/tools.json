@@ -7945,8 +7945,8 @@
       "Open Source"
     ],
     "isPromoted": false,
-    "pricing": "Free",
-    "pricingDetails": "Free and open source (MIT) with zero third-party Python dependencies, zero API keys, and zero wallet connection. Optional pre-packaged 32-column batch audit archives ($49 flat) are available separately on tibo-official.github.io.",
+    "pricing": "Freemium",
+    "pricingDetails": "The CLI is free and MIT-licensed, with zero third-party Python dependencies, zero API keys, and zero wallet connection. The companion site (tibo-official.github.io) sells optional $49 flat pre-packaged batch audit archives (up to 50 wallets).",
     "access": "Public",
     "status": "active",
     "addedDate": "2026-12-26",
@@ -7959,8 +7959,7 @@
     ],
     "apiAccess": "Local Python 3.9+ CLI querying unauthenticated public Polymarket Data API v2, CLOB, and Gamma REST endpoints.",
     "platform": [
-      "CLI",
-      "Web"
+      "CLI"
     ],
     "features": [
       "Data API v2 cursor-paginated wallet cash-flow & share conservation audit",
