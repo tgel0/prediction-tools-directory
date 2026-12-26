@@ -6812,8 +6812,8 @@
         "id": "predictscope",
         "name": "PredictScope",
         "slug": "predictscope",
-        "shortDescription": "Free dashboard for Polymarket and Kalshi with AI event research, smart-money tracking, a macro calendar and a globe of markets by location.",
-        "description": "PredictScope tracks live odds on Polymarket and Kalshi and adds context for price moves. Its AI event research reviews settlement rules, compares the evidence for each outcome and surfaces related news. A smart-money view follows top Polymarket traders by profit and flags large trades. The macro calendar compares market expectations with forecasts for Fed decisions, inflation and jobs data. An interactive globe shows trending markets by location. Markets can be browsed without an account, and signing in lets users follow events and set probability alerts.",
+        "shortDescription": "AI event research for Polymarket and Kalshi, with Polymarket wallet reports and trade alerts.",
+        "description": "PredictScope tracks live odds on Polymarket and Kalshi and adds context for price moves. Its AI event research reviews settlement rules, compares the evidence for each outcome and surfaces related news. Its Smart Money section follows top Polymarket traders by profit and flags large trades, and its AI trader research reports show a Polymarket wallet's trading activity by market, with trade examples and counts of merges and redemptions over the selected period. Shared reports can be viewed without an account. Signed-in users can follow events and set probability alerts, and can follow a wallet for alerts on buys and sells recorded in PredictScope's Polymarket feed. The macro calendar compares market expectations with forecasts for Fed decisions, inflation and jobs data. An interactive globe shows trending markets by location. Markets can be browsed without an account.",
         "category": "Data & Analytics",
         "url": "https://predictscope.app/",
         "xUrl": "https://x.com/PredictScopeApp",
@@ -6829,7 +6829,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-12-16",
-        "lastVerified": "2026-12-16",
+        "lastVerified": "2026-12-26",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
