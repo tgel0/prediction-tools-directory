@@ -7926,5 +7926,58 @@
         "url": "https://github.com/weijianzhg/edgeforager/releases/tag/v0.3.0"
       }
     ]
+  },
+  {
+    "id": "polyedge-audit",
+    "name": "PolyEdge Audit",
+    "slug": "polyedge-audit",
+    "shortDescription": "Zero-dependency Python CLI auditing Polymarket wallet conservation, copy-eligibility, and CLOB VWAP slippage.",
+    "description": "PolyEdge Audit is a free, MIT-licensed, zero-dependency Python 3.9+ CLI for auditing Polymarket wallets and live CLOB order books from public read-only endpoints. It replays cursor-paginated Data API v2 activity logs (TRADE, SPLIT, MERGE, REDEEM, REWARD, and fail-closed NegRisk CONVERSION accounting) to filter market-maker churn from directional copy-eligible traders, and walks live CLOB /book depth for $500/$2,000 VWAP slippage and V2 dynamic taker fees. Includes an offline 200-wallet reproducible benchmark bundle (python3 -I recompute.py).",
+    "category": "Data & Analytics",
+    "url": "https://github.com/tibo-official/polyedge-audit",
+    "xUrl": "https://github.com/tibo-official/polyedge-audit",
+    "websiteName": "PolyEdge Audit",
+    "tags": [
+      "Polymarket",
+      "Copy Trading",
+      "Analytics",
+      "Order Book",
+      "Open Source"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free and open source (MIT) with zero third-party Python dependencies, zero API keys, and zero wallet connection. Optional pre-packaged 32-column batch audit archives ($49 flat) are available separately on tibo-official.github.io.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-26",
+    "lastVerified": "2026-12-26",
+    "blockchain": [
+      "Polygon"
+    ],
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "apiAccess": "Local Python 3.9+ CLI querying unauthenticated public Polymarket Data API v2, CLOB, and Gamma REST endpoints.",
+    "platform": [
+      "CLI",
+      "Web"
+    ],
+    "features": [
+      "Data API v2 cursor-paginated wallet cash-flow & share conservation audit",
+      "Fail-closed NegRisk CONVERSION and pre-window inventory accounting",
+      "Six-rule directional copy-eligibility screening across day/week/month/all leaderboards",
+      "Live CLOB /book $500 and $2,000 notional VWAP slippage + V2 dynamic taker-fee walk",
+      "Zero-dependency offline 200-wallet benchmark recompute bundle (diff_count == 0)"
+    ],
+    "links": [
+      {
+        "label": "Benchmark Reports & CSV Samples",
+        "url": "https://tibo-official.github.io"
+      },
+      {
+        "label": "v0.2.0 Release",
+        "url": "https://github.com/tibo-official/polyedge-audit/releases/tag/v0.2.0"
+      }
+    ]
   }
 ]
