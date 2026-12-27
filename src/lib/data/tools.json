@@ -8100,4 +8100,231 @@
       "Wallet Tracker"
     ]
   }
+,
+  {
+    "id": "polycop",
+    "name": "PolyCop",
+    "slug": "polycop",
+    "shortDescription": "Non-custodial Telegram bot for Polymarket copy trading, sniper orders and AFK trading.",
+    "description": "Non-custodial Telegram bot (@PolyCop_BOT) for real-time Polymarket wallet copy trading, sniper orders, and unattended (AFK) trading.",
+    "category": "AI Agents & Bots",
+    "url": "https://polycopbot.com/",
+    "xUrl": "https://x.com/PolyCop_Trader",
+    "xHandle": "@PolyCop_Trader",
+    "tags": [
+      "Polymarket",
+      "Telegram",
+      "Copy Trading",
+      "Sniper",
+      "Bot"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "0.5% flat fee per trade",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Telegram"
+    ],
+    "features": [
+      "Wallet Copy Trading",
+      "Sniper Orders",
+      "AFK Trading",
+      "Non-custodial"
+    ]
+  },
+  {
+    "id": "bagel",
+    "name": "Bagel",
+    "slug": "bagel",
+    "shortDescription": "Mobile-first Polymarket app for sports, esports, crypto and trending markets, with copy trading.",
+    "description": "Mobile-first app for exploring and trading Polymarket sports, esports, crypto, and trending markets, with built-in copy trading.",
+    "category": "Trading Terminals",
+    "url": "https://bagel.win/",
+    "xUrl": "https://x.com/bagel_win",
+    "xHandle": "@bagel_win",
+    "tags": [
+      "Polymarket",
+      "Mobile",
+      "Copy Trading",
+      "Sports"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "1% on market orders, 0.5% on limit orders",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Mobile",
+      "Web"
+    ],
+    "features": [
+      "Sports, Esports and Crypto Markets",
+      "Copy Trading",
+      "Trending Markets"
+    ]
+  },
+  {
+    "id": "tailgate",
+    "name": "Tailgate",
+    "slug": "tailgate",
+    "shortDescription": "Social sports prediction app for tailing handicappers' picks across Polymarket and Kalshi.",
+    "description": "Social sports prediction app where users follow handicappers and tail their picks, routing orders to the best price across Polymarket and Kalshi.",
+    "category": "Trading Terminals",
+    "url": "https://trytailgate.com/",
+    "xUrl": "https://x.com/thetailgateapp",
+    "xHandle": "@thetailgateapp",
+    "tags": [
+      "Polymarket",
+      "Kalshi",
+      "Sports",
+      "Copy Trading",
+      "Social"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free to use (no published platform fee schedule)",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Follow Handicappers",
+      "Tail Picks",
+      "Best-price Routing",
+      "Social Feed"
+    ]
+  },
+  {
+    "id": "almanac",
+    "name": "Almanac",
+    "slug": "almanac",
+    "shortDescription": "Polymarket trading terminal on Bittensor SN41 that rewards early positions with USDC incentives.",
+    "description": "Polymarket trading terminal powered by Bittensor SN41 that rewards traders with extra USDC incentives for taking early positions on curated prediction markets.",
+    "category": "Trading Terminals",
+    "url": "https://almanac.market/",
+    "xUrl": "https://x.com/almnc_ai",
+    "xHandle": "@almnc_ai",
+    "tags": [
+      "Polymarket",
+      "Bittensor",
+      "Trading Terminal",
+      "Rewards"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "1% fee collected on trades, redistributed to traders as rewards (Almanac FAQ)",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Curated Prediction Markets",
+      "USDC Early-position Rewards",
+      "Bittensor SN41"
+    ]
+  },
+  {
+    "id": "flipx",
+    "name": "FlipX",
+    "slug": "flipx",
+    "shortDescription": "Social prediction-market app for iOS, Android and web comparing Polymarket and Hyperliquid prices.",
+    "description": "Social prediction-market app for iOS, Android, and web that compares prices across Polymarket and Hyperliquid and lets users follow other traders.",
+    "category": "Trading Terminals",
+    "url": "https://www.getflipx.app/",
+    "xUrl": "https://x.com/getFlipX",
+    "xHandle": "@getFlipX",
+    "tags": [
+      "Polymarket",
+      "Hyperliquid",
+      "Mobile",
+      "Social",
+      "Price Comparison"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free to download; an app fee may apply at order review",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket",
+      "Hyperliquid"
+    ],
+    "platform": [
+      "iOS",
+      "Android",
+      "Web"
+    ],
+    "features": [
+      "Cross-venue Price Comparison",
+      "Follow Traders",
+      "Tail Orders",
+      "Auto-Copy"
+    ]
+  },
+  {
+    "id": "pots",
+    "name": "POTS",
+    "slug": "pots",
+    "shortDescription": "Non-custodial trading terminal routing orders onto Polymarket's shared order book, with maker rebates.",
+    "description": "Non-custodial prediction-market trading terminal routing orders onto Polymarket's shared order book with maker rebates.",
+    "category": "Trading Terminals",
+    "url": "https://potsdefi.com/",
+    "xUrl": "https://x.com/pots_market",
+    "xHandle": "@pots_market",
+    "tags": [
+      "Polymarket",
+      "Trading Terminal",
+      "Non-custodial",
+      "Maker Rebates"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "Builder fee of 1.0% on taker orders and 0.5% on maker orders, plus Polymarket's protocol fee; Polymarket maker and taker rebates still apply (docs.pots.market)",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Non-custodial Order Signing",
+      "Shared CLOB Liquidity",
+      "Copy Trading",
+      "Maker Rebates"
+    ],
+    "links": [
+      {"label": "App", "url": "https://app.pots.market/"},
+      {"label": "Docs", "url": "https://docs.pots.market/"}
+    ]
+  }
 ]
