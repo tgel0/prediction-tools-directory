@@ -8061,5 +8061,43 @@
         "url": "https://eventledger.turleydesigns.com/api-docs"
       }
     ]
+  },
+  {
+    "id": "poly-sim",
+    "name": "Poly-Sim",
+    "slug": "poly-sim",
+    "shortDescription": "Free Polymarket simulators, calculators and market-check tools for beginners.",
+    "description": "Free toolkit for learning and checking Polymarket markets: a practice simulator with $100 in virtual funds, a leverage/perps simulator, a 0–100 market score, price-vs-outcome checks, similar past markets, a daily mispriced-markets list, whale reports, wallet tracking and wallet X-rays. Does not place trades or hold funds.",
+    "category": "Data & Analytics",
+    "url": "https://poly-sim.com",
+    "xUrl": "https://poly-sim.com",
+    "websiteName": "Poly-Sim",
+    "tags": [
+      "Polymarket",
+      "Simulator",
+      "Education",
+      "Whale Tracking",
+      "Calculators"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free to use. Site earns Polymarket referral commissions.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-27",
+    "lastVerified": "2026-12-27",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Paper Trading Simulator",
+      "Market Score",
+      "Mispricing Signals",
+      "Whale Report",
+      "Wallet Tracker"
+    ]
   }
 ]
