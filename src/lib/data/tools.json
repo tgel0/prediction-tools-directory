@@ -8326,5 +8326,51 @@
       {"label": "App", "url": "https://app.pots.market/"},
       {"label": "Docs", "url": "https://docs.pots.market/"}
     ]
+  },
+  {
+    "id": "hip4io",
+    "name": "hip4.io",
+    "slug": "hip4io",
+    "shortDescription": "Live odds, results and free datasets for HIP-4 prediction markets on Hyperliquid.",
+    "description": "hip4.io tracks HIP-4 prediction markets on Hyperliquid. It shows live chances for NFL, NBA and soccer games and for Fed rate decisions, plus daily volume since launch. Its record compares 629 games’ pregame prices with the final scores, with every game downloadable.",
+    "category": "Data & Analytics",
+    "url": "https://hip4.io/",
+    "xUrl": "https://hip4.io/",
+    "websiteName": "hip4.io",
+    "tags": [
+      "Hyperliquid",
+      "HIP-4",
+      "Sports",
+      "Datasets"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free, with no account. Game pages link to Totalis for trading.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "supportedMarkets": [
+      "Hyperliquid"
+    ],
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Live win chances by game",
+      "Fed rate odds and history",
+      "629-game accuracy study as CSV and JSON",
+      "Daily HIP-4 volume as CSV"
+    ],
+    "links": [
+      {
+        "label": "Accuracy study",
+        "url": "https://hip4.io/record"
+      },
+      {
+        "label": "Volume and data",
+        "url": "https://hip4.io/stats"
+      }
+    ]
   }
 ]
