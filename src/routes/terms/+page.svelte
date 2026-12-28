@@ -1,63 +1,48 @@
 <script lang="ts">
-    import { TERMS_LAST_UPDATED } from "$lib/legal";
+  import { TERMS_LAST_UPDATED } from "$lib/legal";
 </script>
 
 <svelte:head>
-    <title>Terms of Service - predictiontools.directory</title>
-    <meta
-        name="description"
-        content="Read the terms of service for predictiontools.directory. Understand the guidelines and disclaimers for using our prediction market tool directory."
-    />
+  <title>Terms of Use — predictiontools.directory</title>
+  <meta
+    name="description"
+    content="Terms of use for predictiontools.directory, an independent open-source directory of prediction market tools."
+  />
+  <link rel="canonical" href="https://predictiontools.directory/terms" />
 </svelte:head>
 
-<div class="max-w-4xl mx-auto px-4 py-8">
-    <div class="bg-terminal-dark border border-terminal-slate p-8 md:p-12">
-        <h1
-            class="text-3xl md:text-4xl font-black font-sans text-white mb-8 tracking-tight uppercase"
-        >
-            Terms of Service
-        </h1>
+<div class="ng-wrap py-10 sm:py-14">
+  <article class="ng-card mx-auto max-w-3xl p-7 sm:p-10">
+    <span class="eyebrow">Legal</span>
+    <h1 class="mt-3 font-sans text-[32px] sm:text-[40px] font-semibold tracking-[-0.035em] text-fg">
+      Terms of Use
+    </h1>
+    <p class="mt-2 font-mono text-[12.5px] text-muted">Last updated: {TERMS_LAST_UPDATED}</p>
 
-        <div
-            class="prose prose-invert prose-lg max-w-none font-mono text-gray-400"
-        >
-            <p>Last updated: {TERMS_LAST_UPDATED}</p>
+    <div class="mt-8 space-y-6 text-[15px] leading-relaxed text-fg-2">
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">1. Informational Directory Only</h2>
+        <p class="mt-2">
+          predictiontools.directory is an independent, informational index of third-party prediction market tools and platforms. Nothing on this site is financial, legal, or trading advice.
+        </p>
+      </section>
 
-            <h3>1. Agreement to Terms</h3>
-            <p>
-                By accessing predictiontools.directory, you agree to be bound by
-                these Terms of Service. If you disagree with any part of these
-                terms, you may not access the service.
-            </p>
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">2. Third-Party Services</h2>
+        <p class="mt-2">
+          Tools and trademarks belong to their respective makers. We are not affiliated with Polymarket, Kalshi, Manifold, or any listed venue unless explicitly stated. Verify eligibility and local regulations before using any prediction market service.
+        </p>
+      </section>
 
-            <h3>2. Disclaimer</h3>
-            <p>
-                The materials on predictiontools.directory are provided on an
-                'as is' basis. We make no warranties, expressed or implied,
-                regarding the accuracy, reliability, or availability of the
-                tools listed.
-            </p>
-            <p>
-                <strong>Trading and prediction markets involve risk.</strong> We
-                are a directory service only and do not provide financial advice.
-                You are solely responsible for your financial decisions.
-            </p>
-
-            <h3>3. Links to Other Websites</h3>
-            <p>
-                Our service contains links to third-party websites or services
-                that are not owned or controlled by predictiontools.directory.
-                We have no control over, and assume no responsibility for, the
-                content, privacy policies, or practices of any third-party
-                websites or services.
-            </p>
-
-            <h3>4. Changes</h3>
-            <p>
-                We reserve the right to modify or replace these Terms at any
-                time. By continuing to access our website after those revisions
-                become effective, you agree to be bound by the revised terms.
-            </p>
-        </div>
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">3. Open Source &amp; Corrections</h2>
+        <p class="mt-2">
+          The directory dataset is open source under the MIT license. To request a correction or removal, open an issue on GitHub or email
+          <a href="mailto:support@predictiontools.directory" class="text-signal-deep hover:underline">
+            support@predictiontools.directory
+          </a>.
+        </p>
+      </section>
     </div>
+  </article>
 </div>

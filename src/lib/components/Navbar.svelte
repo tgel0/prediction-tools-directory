@@ -1,191 +1,103 @@
 <script lang="ts">
-  export let activeRoute = "/";
-  let isMenuOpen = false;
+  import { onMount } from "svelte";
+  import SplitMark from "./SplitMark.svelte";
+  import toolsData from "$lib/data/tools.json";
 
-  function toggleMenu() {
-    isMenuOpen = !isMenuOpen;
+  export let activeRoute = "/";
+  export let onOpenSearch: () => void = () => {};
+
+  let theme: "light" | "dark" = "light";
+
+  onMount(() => {
+    const current = document.documentElement.dataset.theme;
+    theme = current === "dark" ? "dark" : "light";
+  });
+
+  function toggleTheme() {
+    theme = theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = theme;
+    try {
+      localStorage.setItem("ptd-theme", theme);
+    } catch {}
   }
 </script>
 
-<nav
-  class="border-b border-terminal-slate bg-terminal-black/80 backdrop-blur-md sticky top-0 z-50"
->
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between h-16 items-center">
-      <div class="flex items-center">
-        <a
-          href="/"
-          class="text-2xl font-bold font-mono tracking-tighter text-neon-green hover:text-neon-green/80 transition-colors"
-        >
-          PRED.TOOLS_
-        </a>
-      </div>
+<header class="sticky top-0 z-40 border-b border-line bg-bg/92 backdrop-blur-md">
+  <div class="ng-wrap flex h-16 items-center justify-between gap-3">
+    <!-- Brand -->
+    <a href="/" class="flex min-w-0 items-center gap-2.5 text-fg hover:opacity-90 transition-opacity">
+      <SplitMark size={28} />
+      <span class="truncate font-sans text-[15px] sm:text-[17px] font-semibold tracking-[-0.035em]">
+        predictiontools<span class="font-mono text-[12px] sm:text-[13px] font-normal text-muted">.directory</span>
+      </span>
+    </a>
 
-      <!-- Desktop Links -->
-      <div class="hidden sm:flex space-x-8 items-center">
-        <a
-          href="/"
-          class="text-gray-300 hover:text-neon-blue px-3 py-2 rounded-md text-sm font-medium transition-colors font-mono {activeRoute ===
-          '/'
-            ? 'text-neon-blue'
-            : ''}"
-        >
-          /DIRECTORY
-        </a>
-        <div class="relative group">
-          <button 
-            class="text-gray-300 hover:text-neon-blue px-3 py-2 rounded-md text-sm font-medium transition-colors font-mono flex items-center gap-1"
-          >
-            /CATEGORIES
-            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-          </button>
-          <div class="absolute left-0 top-full hidden group-hover:block w-56 bg-terminal-black border border-terminal-slate shadow-xl rounded-md py-2 z-50">
-            <a href="/category/platforms" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Platforms</a>
-            <a href="/category/trading-terminals" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Trading Terminals</a>
-            <a href="/category/ai-agents-bots" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">AI Agents & Bots</a>
-            <a href="/category/data-analytics" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Data & Analytics</a>
-            <a href="/category/news-signals" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">News & Signals</a>
-            <a href="/category/infrastructure-apis" class="block px-4 py-2 text-xs font-mono text-gray-400 hover:text-neon-green hover:bg-terminal-slate/30 transition-colors">Infrastructure & APIs</a>
-          </div>
-        </div>
-        <a
-          href="/compare/polymarket-vs-kalshi"
-          class="text-gray-300 hover:text-neon-green px-3 py-2 rounded-md text-sm font-medium transition-colors font-mono {activeRoute.startsWith('/compare/')
-            ? 'text-neon-green'
-            : ''}"
-        >
-          /COMPARE
-        </a>
-        <a
-          href="/learn/prediction-markets"
-          class="text-gray-300 hover:text-neon-blue px-3 py-2 rounded-md text-sm font-medium transition-colors font-mono {activeRoute.startsWith(
-            '/learn'
-          )
-            ? 'text-neon-blue'
-            : ''}"
-        >
-          /LEARN
-        </a>
-        <a
-          href="/submit"
-          class="text-gray-300 hover:text-neon-blue px-3 py-2 rounded-md text-sm font-medium transition-colors font-mono {activeRoute ===
-          '/submit'
-            ? 'text-neon-blue'
-            : ''}"
-        >
-          /SUBMIT
-        </a>
-      </div>
+    <!-- Primary nav (desktop) -->
+    <nav aria-label="Primary" class="hidden lg:flex items-center gap-6 text-[14px] font-medium">
+      <a
+        href="/#categories"
+        class="transition-colors {activeRoute.startsWith('/category') ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+      >
+        Categories
+      </a>
+      <a
+        href="/best/prediction-market-aggregators"
+        class="transition-colors {activeRoute === '/best/prediction-market-aggregators' ? 'text-signal-deep' : 'text-fg-2 hover:text-fg'}"
+      >
+        prediction market aggregators
+      </a>
+      <a
+        href="/best/polymarket-tools"
+        class="transition-colors {activeRoute.startsWith('/best/') && activeRoute !== '/best/prediction-market-aggregators' ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+      >
+        Guides
+      </a>
+    </nav>
 
-      <div class="flex items-center space-x-4">
-        <!-- GitHub Link (Desktop) -->
-        <a
-          href="https://github.com/tgel0/prediction-tools-directory"
-          target="_blank"
-          rel="noreferrer"
-          class="hidden sm:block text-gray-400 hover:text-white transition-colors"
-        >
-          <span class="sr-only">GitHub</span>
-          <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
-            <path
-              fill-rule="evenodd"
-              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
-              clip-rule="evenodd"
-            />
+    <!-- Actions: Search, Theme, Submit (always visible on mobile & desktop) -->
+    <div class="flex flex-none items-center gap-2">
+      <button
+        type="button"
+        on:click={onOpenSearch}
+        aria-label="Search tools (Command K)"
+        class="inline-flex h-9 items-center gap-2 rounded-full border border-line-strong bg-card px-2.5 sm:px-3.5 text-sm text-muted transition-colors hover:border-fg hover:text-fg"
+      >
+        <svg class="h-4 w-4 flex-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-3.5-3.5" />
+        </svg>
+        <span class="hidden sm:inline text-[13px]">Search {toolsData.length} tools</span>
+        <kbd class="hidden md:inline-block rounded border border-line bg-bg-sunken px-1.5 py-0.5 font-mono text-[10px] text-muted">
+          ⌘K
+        </kbd>
+      </button>
+
+      <button
+        type="button"
+        on:click={toggleTheme}
+        aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+        title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+        class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-line-strong bg-card text-fg-2 transition-colors hover:border-fg hover:text-fg"
+      >
+        {#if theme === "dark"}
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
           </svg>
-        </a>
+        {:else}
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        {/if}
+      </button>
 
-        <!-- Mobile Menu Button -->
-        <button
-          on:click={toggleMenu}
-          class="sm:hidden text-gray-400 hover:text-white transition-colors p-2"
-          aria-label="Toggle menu"
-        >
-          {#if isMenuOpen}
-            <svg
-              class="h-6 w-6"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M6 18L18 6M6 6l12 12"
-              />
-            </svg>
-          {:else}
-            <svg
-              class="h-6 w-6"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M4 6h16M4 12h16m-7 6h7"
-              />
-            </svg>
-          {/if}
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mobile Menu Dropdown -->
-  {#if isMenuOpen}
-    <div
-      class="sm:hidden border-t border-terminal-slate bg-terminal-black/95 backdrop-blur-lg px-4 pt-2 pb-6 space-y-2 animate-in fade-in slide-in-from-top-4 duration-300"
-    >
-      <a
-        href="/"
-        class="block text-gray-300 hover:text-neon-blue px-3 py-4 text-base font-medium transition-colors font-mono {activeRoute ===
-        '/'
-          ? 'text-neon-blue border-l-2 border-neon-blue pl-4'
-          : ''}"
-        on:click={() => (isMenuOpen = false)}
-      >
-        /DIRECTORY
-      </a>
-      <a
-        href="/compare/polymarket-vs-kalshi"
-        class="block text-gray-300 hover:text-neon-green px-3 py-4 text-base font-medium transition-colors font-mono"
-        on:click={() => (isMenuOpen = false)}
-      >
-        /COMPARE
-      </a>
-      <a
-        href="/learn/prediction-markets"
-        class="block text-gray-300 hover:text-neon-blue px-3 py-4 text-base font-medium transition-colors font-mono {activeRoute.startsWith(
-          '/learn'
-        )
-          ? 'text-neon-blue border-l-2 border-neon-blue pl-4'
-          : ''}"
-        on:click={() => (isMenuOpen = false)}
-      >
-        /LEARN
-      </a>
       <a
         href="/submit"
-        class="block text-gray-300 hover:text-neon-blue px-3 py-4 text-base font-medium transition-colors font-mono {activeRoute ===
-        '/submit'
-          ? 'text-neon-blue border-l-2 border-neon-blue pl-4'
-          : ''}"
-        on:click={() => (isMenuOpen = false)}
+        class="ng-btn ng-btn-primary !h-9 !px-3 sm:!px-4 !text-[13px]"
       >
-        /SUBMIT
-      </a>
-      <a
-        href="https://github.com/tgel0/prediction-tools-directory"
-        target="_blank"
-        rel="noreferrer"
-        class="block text-gray-400 hover:text-white px-3 py-4 text-base font-medium transition-colors font-mono"
-      >
-        /GITHUB
+        <span class="sm:hidden">Submit</span>
+        <span class="hidden sm:inline">Submit a tool</span>
       </a>
     </div>
-  {/if}
-</nav>
+  </div>
+</header>

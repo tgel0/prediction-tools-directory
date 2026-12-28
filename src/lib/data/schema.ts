@@ -25,7 +25,7 @@ export type Tool = {
 	// JSON imports are typed broadly as string; category validity is enforced in validate-tools.mjs.
 	category: string;
 	url: string;
-	xUrl: string;
+	xUrl?: string;
 	tags: string[];
 	isPromoted?: boolean;
 	isActive?: boolean;
@@ -39,7 +39,6 @@ export type Tool = {
 	supportedMarkets?: string[];
 	platform?: string[];
 	features?: string[];
-	xHandle?: string;
 	websiteName?: string;
 	status?: string;
 	acquiredBy?: string;
@@ -80,3 +79,36 @@ export const categoryToSlug = (category: string): string =>
 
 export const slugToCategory = (slug: string): ToolCategory | undefined =>
 	CATEGORIES.find((category) => categoryToSlug(category) === slug);
+
+export const isXProfileUrl = (url?: string | null): boolean => {
+	if (!url) return false;
+	try {
+		const parsed = new URL(url);
+		const host = parsed.hostname.replace(/^www\./, '').toLowerCase();
+		if (host !== 'x.com' && host !== 'twitter.com') return false;
+		const seg = parsed.pathname.split('/').filter(Boolean)[0];
+		if (!seg || ['i', 'intent', 'share', 'search', 'home', 'explore'].includes(seg.toLowerCase())) {
+			return false;
+		}
+		return true;
+	} catch {
+		return false;
+	}
+};
+
+/**
+ * Returns the X handle without a leading "@" (e.g. "Polymarket"), or null if
+ * xUrl is missing or not an X/Twitter profile URL.
+ */
+export const getXHandle = (xUrl?: string | null): string | null => {
+	if (!isXProfileUrl(xUrl)) return null;
+	try {
+		const parsed = new URL(xUrl!);
+		const seg = parsed.pathname.split('/').filter(Boolean)[0];
+		if (!seg) return null;
+		const cleaned = seg.replace(/^@+/, '').trim();
+		return cleaned.length > 0 ? cleaned : null;
+	} catch {
+		return null;
+	}
+};

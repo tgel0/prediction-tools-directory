@@ -29,6 +29,7 @@ type UseCasePageConfig = {
 	slug: string;
 	title: string;
 	metaTitle: string;
+	metaDescription?: string;
 	/** One factual sentence describing the use case, shown before the generated count. */
 	lead: string;
 	toolSlugs: string[];
@@ -170,7 +171,8 @@ const configs: LandingPageConfig[] = [
 		kind: 'use-case',
 		slug: 'prediction-market-aggregators',
 		title: 'Prediction Market Aggregators',
-		metaTitle: 'Prediction Market Aggregators: Compare Odds Across Venues',
+		metaTitle: 'Best Prediction Market Aggregators (2026) — Compare Kalshi & Polymarket Odds',
+		metaDescription: 'Compare the best prediction market aggregators in 2026 across Kalshi, Polymarket, and other venues. Browse cross-venue odds dashboards, terminals, and unified APIs.',
 		lead: 'Prediction market aggregators pull the same events from several venues, such as Polymarket and Kalshi, into one place, so you can compare odds, combine prices or trade across venues from a single interface or API.',
 		toolSlugs: [
 			'prediction-hunt',
@@ -424,6 +426,7 @@ function buildUseCasePage(config: UseCasePageConfig): LandingPage {
 		title: config.title,
 		metaTitle: config.metaTitle,
 		metaDescription:
+			config.metaDescription ??
 			active.length +
 			' ' +
 			config.title.replace(' & ', ' and ') +

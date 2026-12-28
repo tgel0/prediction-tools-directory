@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="64" fill="#121212"/>
-  <text x="50%" y="54%" font-family="monospace" font-weight="bold" font-size="360" fill="#00FF41" text-anchor="middle" dominant-baseline="middle">P</text>
-  <rect width="512" height="512" rx="64" fill="none" stroke="#1E293B" stroke-width="20"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><style>.b{fill:#0E0E0C}.y{fill:#F3F1EB}@media (prefers-color-scheme:dark){.b{fill:#F3F1EB}.y{fill:#0E0E0C}}</style><rect class="b" width="40" height="40" rx="10"/><rect class="y" x="8" y="10" width="13.4" height="20" rx="2.5"/><rect class="y" x="24.4" y="10" width="7.6" height="20" rx="2.5" opacity=".32"/><rect x="21.9" y="6" width="2" height="28" rx="1" fill="#FF4F1A"/></svg>
