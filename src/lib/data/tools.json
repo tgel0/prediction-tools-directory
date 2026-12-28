@@ -6187,7 +6187,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-12-14",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2026-12-28",
         "supportedMarkets": [
             "Kalshi",
             "Polymarket"
@@ -6197,7 +6197,7 @@
             "API",
             "MCP"
         ],
-        "apiAccess": "Read-only REST Data API (v1.2.0, base https://markets.precisionalgorithms.com/api/v1) and an MCP server. A keyless public endpoint returns up to 5 active markets; full access needs a paid plan and a key from Settings → API/MCP (60 req/hr on Precision+, 600 req/hr on Quant). Never places orders. Source: /developers/api, checked 2026-12-14.",
+        "apiAccess": "Precision’s REST data endpoints and MCP tool calls require a Precision API key. A free account includes eight read-only MCP tools and 30 requests per hour per account, shared with REST, on a daily selection of markets. Clients can connect and list MCP tools without a key. Neither interface can place orders.",
         "features": [
             "Model vs. Market Probability Gap",
             "Resolution Rule Checks",
