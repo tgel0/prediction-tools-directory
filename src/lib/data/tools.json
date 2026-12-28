@@ -7612,8 +7612,8 @@
     "id": "polyquant",
     "name": "PolyQuant",
     "slug": "polyquant",
-    "shortDescription": "Non-custodial Polymarket copy trading on Polygon, with a public wallet board and a paper-trading simulation for waitlisted beta users.",
-    "description": "PolyQuant is a non-custodial copy-trading platform for Polymarket on Polygon. Users can pick Polymarket wallets and follow their trades in a paper-trading simulation, where copies stay on paper and no funds move. The guide and wallet board at https://polyquant.vip/start are public, while paper-trading sign-in is gated behind the closed-beta waitlist. Real-money copy trading is an invite-only beta, and access is subject to a geoblock.",
+    "shortDescription": "Non-custodial Polymarket copy trading on Polygon, live and open to everyone, with paper trading.",
+    "description": "PolyQuant is a non-custodial copy-trading platform for Polymarket on Polygon. It is live and open to everyone at https://polyquant.vip, with no waitlist. Users can pick Polymarket wallets or paste any address, test their setup in a paper-trading simulation where no funds move, and then go live with their own sizing and risk limits. Funds stay in the user's own wallet. Live copying is available where Polymarket allows new positions; elsewhere copies stay on paper.",
     "category": "AI Agents & Bots",
     "url": "https://polyquant.vip",
     "xUrl": "https://x.com/HiddenTerps",
@@ -7628,10 +7628,10 @@
     "isPromoted": false,
     "pricing": "Freemium",
     "pricingDetails": "Paper copies are free; live copy orders carry a 1% fee on top of Polymarket's fees.",
-    "access": "Invite-only",
+    "access": "Public",
     "status": "active",
     "addedDate": "2026-12-18",
-    "lastVerified": "2026-12-18",
+    "lastVerified": "2026-12-28",
     "blockchain": [
       "Polygon"
     ],
