@@ -1,12 +1,24 @@
 import { error } from '@sveltejs/kit';
 import tools from '$lib/data/tools.json';
+import signalsData from '$lib/data/signals.json';
 import { compareLinksFor } from '$lib/data/compare';
 import { alternativesLinksFor } from '$lib/data/alternatives';
 import { landingLinksFor, landingPages } from '$lib/data/landing-pages';
 import type { Tool } from '$lib/data/schema';
 import type { PageLoad, EntryGenerator } from './$types';
 
+export type BuilderSignal = {
+    rank: number;
+    builderName: string;
+    volumeShares30d: number;
+    activeUsers30d: number | null;
+    verified: boolean;
+    timePeriod: string;
+    fetchedAt: string;
+};
+
 const allTools = tools as unknown as Tool[];
+const builderSignals = (signalsData.polymarketBuilders ?? {}) as Record<string, BuilderSignal>;
 
 const clean = (s: string) => s.replace(/\s+/g, ' ').trim();
 const trimPunct = (s: string) => clean(s).replace(/[\s.,;:!?—–-]+$/, '');
@@ -82,7 +94,6 @@ function fallbackBestLinks(tool: Tool): { href: string; label: string }[] {
     const direct = landingLinksFor(tool.slug);
     if (direct.length > 0) return direct;
 
-    // Provide relevant /best/* collection links based on supported markets or category
     const pages = landingPages();
     const out: { href: string; label: string }[] = [];
     const markets = tool.supportedMarkets ?? [];
@@ -108,9 +119,30 @@ export const load: PageLoad = ({ params }) => {
         throw error(404, 'Tool not found');
     }
 
+    const refDate = signalsData.generatedAt || '2026-12-28';
+    const verifiedDate = tool.lastVerified || tool.addedDate || refDate;
+    const daysSinceVerified = Math.max(
+        0,
+        Math.round((new Date(refDate + 'T00:00:00Z').getTime() - new Date(verifiedDate + 'T00:00:00Z').getTime()) / (1000 * 60 * 60 * 24))
+    );
+
+    let isGithubRepo = false;
+    try {
+        const host = new URL(tool.url).hostname.replace(/^www\./, '').toLowerCase();
+        isGithubRepo = host === 'github.com';
+    } catch {}
+
     return {
         tool,
         relatedTools: findSimilarTools(tool),
+        builderSignal: builderSignals[tool.slug] ?? null,
+        verificationSignal: {
+            status: tool.status ?? (tool.isActive === false ? 'inactive' : 'active'),
+            lastVerified: verifiedDate,
+            addedDate: tool.addedDate ?? null,
+            daysSinceVerified,
+            isGithubRepo
+        },
         ...seoFor(tool),
         compareLinks: compareLinksFor(tool.slug),
         alternativesLinks: alternativesLinksFor(tool.slug),

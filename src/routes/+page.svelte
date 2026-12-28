@@ -3,8 +3,9 @@
   import toolsData from "$lib/data/tools.json";
   import categoriesData from "$lib/data/categories.json";
   import ToolCard from "$lib/components/ToolCard.svelte";
-  import SplitMark from "$lib/components/SplitMark.svelte";
+  import ToolMark from "$lib/components/ToolMark.svelte";
   import { CATEGORIES, categoryToSlug, getXHandle, type Tool } from "$lib/data/schema";
+  import { BEST_OF_EDITION } from "$lib/data/best-of";
 
   const allTools = toolsData as unknown as Tool[];
   const categoryDescriptions: Record<string, string> = categoriesData;
@@ -13,7 +14,6 @@
   const totalCount = allTools.length;
   const activeCount = activeTools.length;
 
-  // Compute latest verification date dynamically from tools.json
   const latestVerified = allTools
     .map((t) => t.lastVerified ?? t.addedDate ?? "")
     .filter(Boolean)
@@ -26,7 +26,6 @@
     .sort()
     .pop() ?? "2026-12-27";
 
-  // "New this week": tools added within 7 days of latestAdded
   const latestDateMs = new Date(latestAdded + "T00:00:00Z").getTime();
   const sevenDaysMs = 7 * 24 * 60 * 60 * 1000;
   const isNewThisWeek = (t: Tool) => {
@@ -35,7 +34,6 @@
     return !Number.isNaN(ms) && latestDateMs - ms <= sevenDaysMs;
   };
 
-  // Recently added & verified (latest 10 by addedDate desc)
   const recentTools = [...allTools]
     .sort((a, b) => {
       const d = (b.addedDate ?? "").localeCompare(a.addedDate ?? "");
@@ -45,9 +43,6 @@
     .slice(0, 10);
 
   const newThisWeekCount = allTools.filter(isNewThisWeek).length;
-
-  // Ticker items (duplicated in markup for seamless CSS marquee)
-  const tickerTools = recentTools.slice(0, 8);
 
   // Venue counts from supportedMarkets
   const venueMap = new Map<string, number>();
@@ -61,7 +56,11 @@
     .slice(0, 8)
     .map(([name, count]) => ({ name, count }));
 
-  // Category breakdown (for Index Composition chart + Category rows)
+  const polyCount = venueMap.get("Polymarket") ?? 0;
+  const kalshiCount = venueMap.get("Kalshi") ?? 0;
+  const polyShare = polyCount + kalshiCount > 0 ? Math.round((polyCount / (polyCount + kalshiCount)) * 100) : 64;
+
+  // Category breakdown
   const categoryStats = CATEGORIES.map((name) => {
     const items = allTools.filter((t) => t.category === name);
     const newCount = items.filter(isNewThisWeek).length;
@@ -153,11 +152,11 @@
     }
   }
 
-  // Newsletter form (graceful static fallback until Resend Contacts endpoint is wired)
+  // Newsletter form
   let newsletterEmail = "";
   let newsletterStatus: "idle" | "submitted" | "error" = "idle";
   let newsletterMessage = "";
-  const NEWSLETTER_ENDPOINT = ""; // Set to Cloudflare Worker / Firebase Function Resend Contacts URL when ready
+  const NEWSLETTER_ENDPOINT = "";
 
   async function handleNewsletterSubmit() {
     const email = newsletterEmail.trim();
@@ -184,13 +183,18 @@
     } else {
       newsletterStatus = "submitted";
       newsletterMessage =
-        "Weekly email digest launches shortly. In the meantime, subscribe via RSS (/rss.xml) or email support@predictiontools.directory to join early.";
+        "Weekly email digest launches shortly. Subscribe via RSS (/rss.xml) or email support@predictiontools.directory to join early.";
     }
   }
 
-  // Copyable badge snippet
+  // Copyable badge snippet using static /badge.svg
+  let badgeTheme: "light" | "dark" = "light";
   let badgeCopied = false;
-  const badgeSnippet = `<a href="https://predictiontools.directory" target="_blank" rel="noopener"><img src="https://predictiontools.directory/favicon.svg" alt="Listed on predictiontools.directory" width="20" height="20" /> Listed on predictiontools.directory</a>`;
+  $: badgeUrl =
+    badgeTheme === "dark"
+      ? "https://predictiontools.directory/badge-dark.svg"
+      : "https://predictiontools.directory/badge.svg";
+  $: badgeSnippet = `<a href="https://predictiontools.directory" target="_blank" rel="noopener"><img src="${badgeUrl}" alt="Listed on predictiontools.directory" width="248" height="44" /></a>`;
 
   async function copyBadge() {
     try {
@@ -236,23 +240,6 @@
   })}</script>`}
 </svelte:head>
 
-<!-- Strictly clipped ticker bar (zero mobile overflow) -->
-<div class="ng-ticker-wrap" aria-label="Newest verified tools">
-  <div class="ng-ticker-track font-mono text-[12px] text-fg-2">
-    {#each [...tickerTools, ...tickerTools] as item, idx (item.slug + "-" + idx)}
-      <a
-        href="/tool/{item.slug}"
-        class="inline-flex items-center gap-2 whitespace-nowrap hover:text-signal-deep transition-colors"
-      >
-        <span class="inline-block h-1.5 w-1.5 rounded-full bg-signal"></span>
-        <span class="font-medium text-fg">{item.name}</span>
-        <span class="text-muted">{item.category}</span>
-        <span class="text-faint tnum">{item.addedDate}</span>
-      </a>
-    {/each}
-  </div>
-</div>
-
 <!-- Hero -->
 <section class="border-b border-line">
   <div class="ng-wrap py-12 sm:py-16 lg:py-20">
@@ -274,10 +261,10 @@
     <div class="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
       <div class="lg:col-span-8">
         <h1 class="h-display text-fg">
-          Every tool for <em>prediction markets</em>
+          Every tool for trading <em>the future.</em>
         </h1>
         <p class="mt-5 max-w-2xl text-[16px] sm:text-[18px] leading-relaxed text-fg-2">
-          An open-source directory of prediction market tools — trading terminals, analytics, AI bots,
+          An open-source directory of prediction market tools — trading terminals, analytics dashboards, AI bots,
           <a href="/best/prediction-market-aggregators" class="underline decoration-line-strong underline-offset-4 hover:text-signal-deep hover:decoration-signal-deep">
             prediction market aggregators
           </a>, and APIs for Polymarket, Kalshi, and beyond, checked by hand.
@@ -285,7 +272,6 @@
       </div>
 
       <div class="lg:col-span-4">
-        <!-- Quick inline search with Enter-to-navigate -->
         <div class="relative">
           <div class="flex items-center gap-2.5 rounded-xl border border-line-strong bg-card px-3.5 py-2.5 shadow-sm focus-within:border-fg">
             <svg class="h-4 w-4 flex-none text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -329,9 +315,12 @@
                         href="/tool/{match.slug}"
                         class="flex items-center justify-between gap-3 px-3.5 py-2.5 text-sm transition-colors {i === heroSelectedIndex ? 'bg-bg-sunken' : 'hover:bg-bg-sunken'}"
                       >
-                        <div class="min-w-0">
-                          <div class="truncate font-medium text-fg">{match.name}</div>
-                          <div class="truncate text-xs text-muted">{match.shortDescription}</div>
+                        <div class="flex min-w-0 items-center gap-2.5">
+                          <ToolMark name={match.name} category={match.category} size="sm" />
+                          <div class="min-w-0">
+                            <div class="truncate font-medium text-fg">{match.name}</div>
+                            <div class="truncate text-xs text-muted">{match.shortDescription}</div>
+                          </div>
                         </div>
                         <span class="flex-none font-mono text-[11px] text-muted">{match.category}</span>
                       </a>
@@ -345,7 +334,7 @@
       </div>
     </div>
 
-    <!-- Venue filter pills with live counts + curated /best/* links -->
+    <!-- Venue filter pills with live counts -->
     <div class="mt-8 flex flex-wrap items-center gap-2">
       <button
         type="button"
@@ -366,23 +355,6 @@
         </button>
       {/each}
     </div>
-
-    <!-- Quick guide links -->
-    <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[12px] text-muted">
-      <span class="uppercase tracking-wider text-faint">Guides:</span>
-      <a href="/best/prediction-market-aggregators" class="text-fg-2 hover:text-signal-deep transition-colors">
-        prediction market aggregators →
-      </a>
-      <a href="/best/polymarket-tools" class="text-fg-2 hover:text-signal-deep transition-colors">
-        Polymarket tools →
-      </a>
-      <a href="/best/kalshi-tools" class="text-fg-2 hover:text-signal-deep transition-colors">
-        Kalshi tools →
-      </a>
-      <a href="/best/prediction-market-platforms" class="text-fg-2 hover:text-signal-deep transition-colors">
-        Best platforms →
-      </a>
-    </div>
   </div>
 </section>
 
@@ -394,7 +366,7 @@
         Sponsor
       </span>
       <p class="text-[14px] text-fg-2">
-        <strong class="font-semibold text-fg">Feature your tool here</strong> — reach prediction market traders, quants, and builders on the homepage and category pages.
+        <strong class="font-semibold text-fg">Feature your tool here</strong> — reach prediction market traders, quants, and builders across the directory and weekly digest.
       </p>
     </div>
     <a
@@ -406,7 +378,7 @@
   </div>
 </section>
 
-<!-- New this week / Recently Added & Verified (Tabular Ledger) -->
+<!-- New this week / Recently Added & Verified (Tabular Ledger with ToolMark) -->
 <section id="recent" class="ng-wrap pt-12 sm:pt-16">
   <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
@@ -436,15 +408,22 @@
           {@const handle = getXHandle(tool.xUrl)}
           <tr class="group transition-colors hover:bg-bg-sunken/70">
             <td class="px-4 py-3">
-              <a href="/tool/{tool.slug}" class="font-medium text-fg group-hover:text-signal-deep transition-colors">
-                {tool.name}
-              </a>
-              {#if handle}
-                <span class="ml-2 font-mono text-[12px] text-muted">@{handle}</span>
-              {/if}
-              <p class="mt-0.5 line-clamp-1 max-w-md text-[12.5px] text-muted">
-                {tool.shortDescription}
-              </p>
+              <div class="flex items-center gap-3">
+                <ToolMark name={tool.name} category={tool.category} size="sm" />
+                <div class="min-w-0">
+                  <div>
+                    <a href="/tool/{tool.slug}" class="font-medium text-fg group-hover:text-signal-deep transition-colors">
+                      {tool.name}
+                    </a>
+                    {#if handle}
+                      <span class="ml-2 font-mono text-[12px] text-muted">@{handle}</span>
+                    {/if}
+                  </div>
+                  <p class="mt-0.5 line-clamp-1 max-w-md text-[12.5px] text-muted">
+                    {tool.shortDescription}
+                  </p>
+                </div>
+              </div>
             </td>
             <td class="px-4 py-3 font-mono text-[12px] text-fg-2 whitespace-nowrap">
               <a href="/category/{categoryToSlug(tool.category)}" class="hover:text-fg">
@@ -473,80 +452,168 @@
   </div>
 </section>
 
-<!-- Index Composition Chart + Polymarket Builder Pulse (v2.1 preview) -->
+<!-- Index Composition -->
 <section class="ng-wrap pt-12 sm:pt-16">
-  <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
-    <!-- Index composition (responsive, zero mobile clipping) -->
-    <div class="ng-card p-6 lg:col-span-7">
-      <div class="flex items-center justify-between gap-2">
-        <span class="eyebrow">Index Composition</span>
-        <span class="font-mono text-[12px] text-muted tnum">{totalCount} listings</span>
-      </div>
-      <h2 class="mt-2 font-sans text-[20px] font-semibold tracking-[-0.025em] text-fg">
-        Tools by category
-      </h2>
-
-      <div class="mt-5 space-y-3.5">
-        {#each categoryStats as cat}
-          <a href="/category/{cat.slug}" class="group block">
-            <div class="flex items-center justify-between gap-3 text-[13.5px]">
-              <span class="min-w-0 truncate font-medium text-fg group-hover:text-signal-deep transition-colors">
-                {cat.name}
-              </span>
-              <span class="flex flex-none items-center gap-2 font-mono text-[12px] text-muted tnum">
-                <span class="text-fg">{cat.count}</span>
-                <span class="w-12 text-right">{cat.share.toFixed(1)}%</span>
-              </span>
-            </div>
-            <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-bg-sunken">
-              <div
-                class="h-full rounded-full bg-fg transition-all duration-300 group-hover:bg-signal"
-                style="width: {Math.max(4, (cat.count / maxCategoryCount) * 100)}%"
-              ></div>
-            </div>
-          </a>
-        {/each}
-      </div>
-    </div>
-
-    <!-- Polymarket Builder Pulse placeholder (honest v2.1 teaser, zero fabricated numbers) -->
-    <div class="ng-card flex flex-col justify-between p-6 lg:col-span-5">
+  <div class="ng-card p-6 sm:p-8">
+    <div class="flex flex-wrap items-center justify-between gap-2">
       <div>
-        <div class="flex items-center justify-between gap-2">
-          <span class="eyebrow">Ecosystem Pulse</span>
-          <span class="rounded-full border border-line bg-bg-sunken px-2 py-0.5 font-mono text-[10.5px] uppercase tracking-wider text-muted">
-            Coming in v2.1
-          </span>
-        </div>
-        <h2 class="mt-2 font-sans text-[20px] font-semibold tracking-[-0.025em] text-fg">
-          Polymarket Builder metrics &amp; uptime
+        <span class="eyebrow">Index Composition</span>
+        <h2 class="mt-2 font-sans text-[22px] font-semibold tracking-[-0.025em] text-fg">
+          Tools by category
         </h2>
-        <p class="mt-2.5 text-[14px] leading-relaxed text-fg-2">
-          We're wiring live, verifiable ecosystem signals into the directory — no estimates or synthetic scores:
-        </p>
-        <ul class="mt-4 space-y-2.5 font-mono text-[12.5px] text-fg-2">
-          <li class="flex items-center gap-2.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-signal"></span>
-            Polymarket Builder Program volume leaderboard
-          </li>
-          <li class="flex items-center gap-2.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-signal"></span>
-            Weekly HTTP health &amp; active-status verification
-          </li>
-          <li class="flex items-center gap-2.5">
-            <span class="h-1.5 w-1.5 rounded-full bg-signal"></span>
-            Category velocity &amp; new-maker release tracker
-          </li>
-        </ul>
       </div>
-
-      <div class="mt-6 flex items-center justify-between border-t border-line pt-4 font-mono text-[12px] text-muted">
-        <span class="tnum">Verified: {latestVerified}</span>
-        <a href="/best/polymarket-tools" class="text-signal-deep hover:underline">
-          Browse Polymarket tools →
-        </a>
-      </div>
+      <span class="font-mono text-[12px] text-muted tnum">
+        {totalCount} listings · {activeCount} active
+      </span>
     </div>
+
+    <div class="mt-6 grid grid-cols-1 gap-x-8 gap-y-4 md:grid-cols-2">
+      {#each categoryStats as cat}
+        <a href="/category/{cat.slug}" class="group block">
+          <div class="flex items-center justify-between gap-3 text-[13.5px]">
+            <span class="min-w-0 truncate font-medium text-fg group-hover:text-signal-deep transition-colors">
+              {cat.name}
+            </span>
+            <span class="flex flex-none items-center gap-2 font-mono text-[12px] text-muted tnum">
+              <span class="text-fg">{cat.count}</span>
+              <span class="w-12 text-right">{cat.share.toFixed(1)}%</span>
+            </span>
+          </div>
+          <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-bg-sunken">
+            <div
+              class="h-full rounded-full bg-fg transition-all duration-300 group-hover:bg-signal"
+              style="width: {Math.max(4, (cat.count / maxCategoryCount) * 100)}%"
+            ></div>
+          </div>
+        </a>
+      {/each}
+    </div>
+  </div>
+</section>
+
+<!-- Guides & Research (Article-preview cards wired to real routes) -->
+<section id="guides" class="ng-wrap pt-12 sm:pt-16">
+  <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <span class="eyebrow">Guides &amp; Research</span>
+      <h2 class="h-section mt-2 text-fg">Decide faster. <em>Trade smarter.</em></h2>
+    </div>
+    <p class="max-w-md text-[14.5px] leading-relaxed text-fg-2">
+      Side-by-side comparisons and curated collections built directly from our open dataset.
+    </p>
+  </div>
+
+  <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
+    <!-- Card 1: Polymarket vs Kalshi (with live split bar cover) -->
+    <a
+      href="/compare/polymarket-vs-kalshi"
+      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
+    >
+      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
+        <div class="flex items-center justify-between font-mono text-[11px] text-muted tnum">
+          <span>Polymarket ({polyCount})</span>
+          <span>Kalshi ({kalshiCount})</span>
+        </div>
+        <div class="relative flex h-7 w-full overflow-hidden rounded-md border border-line-strong bg-card">
+          <div class="flex items-center justify-center bg-fg font-mono text-[11px] font-medium text-bg tnum" style="width: {polyShare}%">
+            {polyShare}%
+          </div>
+          <div class="w-[2px] flex-none bg-signal"></div>
+          <div class="flex flex-1 items-center justify-center font-mono text-[11px] text-muted tnum">
+            {100 - polyShare}%
+          </div>
+        </div>
+        <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted">Tool ecosystem share</span>
+      </div>
+      <div class="flex flex-1 flex-col justify-between p-5">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Comparison</span>
+          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
+            Polymarket vs Kalshi: fees, access &amp; tooling
+          </h3>
+          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
+            Regulated US exchange or crypto-native order book? A sourced breakdown of both venues.
+          </p>
+        </div>
+        <span class="mt-4 font-mono text-[12px] text-signal-deep">Read comparison →</span>
+      </div>
+    </a>
+
+    <!-- Card 2: Prediction Market Aggregators (prominent SEO anchor text!) -->
+    <a
+      href="/best/prediction-market-aggregators"
+      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
+    >
+      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
+        <span class="font-mono text-[10.5px] uppercase tracking-wider text-signal-deep">Cross-Venue Odds</span>
+        <div class="grid grid-cols-3 gap-1.5 font-mono text-[10.5px] text-fg-2">
+          <span class="rounded border border-line bg-card px-2 py-1 text-center">Polymarket</span>
+          <span class="rounded border border-line bg-card px-2 py-1 text-center">Kalshi</span>
+          <span class="rounded border border-line bg-card px-2 py-1 text-center">Manifold</span>
+        </div>
+        <span class="font-mono text-[11px] text-muted">Unified dashboards &amp; APIs</span>
+      </div>
+      <div class="flex flex-1 flex-col justify-between p-5">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Collection · 2026</span>
+          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
+            Best prediction market aggregators
+          </h3>
+          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
+            Compare live odds and route trades across Kalshi, Polymarket, and other venues from one view.
+          </p>
+        </div>
+        <span class="mt-4 font-mono text-[12px] text-signal-deep">Browse prediction market aggregators →</span>
+      </div>
+    </a>
+
+    <!-- Card 3: Best Prediction Market Platforms -->
+    <a
+      href="/best/prediction-market-platforms"
+      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
+    >
+      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
+        <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted">Edition · {BEST_OF_EDITION}</span>
+        <div class="font-serif italic text-[32px] leading-none text-fg">Top venues</div>
+        <span class="font-mono text-[11px] text-muted">Fees · Eligibility · Liquidity</span>
+      </div>
+      <div class="flex flex-1 flex-col justify-between p-5">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Annual Guide</span>
+          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
+            Best prediction market platforms ({BEST_OF_EDITION})
+          </h3>
+          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
+            Sourced comparison of leading real-money and play-money prediction market platforms.
+          </p>
+        </div>
+        <span class="mt-4 font-mono text-[12px] text-signal-deep">Read guide →</span>
+      </div>
+    </a>
+
+    <!-- Card 4: Learn Prediction Markets -->
+    <a
+      href="/learn/prediction-markets"
+      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
+    >
+      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
+        <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted">Primer</span>
+        <div class="font-serif italic text-[32px] leading-none text-fg">Yes / No</div>
+        <span class="font-mono text-[11px] text-muted">Mechanics · Resolution · Rules</span>
+      </div>
+      <div class="flex flex-1 flex-col justify-between p-5">
+        <div>
+          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Explainer</span>
+          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
+            What are prediction markets?
+          </h3>
+          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
+            How binary event contracts price probability, settle outcomes, and get regulated.
+          </p>
+        </div>
+        <span class="mt-4 font-mono text-[12px] text-signal-deep">Read primer →</span>
+      </div>
+    </a>
   </div>
 </section>
 
@@ -668,7 +735,7 @@
   {/if}
 </section>
 
-<!-- Newsletter Signup -->
+<!-- Newsletter Signup (sponsor-friendly copy) -->
 <section class="ng-wrap pt-12 sm:pt-16">
   <div class="rounded-2xl border border-line bg-bg-sunken p-6 sm:p-8 lg:p-10">
     <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
@@ -678,7 +745,7 @@
           New prediction market tools, once a week.
         </h2>
         <p class="mt-2 max-w-xl text-[14.5px] leading-relaxed text-fg-2">
-          A short Friday roundup of newly verified terminals, bots, and data tools — plus what went inactive. No hype, no sponsored filler.
+          A short Friday roundup of newly verified terminals, bots, data tools, and ecosystem highlights from across Polymarket, Kalshi, and beyond.
         </p>
       </div>
       <div class="lg:col-span-5">
@@ -708,7 +775,7 @@
   </div>
 </section>
 
-<!-- Open-source Submit Section + PR Diff + Listed Badge -->
+<!-- Open-source Submit Section + PR Diff + Static Listed-on Badge -->
 <section id="submit" class="ng-wrap pt-12 sm:pt-16">
   <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
     <div class="lg:col-span-5">
@@ -749,7 +816,6 @@
     </div>
 
     <div class="space-y-4 lg:col-span-7">
-      <!-- Clean PR diff block (path never wraps awkwardly) -->
       <div class="overflow-hidden rounded-xl border border-line bg-card shadow-sm">
         <div class="flex items-center justify-between gap-3 border-b border-line bg-bg-sunken px-4 py-2.5 font-mono text-[12px] text-muted">
           <span class="truncate whitespace-nowrap text-fg">src/lib/data/tools.json</span>
@@ -767,20 +833,47 @@
 <span class="text-yes">+ &#125;</span></code></pre>
       </div>
 
-      <!-- Listed-on badge preview -->
-      <div class="flex flex-col justify-between gap-4 rounded-xl border border-line bg-card p-5 sm:flex-row sm:items-center">
-        <div>
-          <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Maker Badge</div>
-          <div class="mt-2 inline-flex items-center gap-2.5 rounded-full border border-line-strong bg-bg px-3.5 py-1.5">
-            <SplitMark size={18} />
-            <span class="font-sans text-[13px] font-medium text-fg">
-              Listed on <span class="font-mono text-[12px] text-muted">predictiontools.directory</span>
-            </span>
+      <!-- Listed-on badge preview using static /badge.svg & /badge-dark.svg -->
+      <div class="rounded-xl border border-line bg-card p-5">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div>
+            <div class="flex items-center gap-3">
+              <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Maker Badge</span>
+              <div class="inline-flex rounded-full border border-line bg-bg-sunken p-0.5 font-mono text-[10.5px]">
+                <button
+                  type="button"
+                  on:click={() => (badgeTheme = "light")}
+                  class="rounded-full px-2 py-0.5 transition-colors {badgeTheme === 'light' ? 'bg-card text-fg shadow-sm' : 'text-muted hover:text-fg'}"
+                >
+                  Light
+                </button>
+                <button
+                  type="button"
+                  on:click={() => (badgeTheme = "dark")}
+                  class="rounded-full px-2 py-0.5 transition-colors {badgeTheme === 'dark' ? 'bg-card text-fg shadow-sm' : 'text-muted hover:text-fg'}"
+                >
+                  Dark
+                </button>
+              </div>
+            </div>
+            <div class="mt-3">
+              <img
+                src={badgeTheme === "dark" ? "/badge-dark.svg" : "/badge.svg"}
+                alt="Listed on predictiontools.directory"
+                width="248"
+                height="44"
+                class="block"
+              />
+            </div>
           </div>
+
+          <button type="button" on:click={copyBadge} class="ng-btn !h-9 !px-4 !text-[12.5px] flex-none">
+            {badgeCopied ? "Copied HTML ✓" : "Copy badge HTML"}
+          </button>
         </div>
-        <button type="button" on:click={copyBadge} class="ng-btn !h-8 !px-3.5 !text-[12.5px] flex-none">
-          {badgeCopied ? "Copied HTML ✓" : "Copy badge HTML"}
-        </button>
+        <p class="mt-3 font-mono text-[11px] text-muted">
+          Hosted assets: <code class="text-fg-2">/badge.svg</code> &amp; <code class="text-fg-2">/badge-dark.svg</code>
+        </p>
       </div>
     </div>
   </div>

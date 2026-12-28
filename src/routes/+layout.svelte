@@ -1,5 +1,6 @@
 <script lang="ts">
   import "../app.css";
+  import TopRibbon from "$lib/components/TopRibbon.svelte";
   import Navbar from "$lib/components/Navbar.svelte";
   import SearchModal from "$lib/components/SearchModal.svelte";
   import SplitMark from "$lib/components/SplitMark.svelte";
@@ -15,6 +16,7 @@
 </script>
 
 <div class="min-h-screen flex flex-col bg-bg text-fg selection:bg-signal-wash selection:text-fg">
+  <TopRibbon />
   <Navbar activeRoute={$page.url.pathname} onOpenSearch={() => (searchOpen = true)} />
   <SearchModal bind:open={searchOpen} />
 

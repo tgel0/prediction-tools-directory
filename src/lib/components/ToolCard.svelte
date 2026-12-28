@@ -1,5 +1,6 @@
 <script lang="ts">
   import { getXHandle, type Tool } from "$lib/data/schema";
+  import ToolMark from "./ToolMark.svelte";
 
   export let tool: Tool;
 
@@ -14,16 +15,19 @@
 >
   <div>
     <div class="flex items-start justify-between gap-3">
-      <div class="min-w-0">
-        <a
-          href="/tool/{tool.slug}"
-          class="font-sans text-[17px] font-semibold tracking-[-0.025em] text-fg transition-colors group-hover:text-signal-deep after:absolute after:inset-0"
-        >
-          {tool.name}
-        </a>
-        {#if handle}
-          <div class="mt-0.5 font-mono text-[12px] text-muted">@{handle}</div>
-        {/if}
+      <div class="flex min-w-0 items-center gap-3">
+        <ToolMark name={tool.name} category={tool.category} size="md" />
+        <div class="min-w-0">
+          <a
+            href="/tool/{tool.slug}"
+            class="block truncate font-sans text-[16.5px] font-semibold tracking-[-0.025em] text-fg transition-colors group-hover:text-signal-deep after:absolute after:inset-0"
+          >
+            {tool.name}
+          </a>
+          {#if handle}
+            <div class="mt-0.5 truncate font-mono text-[12px] text-muted">@{handle}</div>
+          {/if}
+        </div>
       </div>
 
       <div class="flex flex-none flex-wrap items-center justify-end gap-1.5">
@@ -39,7 +43,7 @@
       </div>
     </div>
 
-    <p class="mt-3 line-clamp-2 text-[14px] leading-relaxed text-fg-2">
+    <p class="mt-3.5 line-clamp-2 text-[14px] leading-relaxed text-fg-2">
       {tool.shortDescription}
     </p>
   </div>
