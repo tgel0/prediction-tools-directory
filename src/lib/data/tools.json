@@ -8372,5 +8372,41 @@
         "url": "https://hip4.io/stats"
       }
     ]
+  },
+  {
+    "id": "polygap-by-999-solutions",
+    "name": "PolyGap by 999 Solutions",
+    "slug": "polygap-by-999-solutions",
+    "shortDescription": "French desktop app comparing Polymarket odds with estimates from two AI analysts.",
+    "description": "PolyGap by 999 Solutions is a French-language desktop app for Polymarket research. Two AI analysts estimate probabilities without seeing the market odds, then challenge each other's reasoning, and PolyGap compares the result with Polymarket prices. Reports include dated sources, objections and limits. It is read-only, does not place bets or connect to a Polymarket account, and excludes sports, esports and crypto.",
+    "category": "Data & Analytics",
+    "url": "https://polygap.999solutions.fr/",
+    "xUrl": "https://polygap.999solutions.fr/",
+    "websiteName": "PolyGap by 999 Solutions",
+    "tags": [
+      "Polymarket",
+      "AI analysis",
+      "Research",
+      "Desktop app"
+    ],
+    "isPromoted": false,
+    "pricing": "Paid",
+    "pricingDetails": "€400 one-time license; analyses run via Claude Code on your own Claude plan. Access by request.",
+    "access": "Invite-only",
+    "status": "active",
+    "addedDate": "2026-12-28",
+    "lastVerified": "2026-12-28",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Desktop"
+    ],
+    "features": [
+      "Two AI probability estimates",
+      "Comparison with Polymarket odds",
+      "Reports with dated sources and objections",
+      "Read-only public address tracking"
+    ]
   }
 ]
