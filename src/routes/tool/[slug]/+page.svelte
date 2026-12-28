@@ -56,6 +56,10 @@
     $: isX = isXProfile(t.xUrl);
     $: xUsername = isX ? t.xUrl.replace(/\/+$/, "").split("/").pop() : null;
 
+    // xHandle values in tools.json are stored with a leading "@" (#100). Strip it so the
+    // link and label below never render "x.com/@handle" or "@@handle", whether or not it is present.
+    $: makerXHandle = t.xHandle ? t.xHandle.replace(/^@+/, "") : null;
+
     // Pricing badge styling
     function pricingStyle(pricing: string | undefined) {
         switch (pricing?.toLowerCase()) {
@@ -563,11 +567,11 @@
                             {#if t.xHandle}
                             <p class="text-gray-500 font-mono text-xs mb-4">
                                 <a
-                                    href="https://x.com/{t.xHandle}"
+                                    href="https://x.com/{makerXHandle}"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="hover:text-neon-green transition-colors"
-                                >@{t.xHandle}</a>
+                                >@{makerXHandle}</a>
                             </p>
                             {/if}
                             <div
