@@ -6165,7 +6165,7 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-12-14",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2026-12-28",
         "supportedMarkets": [
             "Kalshi",
             "Polymarket"
@@ -6175,7 +6175,7 @@
             "API",
             "MCP"
         ],
-        "apiAccess": "Read-only REST Data API (v1.2.0, base https://markets.precisionalgorithms.com/api/v1) and an MCP server. A keyless public endpoint returns up to 5 active markets; full access needs a paid plan and a key from Settings → API/MCP (60 req/hr on Precision+, 600 req/hr on Quant). Never places orders. Source: /developers/api, checked 2026-12-14.",
+        "apiAccess": "Precision’s REST data endpoints and MCP tool calls require a Precision API key. A free account includes eight read-only MCP tools and 30 requests per hour per account, shared with REST, on a daily selection of markets. Clients can connect and list MCP tools without a key. Neither interface can place orders.",
         "features": [
             "Model vs. Market Probability Gap",
             "Resolution Rule Checks",
@@ -7584,8 +7584,8 @@
         "id": "polyquant",
         "name": "PolyQuant",
         "slug": "polyquant",
-        "shortDescription": "Non-custodial Polymarket copy trading on Polygon with a public wallet board and waitlisted paper-trading beta.",
-        "description": "PolyQuant is a non-custodial copy-trading platform for Polymarket on Polygon. Users can pick Polymarket wallets and follow their trades in a paper-trading simulation, where copies stay on paper and no funds move. The guide and wallet board at https://polyquant.vip/start are public, while paper-trading sign-in is gated behind the closed-beta waitlist. Real-money copy trading is an invite-only beta, and access is subject to a geoblock.",
+        "shortDescription": "Non-custodial Polymarket copy trading on Polygon, live and open to everyone, with paper trading.",
+        "description": "PolyQuant is a non-custodial copy-trading platform for Polymarket on Polygon. It is live and open to everyone at https://polyquant.vip, with no waitlist. Users can pick Polymarket wallets or paste any address, test their setup in a paper-trading simulation where no funds move, and then go live with their own sizing and risk limits. Funds stay in the user's own wallet. Live copying is available where Polymarket allows new positions; elsewhere copies stay on paper.",
         "category": "AI Agents & Bots",
         "url": "https://polyquant.vip",
         "xUrl": "https://x.com/HiddenTerps",
@@ -7599,10 +7599,10 @@
         "isPromoted": false,
         "pricing": "Freemium",
         "pricingDetails": "Paper copies are free; live copy orders carry a 1% fee on top of Polymarket's fees.",
-        "access": "Invite-only",
+        "access": "Public",
         "status": "active",
         "addedDate": "2026-12-18",
-        "lastVerified": "2026-12-18",
+        "lastVerified": "2026-12-28",
         "blockchain": [
             "Polygon"
         ],
@@ -8308,6 +8308,86 @@
                 "label": "Docs",
                 "url": "https://docs.pots.market/"
             }
+        ]
+    },
+    {
+        "id": "hip4io",
+        "name": "hip4.io",
+        "slug": "hip4io",
+        "shortDescription": "Live odds, results and free datasets for HIP-4 prediction markets on Hyperliquid.",
+        "description": "hip4.io tracks HIP-4 prediction markets on Hyperliquid. It shows live chances for NFL, NBA and soccer games and for Fed rate decisions, plus daily volume since launch. Its record compares 629 games’ pregame prices with the final scores, with every game downloadable.",
+        "category": "Data & Analytics",
+        "url": "https://hip4.io/",
+        "websiteName": "hip4.io",
+        "tags": [
+            "Hyperliquid",
+            "HIP-4",
+            "Sports",
+            "Datasets"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free, with no account. Game pages link to Totalis for trading.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-28",
+        "lastVerified": "2026-12-28",
+        "supportedMarkets": [
+            "Hyperliquid"
+        ],
+        "platform": [
+            "Web"
+        ],
+        "features": [
+            "Live win chances by game",
+            "Fed rate odds and history",
+            "629-game accuracy study as CSV and JSON",
+            "Daily HIP-4 volume as CSV"
+        ],
+        "links": [
+            {
+                "label": "Accuracy study",
+                "url": "https://hip4.io/record"
+            },
+            {
+                "label": "Volume and data",
+                "url": "https://hip4.io/stats"
+            }
+        ]
+    },
+    {
+        "id": "polygap-by-999-solutions",
+        "name": "PolyGap by 999 Solutions",
+        "slug": "polygap-by-999-solutions",
+        "shortDescription": "French desktop app comparing Polymarket odds with estimates from two AI analysts.",
+        "description": "PolyGap by 999 Solutions is a French-language desktop app for Polymarket research. Two AI analysts estimate probabilities without seeing the market odds, then challenge each other's reasoning, and PolyGap compares the result with Polymarket prices. Reports include dated sources, objections and limits. It is read-only, does not place bets or connect to a Polymarket account, and excludes sports, esports and crypto.",
+        "category": "Data & Analytics",
+        "url": "https://polygap.999solutions.fr/",
+        "websiteName": "PolyGap by 999 Solutions",
+        "tags": [
+            "Polymarket",
+            "AI analysis",
+            "Research",
+            "Desktop app"
+        ],
+        "isPromoted": false,
+        "pricing": "Paid",
+        "pricingDetails": "€400 one-time license; analyses run via Claude Code on your own Claude plan. Access by request.",
+        "access": "Invite-only",
+        "status": "active",
+        "addedDate": "2026-12-28",
+        "lastVerified": "2026-12-28",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Desktop"
+        ],
+        "features": [
+            "Two AI probability estimates",
+            "Comparison with Polymarket odds",
+            "Reports with dated sources and objections",
+            "Read-only public address tracking"
         ]
     }
 ]
