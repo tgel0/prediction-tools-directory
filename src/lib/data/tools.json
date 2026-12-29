@@ -338,6 +338,42 @@
         ]
     },
     {
+        "id": "willthishappen",
+        "name": "WillThisHappen",
+        "slug": "willthishappen",
+        "shortDescription": "Live odds on 480 questions about the future, sourced from prediction markets.",
+        "description": "WillThisHappen tracks live probabilities for 480 questions across 10 topics, with each number showing its source and an as-of time. Browsing is free, and its public API works without a key for 100 calls per day.",
+        "category": "Data & Analytics",
+        "url": "https://www.willthishappen.com",
+        "tags": [
+            "Odds",
+            "Prediction Markets",
+            "Forecasting",
+            "API"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Browsing and the Observer plan are free. Analyst is $19 per month and adds move alerts and full history with CSV export.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2026-12-29",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "API"
+        ],
+        "features": [
+            "Live Probabilities",
+            "480 Questions Across 10 Topics",
+            "Public API",
+            "Move Alerts",
+            "Historical Data and CSV Export"
+        ],
+        "apiAccess": "Yes. The public API needs no key and allows 100 requests per day per IP address, with attribution."
+    },
+    {
         "id": "prediction-hunt",
         "name": "Prediction.com",
         "slug": "prediction-hunt",
