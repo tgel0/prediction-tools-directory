@@ -8408,5 +8408,48 @@
       "Reports with dated sources and objections",
       "Read-only public address tracking"
     ]
+  },
+  {
+    "id": "gribstream",
+    "name": "GribStream",
+    "slug": "gribstream",
+    "shortDescription": "Weather API for comparing current and archived forecasts across model runs.",
+    "description": "GribStream provides forecasts from NOAA, ECMWF and other agencies by location and time. Researchers can compare how the predicted temperature for the same hour changed between runs or count how many ensemble members exceed a threshold. Forecast initialization times and publication times can differ.",
+    "category": "Infrastructure & APIs",
+    "url": "https://gribstream.com/",
+    "xUrl": "https://x.com/GribStream",
+    "xHandle": "@GribStream",
+    "websiteName": "GribStream",
+    "tags": [
+      "Weather",
+      "Forecasts",
+      "API",
+      "Backtesting"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "The free plan includes 1,200 credits per day. Pro includes 48,000 daily credits for USD 9.90 per month.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-29",
+    "lastVerified": "2026-12-29",
+    "platform": [
+      "API"
+    ],
+    "features": [
+      "Location and time queries",
+      "Archived forecast runs",
+      "Ensemble member forecasts"
+    ],
+    "links": [
+      {
+        "label": "API documentation",
+        "url": "https://gribstream.com/docs"
+      },
+      {
+        "label": "Model coverage",
+        "url": "https://gribstream.com/models"
+      }
+    ]
   }
 ]
