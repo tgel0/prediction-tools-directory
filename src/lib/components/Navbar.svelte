@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte";
+  import { afterNavigate } from "$app/navigation";
   import SplitMark from "./SplitMark.svelte";
   import toolsData from "$lib/data/tools.json";
 
@@ -26,6 +27,23 @@
       localStorage.setItem("ptd-theme", theme);
     } catch {}
   }
+  // SvelteKit restores the pre-scroll position after cross-page anchor navigation.
+  // Realign those anchors below the taller mobile header.
+  afterNavigate(({ from, to, type }) => {
+    if (!to?.url.hash || !from || from.url.pathname === to.url.pathname || type === "popstate") return;
+    if (!window.matchMedia("(max-width: 1023.98px)").matches) return;
+    const hash = to.url.hash;
+    setTimeout(() => {
+      if (location.hash !== hash) return;
+      let id: string;
+      try {
+        id = decodeURIComponent(hash.slice(1));
+      } catch {
+        return;
+      }
+      document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
+    }, 50);
+  });
 </script>
 
 <header class="sticky top-0 z-40 border-b border-line bg-bg/92 backdrop-blur-md">
@@ -114,4 +132,93 @@
       </a>
     </div>
   </div>
+  <!-- Primary nav (mobile and tablet) -->
+  <nav aria-label="Mobile" class="border-t border-line lg:hidden">
+    <div class="mobile-nav ng-wrap">
+      <a
+        href="/#categories"
+        class:active={activeRoute.startsWith('/category')}
+        aria-current={activeRoute.startsWith('/category') ? 'page' : undefined}
+      >
+        Categories
+      </a>
+      <a
+        href="/best/prediction-market-aggregators"
+        aria-label="prediction market aggregators"
+        class:active={activeRoute === '/best/prediction-market-aggregators'}
+        aria-current={activeRoute === '/best/prediction-market-aggregators' ? 'page' : undefined}
+      >
+        Aggregators
+      </a>
+      <a
+        href="/compare"
+        class:active={isCompare}
+        aria-current={isCompare ? 'page' : undefined}
+      >
+        Compare
+      </a>
+      <a
+        href="/learn"
+        class:active={activeRoute.startsWith('/learn')}
+        aria-current={activeRoute.startsWith('/learn') ? 'page' : undefined}
+      >
+        Learn
+      </a>
+    </div>
+  </nav>
 </header>
+
+<style>
+  .mobile-nav {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 12px;
+    height: 40px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
+  .mobile-nav a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    white-space: nowrap;
+    color: var(--fg-2);
+    transition: color 0.15s var(--ease);
+  }
+
+  .mobile-nav a:hover,
+  .mobile-nav a.active {
+    color: var(--fg);
+  }
+
+  .mobile-nav a.active {
+    box-shadow: inset 0 -2px 0 var(--signal);
+  }
+
+  .mobile-nav a:focus-visible {
+    outline: 2px solid var(--signal);
+    outline-offset: 1px;
+    border-radius: 2px;
+  }
+
+  @media (min-width: 640px) {
+    .mobile-nav {
+      justify-content: flex-start;
+      gap: 28px;
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .mobile-nav {
+      gap: 6px;
+      font-size: 12px;
+      letter-spacing: -0.02em;
+    }
+  }
+</style>

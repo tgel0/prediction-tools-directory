@@ -652,3 +652,10 @@ html:not([data-theme="dark"]) .legacy-surface .text-gray-500 {
 .legal a:hover {
   color: var(--fg);
 }
+
+/* Keep anchor targets clear of the taller sticky header on smaller screens. */
+@media (max-width: 1023.98px) {
+  html {
+    scroll-padding-top: 106px;
+  }
+}

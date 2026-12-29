@@ -6,7 +6,7 @@
   <title>Terms of Use — predictiontools.directory</title>
   <meta
     name="description"
-    content="Terms of use for predictiontools.directory, an independent open-source directory of prediction market tools."
+    content="Terms of use for predictiontools.directory, an open-source directory of prediction market tools."
   />
   <link rel="canonical" href="https://predictiontools.directory/terms" />
 </svelte:head>
@@ -23,7 +23,7 @@
       <section>
         <h2 class="font-sans text-[18px] font-semibold text-fg">1. Informational Directory Only</h2>
         <p class="mt-2">
-          predictiontools.directory is an independent, informational index of third-party prediction market tools and platforms. Nothing on this site is financial, legal, or trading advice.
+          predictiontools.directory is an informational index of third-party prediction market tools and platforms. Nothing on this site is financial, legal, or trading advice.
         </p>
       </section>
 
