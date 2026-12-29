@@ -26,6 +26,7 @@ export async function GET() {
         '/submit',
         '/compare',
         '/learn',
+        '/brand',
         '/privacy',
         '/terms'
     ];

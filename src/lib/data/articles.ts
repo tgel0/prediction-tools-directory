@@ -42,6 +42,24 @@ export type ArticleCover =
 			kind: 'alts';
 			subject: string;
 			alternatives: string[];
+	  }
+	| {
+			/** Mosaic of platform monograms, one tile per platform in the directory. */
+			kind: 'mosaic';
+			eyebrow: string;
+			big: string;
+			unit?: string;
+			tiles: { name: string; initial: string; lead?: boolean; dim?: boolean }[];
+	  }
+	| {
+			/** Venues converging on one view: venue rows with how many of the tools list each. */
+			kind: 'converge';
+			eyebrow: string;
+			venues: { name: string; count: number }[];
+			moreVenues: number;
+			big: string;
+			unit: string;
+			target: string;
 	  };
 
 export type Article = {
@@ -89,6 +107,50 @@ const groupBars = (slug: string): number[] => {
 
 const collectionCount = (slug: string): number =>
 	landingPages().find((p) => p.slug === slug)?.tools.length ?? 0;
+
+const initialOf = (name: string): string => (name.match(/[A-Za-z0-9]/)?.[0] ?? '?').toUpperCase();
+
+/**
+ * Every platform in the directory, as mosaic tiles. Ordered by how many directory tools
+ * support the venue behind the platform (largest first), then by name. Polymarket and Kalshi are marked as lead tiles; platforms that are
+ * not active are dimmed.
+ */
+const platformTiles = () => {
+	const venueCounts = new Map<string, number>();
+	for (const tool of tools) {
+		for (const market of tool.supportedMarkets ?? []) {
+			venueCounts.set(market, (venueCounts.get(market) ?? 0) + 1);
+		}
+	}
+	return tools
+		.filter((tool) => tool.category === 'Platforms')
+		.map((tool) => {
+			const markets = tool.supportedMarkets ?? [];
+			return {
+				name: tool.name,
+				initial: initialOf(tool.name),
+				lead: tool.name === 'Polymarket' || tool.name === 'Kalshi',
+				dim: tool.status !== 'active',
+				size: Math.max(0, ...markets.map((m) => venueCounts.get(m) ?? 0))
+			};
+		})
+		.sort((a, b) => b.size - a.size || a.name.localeCompare(b.name))
+		.map(({ name, initial, lead, dim }) => ({ name, initial, lead, dim }));
+};
+
+/** Venues the aggregators on /best/prediction-market-aggregators list, by how many of them list each. */
+const aggregatorVenues = () => {
+	const page = landingPages().find((p) => p.slug === 'prediction-market-aggregators');
+	const list = page?.tools ?? [];
+	const counts = new Map<string, number>();
+	for (const tool of list) {
+		for (const market of tool.supportedMarkets ?? []) counts.set(market, (counts.get(market) ?? 0) + 1);
+	}
+	const sorted = [...counts.entries()]
+		.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+		.map(([name, count]) => ({ name, count }));
+	return { tools: list.length, venues: sorted };
+};
 
 const COLLECTION_COPY: Record<string, { title: string; dek: string; kicker: string }> = {
 	'prediction-market-aggregators': {
@@ -220,12 +282,12 @@ const editorialCompare = (): Article[] => [
 		dek: 'Sourced comparison of leading real-money and play-money prediction market platforms.',
 		cta: 'See the comparison',
 		cover: {
-			kind: 'edition',
+			kind: 'mosaic',
 			eyebrow: 'The ' + BEST_OF_EDITION + ' edition',
 			big: String(platformCount()),
 			unit: 'platforms',
-			// One bar per category, sized by how many tools it holds.
-			bars: categoryBars()
+			// One monogram tile per platform listed in the directory.
+			tiles: platformTiles()
 		}
 	},
 	{
@@ -258,13 +320,28 @@ const collectionArticles = (): Article[] =>
 			dek: copy.dek,
 			footerLabel: slug === 'prediction-market-aggregators' ? 'prediction market aggregators' : copy.title,
 			cta: slug === 'prediction-market-aggregators' ? 'Browse prediction market aggregators' : 'Browse collection',
-			cover: {
-				kind: 'edition' as const,
-				eyebrow: n + ' active tools',
-				big: String(n),
-				unit: 'tools',
-				bars: groupBars(slug)
-			}
+			cover:
+				slug === 'prediction-market-aggregators'
+					? (() => {
+							const { venues } = aggregatorVenues();
+							const shown = venues.slice(0, 7);
+							return {
+								kind: 'converge' as const,
+								eyebrow: venues.length + ' venues across ' + n + ' aggregators',
+								venues: shown,
+								moreVenues: venues.length - shown.length,
+								big: String(n),
+								unit: 'aggregators',
+								target: 'One view'
+							};
+						})()
+					: {
+							kind: 'edition' as const,
+							eyebrow: n + ' active tools',
+							big: String(n),
+							unit: 'tools',
+							bars: groupBars(slug)
+						}
 		};
 	});
 

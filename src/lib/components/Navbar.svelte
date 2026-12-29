@@ -8,6 +8,12 @@
 
   let theme: "light" | "dark" = "light";
 
+  // Compare holds the /compare pages and the /best/* roundups.
+  $: isCompare =
+    activeRoute === "/compare" ||
+    activeRoute.startsWith("/compare/") ||
+    (activeRoute.startsWith("/best/") && activeRoute !== "/best/prediction-market-aggregators");
+
   onMount(() => {
     const current = document.documentElement.dataset.theme;
     theme = current === "dark" ? "dark" : "light";
@@ -47,10 +53,18 @@
         prediction market aggregators
       </a>
       <a
-        href="/best/polymarket-tools"
-        class="transition-colors {activeRoute.startsWith('/best/') && activeRoute !== '/best/prediction-market-aggregators' ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+        href="/compare"
+        class="transition-colors {isCompare ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+        aria-current={isCompare ? 'page' : undefined}
       >
-        Guides
+        Compare
+      </a>
+      <a
+        href="/learn"
+        class="transition-colors {activeRoute.startsWith('/learn') ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+        aria-current={activeRoute.startsWith('/learn') ? 'page' : undefined}
+      >
+        Learn
       </a>
     </nav>
 

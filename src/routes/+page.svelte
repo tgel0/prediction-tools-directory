@@ -87,7 +87,6 @@
     };
   }).sort((a, b) => b.count - a.count);
 
-  const maxCategoryCount = Math.max(...categoryStats.map((c) => c.count), 1);
 
   // Hero instant search
   let heroQuery = "";
@@ -199,23 +198,6 @@
     }
   }
 
-  // Copyable badge snippet using static /badge.svg
-  let badgeTheme: "light" | "dark" = "light";
-  let badgeCopied = false;
-  $: badgeUrl =
-    badgeTheme === "dark"
-      ? "https://predictiontools.directory/badge-dark.svg"
-      : "https://predictiontools.directory/badge.svg";
-  $: badgeSnippet = `<a href="https://predictiontools.directory" target="_blank" rel="noopener"><img src="${badgeUrl}" alt="Listed on predictiontools.directory" width="248" height="44" /></a>`;
-
-  async function copyBadge() {
-    try {
-      await navigator.clipboard.writeText(badgeSnippet);
-      badgeCopied = true;
-      setTimeout(() => (badgeCopied = false), 2200);
-    } catch {}
-  }
-
   const pageTitle = "Prediction Market Tools Directory — Polymarket, Kalshi & More | predictiontools.directory";
   const pageDescription = `Discover ${totalCount} hand-verified prediction market tools: trading terminals, analytics dashboards, AI bots, aggregators, and APIs for Polymarket, Kalshi, Manifold, and more.`;
 </script>
@@ -256,7 +238,7 @@
 <section class="border-b border-line">
   <div class="ng-wrap py-12 sm:py-16 lg:py-20">
     <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-      <span class="eyebrow">Independent Index</span>
+      <span class="eyebrow">Index</span>
       <span class="font-mono text-[11.5px] text-muted tnum">
         {totalCount} tools ({activeCount} active) · Last verified {latestVerified}
       </span>
@@ -405,7 +387,7 @@
   </div>
 
   <div class="mt-6 overflow-x-auto rounded-xl border border-line bg-card shadow-sm">
-    <table class="w-full min-w-[640px] border-collapse text-left">
+    <table class="recent-table w-full min-w-[640px] border-collapse text-left">
       <thead>
         <tr class="border-b border-line bg-bg-sunken font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
           <th class="px-4 py-3 font-medium">Tool</th>
@@ -419,19 +401,19 @@
         {#each recentTools as tool (tool.slug)}
           {@const handle = getXHandle(tool.xUrl)}
           <tr class="group transition-colors hover:bg-bg-sunken/70">
-            <td class="px-4 py-3">
-              <div class="flex items-center gap-3">
+            <td class="recent-tool px-3 py-3 sm:px-4">
+              <div class="flex items-center gap-2.5 sm:gap-3">
                 <ToolMark name={tool.name} category={tool.category} size="sm" />
                 <div class="min-w-0">
                   <div>
-                    <a href="/tool/{tool.slug}" class="font-medium text-fg group-hover:text-signal-deep transition-colors">
+                    <a href="/tool/{tool.slug}" class="whitespace-nowrap font-medium text-fg group-hover:text-signal-deep transition-colors">
                       {tool.name}
                     </a>
                     {#if handle}
                       <span class="ml-2 font-mono text-[12px] text-muted">@{handle}</span>
                     {/if}
                   </div>
-                  <p class="mt-0.5 line-clamp-1 max-w-md text-[12.5px] text-muted">
+                  <p class="mt-0.5 line-clamp-2 text-[12.5px] leading-snug text-muted sm:line-clamp-1 sm:max-w-xl">
                     {tool.shortDescription}
                   </p>
                 </div>
@@ -461,45 +443,6 @@
         {/each}
       </tbody>
     </table>
-  </div>
-</section>
-
-<!-- Index Composition -->
-<section class="ng-wrap pt-12 sm:pt-16">
-  <div class="ng-card p-6 sm:p-8">
-    <div class="flex flex-wrap items-center justify-between gap-2">
-      <div>
-        <span class="eyebrow">Index Composition</span>
-        <h2 class="mt-2 font-sans text-[22px] font-semibold tracking-[-0.025em] text-fg">
-          Tools by category
-        </h2>
-      </div>
-      <span class="font-mono text-[12px] text-muted tnum">
-        {totalCount} listings · {activeCount} active
-      </span>
-    </div>
-
-    <div class="mt-6 grid grid-cols-1 gap-x-8 gap-y-4 md:grid-cols-2">
-      {#each categoryStats as cat}
-        <a href="/category/{cat.slug}" class="group block">
-          <div class="flex items-center justify-between gap-3 text-[13.5px]">
-            <span class="min-w-0 truncate font-medium text-fg group-hover:text-signal-deep transition-colors">
-              {cat.name}
-            </span>
-            <span class="flex flex-none items-center gap-2 font-mono text-[12px] text-muted tnum">
-              <span class="text-fg">{cat.count}</span>
-              <span class="w-12 text-right">{cat.share.toFixed(1)}%</span>
-            </span>
-          </div>
-          <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-bg-sunken">
-            <div
-              class="h-full rounded-full bg-fg transition-all duration-300 group-hover:bg-signal"
-              style="width: {Math.max(4, (cat.count / maxCategoryCount) * 100)}%"
-            ></div>
-          </div>
-        </a>
-      {/each}
-    </div>
   </div>
 </section>
 
@@ -661,34 +604,21 @@
   </div>
 </section>
 
-<!-- Open-source Submit Section + PR Diff + Static Listed-on Badge -->
+<!-- Open source -->
 <section id="submit" class="ng-wrap pt-12 sm:pt-16">
-  <div class="grid grid-cols-1 gap-8 lg:grid-cols-12">
-    <div class="lg:col-span-5">
-      <span class="eyebrow">Open Source · MIT</span>
-      <h2 class="h-section mt-2 text-fg">
-        Built in public on <em>GitHub</em>
-      </h2>
-      <p class="mt-3 text-[15px] leading-relaxed text-fg-2">
-        Every listing lives in one JSON file. Add your tool or update a record via pull request — or open a quick issue if you prefer not to touch code.
-      </p>
-
-      <ol class="mt-6 space-y-3 font-mono text-[13px] text-fg-2">
-        <li class="flex items-start gap-3">
-          <span class="flex h-6 w-6 flex-none items-center justify-center rounded-full border border-line-strong bg-card text-[11px] font-semibold text-fg">1</span>
-          <span>Fork the repo and append your entry to <code class="text-fg">tools.json</code>.</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="flex h-6 w-6 flex-none items-center justify-center rounded-full border border-line-strong bg-card text-[11px] font-semibold text-fg">2</span>
-          <span>Run <code class="text-fg">npm run validate:data</code> to check schema &amp; links.</span>
-        </li>
-        <li class="flex items-start gap-3">
-          <span class="flex h-6 w-6 flex-none items-center justify-center rounded-full border border-line-strong bg-card text-[11px] font-semibold text-fg">3</span>
-          <span>Open a PR — we verify by hand and ship to production.</span>
-        </li>
-      </ol>
-
-      <div class="mt-7 flex flex-wrap gap-3">
+  <div class="rounded-2xl border border-line bg-card p-6 sm:p-8 lg:p-10">
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+      <div class="lg:col-span-7">
+        <span class="eyebrow">Open Source · MIT</span>
+        <h2 class="h-section mt-2 text-fg">
+          Built in public on <em>GitHub</em>
+        </h2>
+        <p class="mt-3 max-w-xl text-[15px] leading-relaxed text-fg-2">
+          The whole directory is open source, and every change is reviewed in the open on GitHub.
+          Know a prediction market tool we're missing, or spotted something out of date? Tell us and we'll check it by hand.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-3 lg:col-span-5 lg:justify-end">
         <a href="/submit" class="ng-btn ng-btn-primary">Submit a tool</a>
         <a
           href="https://github.com/tgel0/prediction-tools-directory"
@@ -698,68 +628,6 @@
         >
           View on GitHub →
         </a>
-      </div>
-    </div>
-
-    <div class="space-y-4 lg:col-span-7">
-      <div class="overflow-hidden rounded-xl border border-line bg-card shadow-sm">
-        <div class="flex items-center justify-between gap-3 border-b border-line bg-bg-sunken px-4 py-2.5 font-mono text-[12px] text-muted">
-          <span class="truncate whitespace-nowrap text-fg">src/lib/data/tools.json</span>
-          <span class="flex-none text-yes tnum">+9 lines</span>
-        </div>
-        <pre class="overflow-x-auto p-4 font-mono text-[12px] leading-relaxed text-fg-2"><code><span class="text-yes">+ &#123;</span>
-<span class="text-yes">+   "id": "your-tool",</span>
-<span class="text-yes">+   "name": "Your Tool",</span>
-<span class="text-yes">+   "slug": "your-tool",</span>
-<span class="text-yes">+   "category": "Data &amp; Analytics",</span>
-<span class="text-yes">+   "url": "https://yourtool.xyz",</span>
-<span class="text-yes">+   "xUrl": "https://x.com/yourtool",</span>
-<span class="text-yes">+   "supportedMarkets": ["Polymarket", "Kalshi"],</span>
-<span class="text-yes">+   "pricing": "Free"</span>
-<span class="text-yes">+ &#125;</span></code></pre>
-      </div>
-
-      <!-- Listed-on badge preview using static /badge.svg & /badge-dark.svg -->
-      <div class="rounded-xl border border-line bg-card p-5">
-        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-          <div>
-            <div class="flex items-center gap-3">
-              <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Maker Badge</span>
-              <div class="inline-flex rounded-full border border-line bg-bg-sunken p-0.5 font-mono text-[10.5px]">
-                <button
-                  type="button"
-                  on:click={() => (badgeTheme = "light")}
-                  class="rounded-full px-2 py-0.5 transition-colors {badgeTheme === 'light' ? 'bg-card text-fg shadow-sm' : 'text-muted hover:text-fg'}"
-                >
-                  Light
-                </button>
-                <button
-                  type="button"
-                  on:click={() => (badgeTheme = "dark")}
-                  class="rounded-full px-2 py-0.5 transition-colors {badgeTheme === 'dark' ? 'bg-card text-fg shadow-sm' : 'text-muted hover:text-fg'}"
-                >
-                  Dark
-                </button>
-              </div>
-            </div>
-            <div class="mt-3">
-              <img
-                src={badgeTheme === "dark" ? "/badge-dark.svg" : "/badge.svg"}
-                alt="Listed on predictiontools.directory"
-                width="248"
-                height="44"
-                class="block"
-              />
-            </div>
-          </div>
-
-          <button type="button" on:click={copyBadge} class="ng-btn !h-9 !px-4 !text-[12.5px] flex-none">
-            {badgeCopied ? "Copied HTML ✓" : "Copy badge HTML"}
-          </button>
-        </div>
-        <p class="mt-3 font-mono text-[11px] text-muted">
-          Hosted assets: <code class="text-fg-2">/badge.svg</code> &amp; <code class="text-fg-2">/badge-dark.svg</code>
-        </p>
       </div>
     </div>
   </div>
@@ -792,3 +660,18 @@
     {/each}
   </div>
 </section>
+
+<style>
+  /* "New this week": on phones the Tool column takes most of the visible table,
+     so names stay on one line and more of each description shows before the
+     other columns scroll into view. */
+  @media (max-width: 640px) {
+    .recent-table {
+      min-width: 600px;
+    }
+    .recent-table .recent-tool {
+      width: 72vw;
+      min-width: 250px;
+    }
+  }
+</style>

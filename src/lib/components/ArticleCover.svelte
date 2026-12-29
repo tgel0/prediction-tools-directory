@@ -44,7 +44,51 @@
         <circle cx="392" cy="86" r="5" fill="var(--signal)" />
       </svg>
     </div>
-  {:else}
+  {:else if cover.kind === "mosaic"}
+    <div class="cv-mo">
+      <div class="mo-head">
+        <span class="eyebrow">{cover.eyebrow}</span>
+        <span class="mo-count"><b>{cover.big}</b>{#if cover.unit}<span>{cover.unit}</span>{/if}</span>
+      </div>
+      <div class="mo-grid">
+        {#each cover.tiles as tile}
+          <span class="mo-tile" class:lead={tile.lead} class:dim={tile.dim} title={tile.name}>
+            <span class="mo-i">{tile.initial}</span>
+            <span class="mo-n">{tile.name}</span>
+          </span>
+        {/each}
+      </div>
+    </div>
+  {:else if cover.kind === "converge"}
+    <div class="cv-cg">
+      <div class="cg-left">
+        <span class="eyebrow">{cover.eyebrow}</span>
+        <ul class="cg-list">
+          {#each cover.venues as venue}
+            <li>
+              <span class="cg-name">{venue.name}</span>
+              <span class="cg-track"><i style="width:{(venue.count / Math.max(1, cover.venues[0]?.count ?? 1)) * 100}%"></i></span>
+              <span class="cg-count">{venue.count}<span class="cg-of">/{cover.big}</span></span>
+            </li>
+          {/each}
+        </ul>
+        {#if cover.moreVenues > 0}
+          <span class="cg-more">+{cover.moreVenues} more venues</span>
+        {/if}
+      </div>
+      <span class="cg-lines-wrap"><svg class="cg-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        {#each cover.venues as _, i}
+          {@const y = 18 + (i + 0.5) * (64 / cover.venues.length)}
+          <path d="M0 {y} C 55 {y}, 45 50, 100 50" fill="none" stroke="var(--fg)" stroke-width="1" vector-effect="non-scaling-stroke" opacity={0.55 - i * 0.05} />
+        {/each}
+      </svg><span class="cg-node"></span></span>
+      <div class="cg-right">
+        <span class="cg-target">{cover.target}</span>
+        <span class="cg-big">{cover.big}</span>
+        <span class="cg-unit">{cover.unit}</span>
+      </div>
+    </div>
+  {:else if cover.kind === "alts"}
     <div class="cv-alt">
       <div class="subject">
         <span class="num">Alternatives to</span>
@@ -312,5 +356,264 @@
   .cv-alt .split {
     left: 50%;
     transform: translateX(-1.5px);
+  }
+
+  /* Cover: mosaic — one monogram tile per platform in the directory */
+  .cv-mo {
+    position: absolute;
+    inset: 0;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .ac-hero .cv-mo {
+    padding: 22px 24px;
+    gap: 14px;
+  }
+  .mo-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .mo-count {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--signal-deep);
+  }
+  .mo-count b {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 0.8;
+    letter-spacing: -0.04em;
+    color: var(--fg);
+  }
+  .ac-hero .mo-count b {
+    font-size: clamp(44px, 5.6vw, 84px);
+  }
+  .mo-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .ac-hero .mo-grid {
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .mo-tile {
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    border: 1px solid var(--fg);
+    border-radius: 6px;
+    background: var(--fg);
+    color: var(--bg);
+    overflow: hidden;
+    padding: 2px;
+  }
+  .mo-tile.lead {
+    background: var(--signal);
+    border-color: var(--signal);
+    color: #fff;
+  }
+  .mo-tile.dim {
+    background: transparent;
+    border: 1px dashed var(--line-strong);
+    color: var(--muted);
+  }
+  .mo-i {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 17px;
+    line-height: 1;
+  }
+  .ac-hero .mo-i {
+    font-size: clamp(18px, 2.2vw, 30px);
+  }
+  .mo-n {
+    display: none;
+    max-width: 100%;
+    font-family: var(--mono);
+    font-size: 9px;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    opacity: 0.75;
+  }
+  .ac-hero .mo-n {
+    display: block;
+  }
+  @media (max-width: 640px) {
+    .ac-hero .mo-grid {
+      grid-template-columns: repeat(11, minmax(0, 1fr));
+      grid-template-rows: repeat(4, minmax(0, 1fr));
+      gap: 3px;
+    }
+    .ac-hero .mo-n {
+      display: none;
+    }
+    .mo-grid {
+      grid-template-columns: repeat(11, minmax(0, 1fr));
+      grid-template-rows: repeat(4, minmax(0, 1fr));
+      gap: 3px;
+    }
+  }
+
+  /* Cover: converge — venues flowing into one view */
+  .cv-cg {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) 28px minmax(0, 0.8fr);
+  }
+  .ac-hero .cv-cg {
+    grid-template-columns: minmax(0, 1.1fr) minmax(60px, 0.5fr) minmax(0, 0.7fr);
+  }
+  .cg-left {
+    display: flex;
+    flex-direction: column;
+    padding: 14px 12px 12px 14px;
+    min-width: 0;
+    background: var(--bg-sunken);
+  }
+  .ac-hero .cg-left {
+    padding: 22px 20px 18px 24px;
+  }
+  .cg-list {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    min-height: 0;
+  }
+  .cg-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 34px auto;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+  .ac-hero .cg-list li {
+    grid-template-columns: minmax(90px, 0.9fr) minmax(0, 1.2fr) auto;
+    gap: 12px;
+  }
+  .cg-name {
+    font-size: 11.5px;
+    font-weight: 520;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--fg);
+  }
+  .ac-hero .cg-name {
+    font-size: clamp(13px, 1.4vw, 18px);
+  }
+  .cg-track {
+    display: block;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--line);
+    overflow: hidden;
+  }
+  .ac-hero .cg-track {
+    height: 6px;
+  }
+  .cg-track i {
+    display: block;
+    height: 100%;
+    background: var(--fg);
+    border-radius: 2px;
+  }
+  .cg-list li:first-child .cg-track i,
+  .cg-list li:nth-child(2) .cg-track i {
+    background: var(--fg);
+  }
+  .cg-count {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--fg);
+    font-variant-numeric: tabular-nums;
+  }
+  .cg-of {
+    color: var(--muted);
+  }
+  .cg-more {
+    margin-top: 4px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--muted);
+  }
+  .cg-lines {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-sunken);
+  }
+  .cg-right {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 14px 12px;
+    background: var(--fg);
+    color: var(--bg);
+    min-width: 0;
+  }
+  .ac-hero .cg-right {
+    padding: 22px 24px;
+  }
+  .cg-target {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.75;
+  }
+  .cg-big {
+    font-family: var(--serif);
+    font-size: 56px;
+    line-height: 0.85;
+    letter-spacing: -0.04em;
+  }
+  .ac-hero .cg-big {
+    font-size: clamp(72px, 10vw, 150px);
+  }
+  .cg-unit {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--signal);
+  }
+  .cg-node {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    margin-top: -5px;
+    margin-right: -5px;
+    border-radius: 50%;
+    background: var(--signal);
+    z-index: 2;
+  }
+  .cg-lines-wrap {
+    position: relative;
+    display: block;
+    background: var(--bg-sunken);
   }
 </style>

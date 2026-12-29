@@ -7,7 +7,18 @@
   import { CATEGORIES, categoryToSlug } from "$lib/data/schema";
   import { articlesIn } from "$lib/data/articles";
 
-  const compareLinks = articlesIn("compare").map((a) => ({ href: a.href, label: a.footerLabel ?? a.title }));
+  // The footer lists the main comparisons only; the rest are one click away on /compare.
+  const FOOTER_COMPARE = [
+    "/compare/polymarket-vs-kalshi",
+    "/best/prediction-market-aggregators",
+    "/best/prediction-market-platforms",
+    "/best/polymarket-tools",
+    "/best/kalshi-tools"
+  ];
+  const allCompare = articlesIn("compare");
+  const compareLinks = FOOTER_COMPARE.map((href) => allCompare.find((a) => a.href === href))
+    .filter((a): a is (typeof allCompare)[number] => Boolean(a))
+    .map((a) => ({ href: a.href, label: a.footerLabel ?? a.title }));
   const learnLinks = articlesIn("learn").map((a) => ({ href: a.href, label: a.footerLabel ?? a.title }));
 
   let searchOpen = false;
@@ -32,8 +43,8 @@
       <div class="foot-grid">
         <div class="foot-about">
           <p>
-            The open-source index of tools for prediction markets. Independent, neutral, and not
-            affiliated with any venue.
+            The open-source index of tools for prediction markets. Neutral, and not affiliated
+            with any venue.
           </p>
           <p class="foot-trust">Tools belong to their makers.</p>
         </div>
@@ -68,6 +79,7 @@
           <a href="/submit">Submit a tool</a>
           <a href="https://x.com/predictiontools" target="_blank" rel="noopener noreferrer">Follow on X</a>
           <a href="/rss.xml">RSS feed</a>
+          <a href="/brand">Brand kit</a>
           <a href="mailto:support@predictiontools.directory?subject=Change%20or%20removal%20request">Request a change or removal</a>
         </nav>
       </div>
@@ -75,7 +87,7 @@
       <div class="giant" aria-hidden="true">predictiontools<span class="tld">.directory</span></div>
 
       <div class="legal">
-        <span>&copy; {new Date().getFullYear()} predictiontools.directory · MIT licensed data</span>
+        <span>&copy; {Math.max(2027, new Date().getFullYear())} predictiontools.directory · MIT licensed data</span>
         <span class="legal-links">
           <a href="mailto:support@predictiontools.directory">support@predictiontools.directory</a>
           <span aria-hidden="true">·</span>
