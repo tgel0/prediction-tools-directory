@@ -251,7 +251,7 @@
     color: var(--fg);
   }
   .ac-card .cv-cu .lab {
-    right: 96px;
+    right: 140px;
   }
   .ac-hero .cv-cu .val {
     font-size: clamp(34px, 4.6vw, 60px);
