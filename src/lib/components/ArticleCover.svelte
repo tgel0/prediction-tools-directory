@@ -231,6 +231,7 @@
     position: absolute;
     left: 22px;
     top: 20px;
+    right: 120px;
     z-index: 1;
     font-family: var(--mono);
     font-size: 12px;
@@ -248,6 +249,9 @@
     line-height: 1;
     letter-spacing: -0.06em;
     color: var(--fg);
+  }
+  .ac-card .cv-cu .lab {
+    right: 96px;
   }
   .ac-hero .cv-cu .val {
     font-size: clamp(34px, 4.6vw, 60px);
