@@ -1,4 +1,5 @@
 <script lang="ts">
+	import ArticleHero from '$lib/components/ArticleHero.svelte';
 	import type { PageData } from './$types';
 	import type { Tool } from '$lib/data/schema';
 
@@ -141,18 +142,20 @@
 	<nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
 		<ol class="flex items-center space-x-2 text-dim-gray">
 			<li>
-				<a href="/" class="hover:text-white transition-colors uppercase">HOME</a>
+				<a href="/" class="hover:text-white transition-colors">Home</a>
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<span class="text-gray-500 uppercase">COMPARE</span>
+				<a href="/compare" class="text-gray-500 uppercase hover:text-white transition-colors">Compare</a>
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<span class="text-white uppercase">{a.name} VS {b.name}</span>
+				<span class="text-white uppercase">{a.name} vs {b.name}</span>
 			</li>
 		</ol>
 	</nav>
+
+	<ArticleHero href="/compare/{pair.slug}" />
 
 	<!-- Hero -->
 	<header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -160,7 +163,7 @@
 			class="text-3xl sm:text-5xl font-black font-sans tracking-tighter text-white uppercase leading-tight"
 		>
 			<span class="text-neon-green">{a.name}</span>
-			<span class="text-gray-600 mx-3 text-4xl">VS</span>
+			<span class="text-gray-600 mx-3 text-4xl">vs</span>
 			<span class="text-neon-blue">{b.name}</span>
 		</h1>
 		<p class="text-lg text-gray-300 max-w-3xl font-mono leading-relaxed">
@@ -490,4 +493,5 @@
 			</li>
 		</ul>
 	</section>
+	<ArticleHero href={"/compare/" + pair.slug} part="related" />
 </div>

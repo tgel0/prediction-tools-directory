@@ -5,7 +5,19 @@
   import ToolCard from "$lib/components/ToolCard.svelte";
   import ToolMark from "$lib/components/ToolMark.svelte";
   import { CATEGORIES, categoryToSlug, getXHandle, type Tool } from "$lib/data/schema";
-  import { BEST_OF_EDITION } from "$lib/data/best-of";
+  import ArticleCard from "$lib/components/ArticleCard.svelte";
+  import { articleByHref, articlesIn, type Article } from "$lib/data/articles";
+
+  const compareArticles = articlesIn("compare");
+  const learnArticles = articlesIn("learn");
+  const homeArticles = [
+    "/compare/polymarket-vs-kalshi",
+    "/best/prediction-market-aggregators",
+    "/best/prediction-market-platforms",
+    "/learn/prediction-markets"
+  ]
+    .map((href) => articleByHref(href))
+    .filter((a): a is Article => Boolean(a));
 
   const allTools = toolsData as unknown as Tool[];
   const categoryDescriptions: Record<string, string> = categoriesData;
@@ -491,132 +503,6 @@
   </div>
 </section>
 
-<!-- Guides & Research (Article-preview cards wired to real routes) -->
-<section id="guides" class="ng-wrap pt-12 sm:pt-16">
-  <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-    <div>
-      <span class="eyebrow">Guides &amp; Research</span>
-      <h2 class="h-section mt-2 text-fg">Decide faster. <em>Trade smarter.</em></h2>
-    </div>
-    <p class="max-w-md text-[14.5px] leading-relaxed text-fg-2">
-      Side-by-side comparisons and curated collections built directly from our open dataset.
-    </p>
-  </div>
-
-  <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
-    <!-- Card 1: Polymarket vs Kalshi (with live split bar cover) -->
-    <a
-      href="/compare/polymarket-vs-kalshi"
-      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
-    >
-      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
-        <div class="flex items-center justify-between font-mono text-[11px] text-muted tnum">
-          <span>Polymarket ({polyCount})</span>
-          <span>Kalshi ({kalshiCount})</span>
-        </div>
-        <div class="relative flex h-7 w-full overflow-hidden rounded-md border border-line-strong bg-card">
-          <div class="flex items-center justify-center bg-fg font-mono text-[11px] font-medium text-bg tnum" style="width: {polyShare}%">
-            {polyShare}%
-          </div>
-          <div class="w-[2px] flex-none bg-signal"></div>
-          <div class="flex flex-1 items-center justify-center font-mono text-[11px] text-muted tnum">
-            {100 - polyShare}%
-          </div>
-        </div>
-        <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted">Tool ecosystem share</span>
-      </div>
-      <div class="flex flex-1 flex-col justify-between p-5">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Comparison</span>
-          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
-            Polymarket vs Kalshi: fees, access &amp; tooling
-          </h3>
-          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
-            Regulated US exchange or crypto-native order book? A sourced breakdown of both venues.
-          </p>
-        </div>
-        <span class="mt-4 font-mono text-[12px] text-signal-deep">Read comparison →</span>
-      </div>
-    </a>
-
-    <!-- Card 2: Prediction Market Aggregators (prominent SEO anchor text!) -->
-    <a
-      href="/best/prediction-market-aggregators"
-      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
-    >
-      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
-        <span class="font-mono text-[10.5px] uppercase tracking-wider text-signal-deep">Cross-Venue Odds</span>
-        <div class="grid grid-cols-3 gap-1.5 font-mono text-[10.5px] text-fg-2">
-          <span class="rounded border border-line bg-card px-2 py-1 text-center">Polymarket</span>
-          <span class="rounded border border-line bg-card px-2 py-1 text-center">Kalshi</span>
-          <span class="rounded border border-line bg-card px-2 py-1 text-center">Manifold</span>
-        </div>
-        <span class="font-mono text-[11px] text-muted">Unified dashboards &amp; APIs</span>
-      </div>
-      <div class="flex flex-1 flex-col justify-between p-5">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Collection · 2026</span>
-          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
-            Best prediction market aggregators
-          </h3>
-          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
-            Compare live odds and route trades across Kalshi, Polymarket, and other venues from one view.
-          </p>
-        </div>
-        <span class="mt-4 font-mono text-[12px] text-signal-deep">Browse prediction market aggregators →</span>
-      </div>
-    </a>
-
-    <!-- Card 3: Best Prediction Market Platforms -->
-    <a
-      href="/best/prediction-market-platforms"
-      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
-    >
-      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
-        <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted">Edition · {BEST_OF_EDITION}</span>
-        <div class="font-serif italic text-[32px] leading-none text-fg">Top venues</div>
-        <span class="font-mono text-[11px] text-muted">Fees · Eligibility · Liquidity</span>
-      </div>
-      <div class="flex flex-1 flex-col justify-between p-5">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Annual Guide</span>
-          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
-            Best prediction market platforms ({BEST_OF_EDITION})
-          </h3>
-          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
-            Sourced comparison of leading real-money and play-money prediction market platforms.
-          </p>
-        </div>
-        <span class="mt-4 font-mono text-[12px] text-signal-deep">Read guide →</span>
-      </div>
-    </a>
-
-    <!-- Card 4: Learn Prediction Markets -->
-    <a
-      href="/learn/prediction-markets"
-      class="ng-card group flex flex-col overflow-hidden transition-all hover:-translate-y-0.5 hover:shadow-md"
-    >
-      <div class="flex h-32 flex-col justify-between border-b border-line bg-bg-sunken p-4">
-        <span class="font-mono text-[10.5px] uppercase tracking-wider text-muted">Primer</span>
-        <div class="font-serif italic text-[32px] leading-none text-fg">Yes / No</div>
-        <span class="font-mono text-[11px] text-muted">Mechanics · Resolution · Rules</span>
-      </div>
-      <div class="flex flex-1 flex-col justify-between p-5">
-        <div>
-          <span class="font-mono text-[11px] uppercase tracking-wider text-muted">Explainer</span>
-          <h3 class="mt-1.5 font-sans text-[18px] font-semibold leading-snug tracking-[-0.025em] text-fg group-hover:text-signal-deep transition-colors">
-            What are prediction markets?
-          </h3>
-          <p class="mt-2 text-[13.5px] leading-relaxed text-fg-2">
-            How binary event contracts price probability, settle outcomes, and get regulated.
-          </p>
-        </div>
-        <span class="mt-4 font-mono text-[12px] text-signal-deep">Read primer →</span>
-      </div>
-    </a>
-  </div>
-</section>
-
 <!-- Category Directory Rows -->
 <section id="categories" class="ng-wrap pt-12 sm:pt-16">
   <span class="eyebrow">Taxonomy</span>
@@ -876,5 +762,33 @@
         </p>
       </div>
     </div>
+  </div>
+</section>
+
+
+<!-- Compare & Learn (article cards with the brand-book covers), at the bottom of the page -->
+<section id="guides" class="ng-wrap pt-12 sm:pt-16">
+  <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+    <div>
+      <span class="eyebrow">Compare &amp; Learn</span>
+      <h2 class="h-section mt-2 text-fg">Decide faster. <em>Trade smarter.</em></h2>
+    </div>
+    <div class="flex flex-col gap-3 sm:items-end">
+      <p class="max-w-md text-[14.5px] leading-relaxed text-fg-2 sm:text-right">
+        Side-by-side comparisons and explainers, built on the same open dataset — so every claim links back to a source.
+      </p>
+      <div class="flex flex-wrap gap-2">
+        <a href="/compare" class="ng-pill">Compare <span class="font-mono text-[11px] opacity-70 tnum">{compareArticles.length}</span></a>
+        <a href="/learn" class="ng-pill">Learn <span class="font-mono text-[11px] opacity-70 tnum">{learnArticles.length}</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
+    {#each homeArticles as article, i (article.href)}
+      <div class={i === 0 ? "lg:col-span-1" : ""}>
+        <ArticleCard {article} />
+      </div>
+    {/each}
   </div>
 </section>

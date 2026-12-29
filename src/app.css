@@ -351,3 +351,304 @@ html:not([data-theme="dark"]) .legacy-surface .text-gray-400,
 html:not([data-theme="dark"]) .legacy-surface .text-gray-500 {
   color: var(--muted) !important;
 }
+
+
+/* ==========================================================================
+   Articles — Neutral ground reading surface for the legacy editorial pages
+   (/compare/*, /learn/*, /best/prediction-market-platforms,
+   /best/custom-index-creation-tools). Ink on paper, sentence case, sans body,
+   mono only for metadata; Signal is kept for links and the cover split.
+   ========================================================================== */
+.legacy-surface {
+  padding-top: 28px;
+}
+.legacy-surface > div {
+  max-width: 1080px;
+}
+.legacy-surface,
+.legacy-surface .font-mono {
+  font-family: var(--sans);
+}
+.legacy-surface nav[aria-label="Breadcrumb"],
+.legacy-surface nav[aria-label="Breadcrumb"] * {
+  font-family: var(--mono) !important;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  text-transform: none !important;
+}
+.legacy-surface .uppercase {
+  text-transform: none;
+}
+.legacy-surface [class*="tracking-widest"],
+.legacy-surface [class*="tracking-wider"] {
+  letter-spacing: 0.01em;
+}
+
+/* Headings */
+.legacy-surface h1 {
+  font-family: var(--sans);
+  font-weight: 600 !important;
+  font-size: clamp(36px, 5.2vw, 64px) !important;
+  line-height: 1 !important;
+  letter-spacing: -0.045em !important;
+  color: var(--fg) !important;
+  text-wrap: balance;
+}
+.legacy-surface h1 span {
+  color: var(--fg) !important;
+}
+.legacy-surface h1 span.text-gray-600,
+.legacy-surface h1 span.text-gray-500 {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--muted) !important;
+  letter-spacing: -0.02em;
+}
+.legacy-surface h2 {
+  font-family: var(--sans) !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.03em !important;
+  text-transform: none !important;
+  color: var(--fg) !important;
+  line-height: 1.15;
+}
+.legacy-surface h2.text-2xl,
+.legacy-surface h2.text-xl {
+  font-size: clamp(22px, 2.4vw, 30px) !important;
+}
+.legacy-surface h2.text-sm {
+  font-family: var(--mono) !important;
+  font-size: 11.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--muted) !important;
+}
+.legacy-surface h3 {
+  font-family: var(--sans) !important;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+/* Terminal glyphs that prefixed headings */
+.legacy-surface h2 > span:first-child[aria-hidden],
+.legacy-surface h2 > span.mr-2:first-child,
+.legacy-surface h2 > span.mr-3:first-child,
+.legacy-surface h3 > span.mr-2:first-child {
+  display: none;
+}
+
+/* Body copy: sans, comfortable measure */
+.legacy-surface p,
+.legacy-surface li,
+.legacy-surface dd {
+  letter-spacing: -0.008em;
+}
+.legacy-surface p.font-mono,
+.legacy-surface li.font-mono,
+.legacy-surface div.font-mono {
+  line-height: 1.6;
+}
+.legacy-surface .text-lg.font-mono {
+  font-size: 18px;
+  color: var(--fg-2);
+}
+
+/* Panels: paper cards with hairlines instead of terminal boxes */
+.legacy-surface [class*="bg-terminal-dark"],
+.legacy-surface [class*="bg-terminal-black"] {
+  background-color: var(--card) !important;
+}
+.legacy-surface [class*="border-terminal-slate"],
+.legacy-surface [class*="border-neon-green"],
+.legacy-surface [class*="border-neon-blue"],
+.legacy-surface .border-gray-600 {
+  border-color: var(--line) !important;
+}
+.legacy-surface div.border.p-6,
+.legacy-surface div.border.p-5,
+.legacy-surface div.border.p-4,
+.legacy-surface div.border.overflow-x-auto,
+.legacy-surface div.border.overflow-hidden,
+.legacy-surface a.border.p-4 {
+  border-radius: var(--r);
+}
+.legacy-surface [class*="border-l-2"] {
+  border-left-color: var(--line-strong) !important;
+}
+.legacy-surface [class*="border-l-2"][class*="neon-green"] {
+  border-left-color: var(--fg) !important;
+}
+.legacy-surface header {
+  border-bottom-color: var(--line) !important;
+}
+
+/* Colour: no venue-style accents. Neon aliases resolve to ink; links keep Signal. */
+.legacy-surface .text-neon-green,
+.legacy-surface .text-neon-blue,
+.legacy-surface .text-white {
+  color: var(--fg) !important;
+}
+.legacy-surface a.text-neon-green,
+.legacy-surface a.text-neon-blue,
+.legacy-surface a .text-neon-green,
+.legacy-surface a .text-neon-blue {
+  color: var(--signal-deep) !important;
+}
+.legacy-surface a.border-neon-green {
+  border-color: var(--inverse-bg) !important;
+  background: var(--inverse-bg);
+  color: var(--inverse-fg) !important;
+  border-radius: 999px;
+  font-family: var(--sans);
+  text-transform: none;
+}
+.legacy-surface a.border-neon-green:hover {
+  background: var(--signal) !important;
+  border-color: var(--signal) !important;
+  color: #fff !important;
+}
+.legacy-surface .text-gray-300,
+.legacy-surface .text-gray-200 {
+  color: var(--fg-2) !important;
+}
+.legacy-surface .text-gray-400,
+.legacy-surface .text-gray-500,
+.legacy-surface .text-gray-600,
+.legacy-surface .text-dim-gray {
+  color: var(--muted) !important;
+}
+
+/* Tables: mono figures, hairline rules, sunken header */
+.legacy-surface table {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+}
+.legacy-surface thead,
+.legacy-surface thead tr,
+.legacy-surface th {
+  background-color: var(--bg-sunken) !important;
+  color: var(--muted) !important;
+  font-weight: 500;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+  font-size: 11px;
+}
+.legacy-surface div:has(> table) {
+  border-radius: var(--r);
+  border-color: var(--line) !important;
+}
+
+/* Small labels inside cards stay mono */
+.legacy-surface p.text-xs.uppercase,
+.legacy-surface span.uppercase.tracking-wider,
+.legacy-surface span.uppercase.tracking-widest,
+.legacy-surface h2.text-sm {
+  font-family: var(--mono) !important;
+}
+
+/* Footer — prototype layout: five columns, giant wordmark, mono legal line */
+.ng-footer {
+  margin-top: clamp(64px, 8vw, 112px);
+  padding: clamp(56px, 8vw, 112px) 0 36px;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+}
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.4fr repeat(4, minmax(0, 1fr));
+  gap: 28px;
+  padding-bottom: 56px;
+}
+@media (max-width: 980px) {
+  .foot-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .foot-about {
+    grid-column: 1 / -1;
+  }
+}
+.foot-about p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--fg-2);
+  max-width: 24em;
+  letter-spacing: -0.01em;
+}
+.foot-about .foot-trust {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.foot-grid h2 {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+.foot-grid nav a {
+  display: block;
+  font-size: 14px;
+  color: var(--fg-2);
+  padding: 5px 0;
+  letter-spacing: -0.01em;
+  transition: color 0.18s var(--ease);
+}
+.foot-grid nav a:hover {
+  color: var(--signal-deep);
+}
+.foot-grid nav a.foot-all {
+  color: var(--fg);
+  font-weight: 520;
+}
+.giant {
+  font-family: var(--sans);
+  font-weight: 640;
+  font-size: clamp(40px, 10.6vw, 152px);
+  line-height: 0.8;
+  letter-spacing: -0.072em;
+  white-space: nowrap;
+  margin: 0 -0.04em;
+  user-select: none;
+  display: flex;
+  align-items: flex-end;
+  color: var(--fg);
+}
+.giant .tld {
+  font-family: var(--mono);
+  font-weight: 450;
+  font-size: 0.14em;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--muted);
+  margin: 0 0 0.32em 0.2em;
+}
+.legal {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  margin-top: 32px;
+  padding-top: 20px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+.legal-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.legal a:hover {
+  color: var(--fg);
+}

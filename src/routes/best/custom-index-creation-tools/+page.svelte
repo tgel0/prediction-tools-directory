@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ArticleHero from '$lib/components/ArticleHero.svelte';
   import { CUSTOM_INDEX_EDITION, CUSTOM_INDEX_NEXT_REVIEW } from '$lib/data/best-of';
 
   // This page is a dated edition of its own (the index-market edition, not the platforms one).
@@ -301,17 +302,19 @@
   <!-- Breadcrumb -->
   <nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
     <ol class="flex items-center space-x-2 text-dim-gray">
-      <li><a href="/" class="hover:text-white transition-colors uppercase">HOME</a></li>
+      <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-gray-500 uppercase">BEST</span>
+        <a href="/compare" class="text-gray-500 uppercase hover:text-white transition-colors">Compare</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-white uppercase">CUSTOM INDEX CREATION</span>
+        <span class="text-white uppercase">Custom index creation</span>
       </li>
     </ol>
   </nav>
+
+  <ArticleHero href="/best/custom-index-creation-tools" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -659,4 +662,5 @@
       including the ones on this page.
     </p>
   </div>
+	<ArticleHero href="/best/custom-index-creation-tools" part="related" />
 </div>

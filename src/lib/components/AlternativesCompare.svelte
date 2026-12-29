@@ -1,4 +1,5 @@
 <script lang="ts">
+	import ArticleHero from '$lib/components/ArticleHero.svelte';
 	import { toolBySlug, type AlternativesPage } from '$lib/data/alternatives';
 	import { categoryToSlug, type Tool } from '$lib/data/schema';
 
@@ -123,20 +124,22 @@
 	<nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
 		<ol class="flex items-center space-x-2 text-dim-gray">
 			<li>
-				<a href="/" class="hover:text-white transition-colors uppercase">HOME</a>
+				<a href="/" class="hover:text-white transition-colors">Home</a>
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<a href="/category/{categoryToSlug(subject.category)}" class="hover:text-white uppercase"
-					>COMPARE</a
+				<a href="/compare" class="hover:text-white uppercase"
+					>Compare</a
 				>
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<span class="text-white uppercase">{subject.name} ALTERNATIVES</span>
+				<span class="text-white uppercase">{subject.name} alternatives</span>
 			</li>
 		</ol>
 	</nav>
+
+	<ArticleHero href="/compare/{page.slug}" />
 
 	<!-- Hero -->
 	<header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -402,4 +405,5 @@
 			TELL US
 		</a>
 	</div>
+	<ArticleHero href={"/compare/" + page.slug} part="related" />
 </div>

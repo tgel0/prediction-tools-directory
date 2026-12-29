@@ -2,6 +2,7 @@
   import type { PageData } from "./$types";
   import ToolCard from "$lib/components/ToolCard.svelte";
   import { categoryToSlug } from "$lib/data/schema";
+  import ArticleHero from "$lib/components/ArticleHero.svelte";
 
   export let data: PageData;
   $: landing = data.landing;
@@ -40,12 +41,16 @@
   <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-mono text-[12px] text-muted">
     <a href="/" class="hover:text-fg transition-colors">Directory</a>
     <span>/</span>
-    <span>Collections</span>
+    <a href="/compare" class="hover:text-fg transition-colors">Compare</a>
     <span>/</span>
     <span class="text-fg">{landing.title}</span>
   </nav>
 
-  <header class="mt-6 border-b border-line pb-8">
+  <div class="mt-6">
+    <ArticleHero href="/best/{landing.slug}" />
+  </div>
+
+  <header class="border-b border-line pb-8">
     <div class="flex flex-wrap items-center gap-3">
       <span class="eyebrow">
         {landing.config.kind === "market" ? "Tools by Venue" : "Curated Collection"}
@@ -143,4 +148,5 @@
       </div>
     </section>
   {/if}
+  <ArticleHero href="/best/{landing.slug}" part="related" />
 </div>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ArticleHero from '$lib/components/ArticleHero.svelte';
   import tools from '$lib/data/tools.json';
   import { BEST_OF_EDITION, BEST_OF_NEXT_EDITION } from '$lib/data/best-of';
 
@@ -390,17 +391,19 @@
   <!-- Breadcrumb -->
   <nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
     <ol class="flex items-center space-x-2 text-dim-gray">
-      <li><a href="/" class="hover:text-white transition-colors uppercase">HOME</a></li>
+      <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-gray-500 uppercase">BEST</span>
+        <a href="/compare" class="text-gray-500 uppercase hover:text-white transition-colors">Compare</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-white uppercase">PREDICTION MARKET PLATFORMS</span>
+        <span class="text-white uppercase">Prediction market platforms</span>
       </li>
     </ol>
   </nav>
+
+  <ArticleHero href="/best/prediction-market-platforms" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -770,4 +773,5 @@
       the ones on this page.
     </p>
   </div>
+	<ArticleHero href="/best/prediction-market-platforms" part="related" />
 </div>

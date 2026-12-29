@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ArticleHero from '$lib/components/ArticleHero.svelte';
   import tools from '$lib/data/tools.json';
 
   const polymarket = tools.find((t) => t.slug === 'polymarket')!;
@@ -400,27 +401,29 @@
   <nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
     <ol class="flex items-center space-x-2 text-dim-gray">
       <li>
-        <a href="/" class="hover:text-white transition-colors uppercase">HOME</a>
+        <a href="/" class="hover:text-white transition-colors">Home</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-gray-500 uppercase">COMPARE</span>
+        <a href="/compare" class="text-gray-500 uppercase hover:text-white transition-colors">Compare</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-white uppercase">POLYMARKET VS KALSHI</span>
+        <span class="text-white uppercase">Polymarket vs Kalshi</span>
       </li>
     </ol>
   </nav>
+
+  <ArticleHero href="/compare/polymarket-vs-kalshi" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
     <h1
       class="text-3xl sm:text-5xl font-black font-sans tracking-tighter text-white uppercase leading-tight"
     >
-      <span class="text-neon-green">POLYMARKET</span>
-      <span class="text-gray-600 mx-3 text-4xl">VS</span>
-      <span class="text-neon-blue">KALSHI</span>
+      <span class="text-neon-green">Polymarket</span>
+      <span class="text-gray-600 mx-3 text-4xl">vs</span>
+      <span class="text-neon-blue">Kalshi</span>
     </h1>
 
     <!-- Quick answer: the verdict, before the detail -->
@@ -1352,4 +1355,5 @@
       TELL US
     </a>
   </div>
+  <ArticleHero href="/compare/polymarket-vs-kalshi" part="related" />
 </div>

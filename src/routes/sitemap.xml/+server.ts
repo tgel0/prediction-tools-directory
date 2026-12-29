@@ -24,6 +24,8 @@ export async function GET() {
     const pages = [
         '/',
         '/submit',
+        '/compare',
+        '/learn',
         '/privacy',
         '/terms'
     ];

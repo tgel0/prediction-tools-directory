@@ -1,4 +1,5 @@
 <script lang="ts">
+  import ArticleHero from '$lib/components/ArticleHero.svelte';
   // Date this page's facts were checked against their sources.
   const LAST_UPDATED = '2026-10-21';
 
@@ -378,26 +379,28 @@
   <nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
     <ol class="flex items-center space-x-2 text-dim-gray">
       <li>
-        <a href="/" class="hover:text-white transition-colors uppercase">HOME</a>
+        <a href="/" class="hover:text-white transition-colors">Home</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-gray-500 uppercase">LEARN</span>
+        <a href="/learn" class="text-gray-500 uppercase hover:text-white transition-colors">Learn</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <span class="text-white uppercase">PREDICTION MARKETS</span>
+        <span class="text-white uppercase">Prediction markets</span>
       </li>
     </ol>
   </nav>
+
+  <ArticleHero href="/learn/prediction-markets" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
     <h1
       class="text-3xl sm:text-5xl font-black font-sans tracking-tighter text-white uppercase leading-tight"
     >
-      ARE <span class="text-neon-green">KALSHI</span> AND
-      <span class="text-neon-blue">POLYMARKET</span> LEGAL?
+      Are <span class="text-neon-green">Kalshi</span> and
+      <span class="text-neon-blue">Polymarket</span> legal?
     </h1>
     <p class="text-lg text-gray-300 max-w-3xl font-mono leading-relaxed">
       Both run federally regulated US exchanges. Both are being sued by state regulators over the
@@ -1414,4 +1417,5 @@
       acts on No. 26-299, or when a venue changes its eligibility rules — whichever comes first.
     </p>
   </footer>
+  <ArticleHero href="/learn/prediction-markets" part="related" />
 </div>

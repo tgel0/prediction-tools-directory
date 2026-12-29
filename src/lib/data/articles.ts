@@ -1,0 +1,307 @@
+import toolsData from './tools.json';
+import type { Tool } from './schema';
+import { comparePairs } from './compare';
+import { alternativesPages } from './alternatives';
+import { landingPages } from './landing-pages';
+import { BEST_OF_EDITION, CUSTOM_INDEX_EDITION } from './best-of';
+
+const tools = toolsData as unknown as Tool[];
+
+/** Tools in the directory whose record lists this venue among its supported markets. */
+export const venueToolCount = (venue: string): number =>
+	tools.filter((tool) => (tool.supportedMarkets ?? []).includes(venue)).length;
+
+export const platformCount = (): number => tools.filter((tool) => tool.category === 'Platforms').length;
+
+export type ArticleSection = 'compare' | 'learn';
+
+export type ArticleCover =
+	| {
+			kind: 'vs';
+			left: string;
+			right: string;
+			leftMeta?: string;
+			rightMeta?: string;
+			/** Share of the cover given to the left side, 20–80. */
+			split?: number;
+	  }
+	| {
+			kind: 'edition';
+			eyebrow: string;
+			big: string;
+			unit?: string;
+			/** Relative bar heights (0–100), drawn from the dataset where available. */
+			bars: number[];
+	  }
+	| {
+			kind: 'curve';
+			label: string;
+			value: string;
+	  }
+	| {
+			kind: 'alts';
+			subject: string;
+			alternatives: string[];
+	  };
+
+export type Article = {
+	href: string;
+	section: ArticleSection;
+	/** Short label above the title, e.g. "Comparison" or "Best of · December 2026". */
+	kicker: string;
+	title: string;
+	dek: string;
+	cta: string;
+	/** Shorter label for the footer columns; defaults to the title. */
+	footerLabel?: string;
+	cover: ArticleCover;
+};
+
+const venueShare = (left: string, right: string): number => {
+	const a = venueToolCount(left);
+	const b = venueToolCount(right);
+	if (a + b === 0) return 50;
+	return Math.min(80, Math.max(20, Math.round((a / (a + b)) * 100)));
+};
+
+const venueMeta = (venue: string): string => {
+	const n = venueToolCount(venue);
+	return n === 1 ? '1 tool' : n + ' tools';
+};
+
+const categoryBars = (): number[] => {
+	const counts = new Map<string, number>();
+	for (const tool of tools) counts.set(tool.category, (counts.get(tool.category) ?? 0) + 1);
+	return sortedDesc([...counts.values()]);
+};
+
+const sortedDesc = (values: number[]): number[] => {
+	const max = Math.max(...values, 1);
+	return [...values].sort((a, b) => b - a).map((v) => Math.max(8, Math.round((v / max) * 100)));
+};
+
+/** Category sizes inside one collection, largest first — the bars on collection covers. */
+const groupBars = (slug: string): number[] => {
+	const page = landingPages().find((p) => p.slug === slug);
+	if (!page) return [];
+	return sortedDesc(page.groups.map((g) => g.tools.length));
+};
+
+const collectionCount = (slug: string): number =>
+	landingPages().find((p) => p.slug === slug)?.tools.length ?? 0;
+
+const COLLECTION_COPY: Record<string, { title: string; dek: string; kicker: string }> = {
+	'prediction-market-aggregators': {
+		title: 'Best prediction market aggregators',
+		dek: 'Compare live odds and route trades across Kalshi, Polymarket and other venues from one view.',
+		kicker: 'Collection · 2026'
+	},
+	'polymarket-tools': {
+		title: 'Best Polymarket tools',
+		dek: 'Analytics, bots, terminals and APIs that work with Polymarket, grouped by category.',
+		kicker: 'Collection · By venue'
+	},
+	'kalshi-tools': {
+		title: 'Best Kalshi tools',
+		dek: 'Analytics, bots, terminals and APIs that work with Kalshi, grouped by category.',
+		kicker: 'Collection · By venue'
+	},
+	'manifold-tools': {
+		title: 'Manifold Markets tools',
+		dek: 'Tools in the directory that work with Manifold, grouped by category.',
+		kicker: 'Collection · By venue'
+	},
+	'polymarket-copy-trading-bots': {
+		title: 'Polymarket copy-trading bots',
+		dek: 'Bots and tools that mirror other Polymarket traders, grouped by category.',
+		kicker: 'Collection · By use case'
+	},
+	'prediction-market-arbitrage-tools': {
+		title: 'Prediction market arbitrage tools',
+		dek: 'Scanners and tools for price gaps between venues, grouped by category.',
+		kicker: 'Collection · By use case'
+	},
+	'whale-insider-trackers': {
+		title: 'Whale and insider trackers',
+		dek: 'Tools that follow large wallets and unusual positioning, grouped by category.',
+		kicker: 'Collection · By use case'
+	},
+	'polymarket-api-data-tools': {
+		title: 'Polymarket API and data tools',
+		dek: 'APIs, SDKs and historical data sources for Polymarket builders, grouped by category.',
+		kicker: 'Collection · By use case'
+	}
+};
+
+const COLLECTION_ORDER = [
+	'prediction-market-aggregators',
+	'polymarket-tools',
+	'kalshi-tools',
+	'manifold-tools',
+	'polymarket-copy-trading-bots',
+	'prediction-market-arbitrage-tools',
+	'whale-insider-trackers',
+	'polymarket-api-data-tools'
+];
+
+const pairArticles = (): Article[] =>
+	comparePairs().map((pair) => {
+		const { a, b } = pair;
+		const href = '/compare/' + pair.slug;
+		if (pair.slug === 'polymarket-vs-kalshi') {
+			return {
+				href,
+				section: 'compare',
+				kicker: 'Comparison',
+				title: 'Polymarket vs Kalshi: fees, access, liquidity and tooling',
+				footerLabel: 'Polymarket vs Kalshi',
+				dek: 'Regulated exchange or crypto-native order book? A sourced breakdown of both venues.',
+				cta: 'Read comparison',
+				cover: {
+					kind: 'vs',
+					left: 'Polymarket',
+					right: 'Kalshi',
+					leftMeta: venueMeta('Polymarket'),
+					rightMeta: venueMeta('Kalshi'),
+					split: venueShare('Polymarket', 'Kalshi')
+				}
+			};
+		}
+		return {
+			href,
+			section: 'compare',
+			kicker: 'Comparison · Directory records',
+			footerLabel: a.name + ' vs ' + b.name,
+			title: a.name + ' vs ' + b.name + ': pricing, access and market coverage',
+			dek:
+				'Pricing, access, markets, platforms and eligibility for ' +
+				a.name +
+				' and ' +
+				b.name +
+				', side by side from the directory record.',
+			cta: 'Read comparison',
+			cover: {
+				kind: 'vs',
+				left: a.name,
+				right: b.name,
+				leftMeta: a.category,
+				rightMeta: b.category,
+				split: 50
+			}
+		};
+	});
+
+const alternativesArticles = (): Article[] =>
+	alternativesPages().map((page) => {
+		const subject = tools.find((tool) => tool.slug === page.subjectSlug);
+		const name = subject?.name ?? page.subjectSlug;
+		const alts = page.alternatives.map(
+			(entry) => tools.find((tool) => tool.slug === entry.slug)?.name ?? entry.slug
+		);
+		return {
+			href: '/compare/' + page.slug,
+			section: 'compare',
+			kicker: 'Alternatives · Checked ' + page.checked,
+			title: page.title,
+			dek: page.description,
+			cta: 'Read comparison',
+			footerLabel: name + ' alternatives',
+			cover: { kind: 'alts', subject: name, alternatives: alts }
+		};
+	});
+
+const editorialCompare = (): Article[] => [
+	{
+		href: '/best/prediction-market-platforms',
+		section: 'compare',
+		kicker: 'Best of · ' + BEST_OF_EDITION,
+		title: 'Best prediction market platforms (' + BEST_OF_EDITION + ')',
+			footerLabel: 'Best prediction market platforms',
+		dek: 'Sourced comparison of leading real-money and play-money prediction market platforms.',
+		cta: 'See the comparison',
+		cover: {
+			kind: 'edition',
+			eyebrow: 'The ' + BEST_OF_EDITION + ' edition',
+			big: String(platformCount()),
+			unit: 'platforms',
+			// One bar per category, sized by how many tools it holds.
+			bars: categoryBars()
+		}
+	},
+	{
+		href: '/best/custom-index-creation-tools',
+		section: 'compare',
+		kicker: 'Best of · ' + CUSTOM_INDEX_EDITION,
+		title: 'Best custom index creation services for prediction markets',
+			footerLabel: 'Custom index creation services',
+		dek: 'Four routes to a custom prediction-market index, compared on method, API, price and coverage.',
+		cta: 'See the comparison',
+		cover: {
+			kind: 'edition',
+			eyebrow: 'Checked ' + CUSTOM_INDEX_EDITION,
+			big: '4',
+			unit: 'routes',
+			bars: [100, 78, 56, 34]
+		}
+	}
+];
+
+const collectionArticles = (): Article[] =>
+	COLLECTION_ORDER.map((slug) => {
+		const copy = COLLECTION_COPY[slug];
+		const n = collectionCount(slug);
+		return {
+			href: '/best/' + slug,
+			section: 'compare' as const,
+			kicker: copy.kicker,
+			title: copy.title,
+			dek: copy.dek,
+			footerLabel: slug === 'prediction-market-aggregators' ? 'prediction market aggregators' : copy.title,
+			cta: slug === 'prediction-market-aggregators' ? 'Browse prediction market aggregators' : 'Browse collection',
+			cover: {
+				kind: 'edition' as const,
+				eyebrow: n + ' active tools',
+				big: String(n),
+				unit: 'tools',
+				bars: groupBars(slug)
+			}
+		};
+	});
+
+const learnArticles = (): Article[] => [
+	{
+		href: '/learn/prediction-markets',
+		section: 'learn',
+		kicker: 'Learn · Explainer',
+		title: 'Are Kalshi and Polymarket legal? How prediction markets work',
+			footerLabel: 'Are Kalshi and Polymarket legal?',
+		dek: 'The federal status, the state court fights, and how binary event contracts price probability and settle.',
+		cta: 'Start learning',
+		cover: { kind: 'curve', label: 'Price in ¢ · implied probability', value: '0–100¢' }
+	}
+];
+
+/** Every editorial page, grouped by the section it belongs to. URLs are unchanged. */
+export const articles = (): Article[] => [
+	...pairArticles(),
+	...alternativesArticles(),
+	...editorialCompare(),
+	...collectionArticles(),
+	...learnArticles()
+];
+
+export const articlesIn = (section: ArticleSection): Article[] =>
+	articles().filter((article) => article.section === section);
+
+export const articleByHref = (href: string): Article | undefined =>
+	articles().find((article) => article.href === href);
+
+/** Other articles in the same section, for the "keep reading" row at the end of an article. */
+export const relatedArticles = (href: string, limit = 3): Article[] => {
+	const current = articleByHref(href);
+	if (!current) return [];
+	const same = articlesIn(current.section).filter((article) => article.href !== href);
+	if (same.length >= limit) return same.slice(0, limit);
+	const others = articles().filter((article) => article.section !== current.section && article.href !== href);
+	return [...same, ...others].slice(0, limit);
+};
