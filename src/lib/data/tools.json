@@ -8447,7 +8447,6 @@
         "pricing": "Free",
         "access": "Public",
         "status": "active",
-        "listingTier": "limited",
         "addedDate": "2026-12-30",
         "lastVerified": "2026-12-30",
         "platform": [
@@ -8480,7 +8479,6 @@
         "pricingDetails": "Free and open source under the MIT license.",
         "access": "Public",
         "status": "active",
-        "listingTier": "limited",
         "addedDate": "2026-12-30",
         "lastVerified": "2026-12-30",
         "supportedMarkets": [

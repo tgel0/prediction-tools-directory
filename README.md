@@ -62,26 +62,36 @@ Alternatively, you can [Open an Issue](https://github.com/tgel0/prediction-tools
   "notGoodFor": ["Short reason it is the wrong fit"],
   "platform": ["Web", "iOS", "Android", "Telegram", "Discord", "Twitter"],
   "features": ["Feature One", "Feature Two"],
-  "isPromoted": false,
-  "listingTier": "limited"
+  "isPromoted": false
 }
 ```
 
 ### Category listing order
 
-Category pages, and the homepage directory when it is filtered to one category, order listings so that
-thin or low-signal tools stay listed but appear at the bottom of their category:
+Category pages, and the homepage directory when it is filtered to one category, order listings
+automatically from objective data the directory already stores. There is no manual tier or override:
 
 1. Promoted tools (`isPromoted: true`) first.
 2. Active tools, highest listing score first.
-3. Active tools with `"listingTier": "limited"`, a manual override that moves a tool to the bottom of its category.
-4. Inactive tools last (`status` other than `active`, or `isActive: false`).
+3. Inactive tools last (`status` other than `active`, or `isActive: false`).
 
-The listing score uses only data the directory already stores: +2 if the tool has its own X account
-(`xUrl`), +2 if it has a Polymarket Builder signal in `signals.json`, +1 per supported market (up to 3)
-and +1 per listed feature (up to 4). Tools with the same score keep their order in `tools.json`, so the
-ordering is deterministic. The score and tier are not shown on the site. The logic lives in
-`src/lib/data/listing-order.ts`.
+The listing score is out of 10 and adds up several inputs:
+
+| Input | Points |
+| --- | --- |
+| Own X account (`xUrl` present) | +2 |
+| Polymarket Builder activity (`signals.json`): rank 1-10 / 11-50 / other ranked | +2 / +1.5 / +1 |
+| Listed `features` | +0.4 each, up to 5 (+2) |
+| `supportedMarkets` | +0.5 each, up to 3 (+1.5) |
+| `pricingDetails` present | +1 |
+| `apiAccess` present | +0.5 |
+| `lastVerified` within 30 / 90 days of the newest `lastVerified` in `tools.json` | +1 / +0.5 |
+
+The Polymarket Builder signal only covers Polymarket builders, so it is a bonus: a tool without one
+gets 0 for that input and is never marked down for it. Makers can improve their placement by keeping
+their listing complete (features, supported markets, pricing details, API access) and by adding their
+official X account. Tools with the same score are ordered alphabetically by name, so the ordering is
+deterministic. The score is not shown on the site. The logic lives in `src/lib/data/listing-order.ts`.
 
 `compareWith` lists the tool slugs this record has a researched comparison page against. Two rules:
 declarations must be mutual (both records list each other, enforced by `npm run validate:data`), and a
