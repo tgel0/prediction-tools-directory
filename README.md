@@ -68,8 +68,10 @@ Alternatively, you can [Open an Issue](https://github.com/tgel0/prediction-tools
 
 ### Category listing order
 
-Category pages, and the homepage directory when it is filtered to one category, order listings
-automatically from objective data the directory already stores. There is no manual tier or override:
+Category pages and the homepage directory ("Explore the index") order listings automatically
+from objective data the directory already stores. On the homepage this applies to the default
+"All" view, every category filter and every market filter. The "New this week" table remains
+ordered by newest additions. There is no manual tier or override:
 
 1. Promoted tools (`isPromoted: true`) first.
 2. Active tools, highest listing score first.

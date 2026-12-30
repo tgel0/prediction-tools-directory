@@ -5,8 +5,8 @@ import type { Tool } from './schema';
 /**
  * Category listing order.
  *
- * Within a category, listings are ordered automatically from objective data the
- * directory already stores. There is no manual tier or override:
+ * On category pages and in every view of the homepage directory, listings are
+ * ordered automatically from objective data the directory already stores. There is no manual tier or override:
  *
  *   1. Promoted tools first (isPromoted), as before.
  *   2. Active tools, highest listing score first.

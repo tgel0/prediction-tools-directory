@@ -145,18 +145,11 @@
         return false;
       }
       return true;
-    })
-    .sort((a, b) => {
-      const aInactive = a.isActive === false || (a.status && a.status !== "active") ? 1 : 0;
-      const bInactive = b.isActive === false || (b.status && b.status !== "active") ? 1 : 0;
-      if (aInactive !== bInactive) return aInactive - bInactive;
-      return (b.addedDate ?? "").localeCompare(a.addedDate ?? "");
     });
 
-  // When a single category is selected, use the same order as the category page,
-  // which moves thin or low-signal listings to the bottom.
-  $: directoryTools =
-    selectedCategory !== "All" ? sortCategoryListings(filteredDirectory) : filteredDirectory;
+  // Every homepage directory view uses the same order as the category pages:
+  // All, a single category, and venue filters.
+  $: directoryTools = sortCategoryListings(filteredDirectory);
 
   $: visibleDirectory = showAllDirectory ? directoryTools : directoryTools.slice(0, 12);
 
