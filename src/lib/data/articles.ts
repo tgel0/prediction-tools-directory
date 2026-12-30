@@ -22,8 +22,6 @@ export type ArticleCover =
 			right: string;
 			leftMeta?: string;
 			rightMeta?: string;
-			/** Explicit metric label for the split visual, e.g. "Tools indexed by venue". */
-			metricLabel?: string;
 			/** Share of the cover given to the left side, 20–80. */
 			split?: number;
 	  }
@@ -233,7 +231,6 @@ const pairArticles = (): Article[] =>
 					right: 'Kalshi',
 					leftMeta: venueMeta('Polymarket') + ' indexed',
 					rightMeta: venueMeta('Kalshi') + ' indexed',
-					metricLabel: 'Tools indexed by venue',
 					split: venueShare('Polymarket', 'Kalshi')
 				}
 			};

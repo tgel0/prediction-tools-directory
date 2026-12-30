@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { onMount } from "svelte";
   import type { ArticleCover } from "$lib/data/articles";
 
   export let cover: ArticleCover;
@@ -6,9 +7,46 @@
   export let size: "card" | "hero" = "card";
 
   const clampSplit = (n: number | undefined) => Math.min(80, Math.max(20, n ?? 50));
+
+  /*
+   * Entrance animations for the non-versus covers. Before hydration the server
+   * markup carries no state class, so every cover is painted in its final state
+   * (and stays there without JavaScript or with reduced motion). After mount,
+   * covers that are still below the fold are marked "armed" (animation held at
+   * its first frame) and switched to "play" once they scroll into view; covers
+   * already on screen play straight away. Each cover animates once.
+   */
+  let root: HTMLDivElement;
+  let phase: "" | "play" = "";
+
+  onMount(() => {
+    if (cover.kind === "vs") return;
+    if (typeof IntersectionObserver === "undefined") {
+      phase = "play";
+      return;
+    }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const rect = root.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      phase = "play";
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        // Also reveal covers that were jumped past (anchor links, restored scroll).
+        if (entries.some((e) => e.isIntersecting || e.boundingClientRect.bottom < 0)) {
+          phase = "play";
+          io.disconnect();
+        }
+      },
+      { threshold: 0.2 }
+    );
+    io.observe(root);
+    return () => io.disconnect();
+  });
 </script>
 
-<div class="ac ac-{size}" aria-hidden="true">
+<div class="ac ac-{size}" class:ac-play={phase === "play"} bind:this={root} aria-hidden="true">
   {#if cover.kind === "vs"}
     <div class="cv-vs" style="--a:{clampSplit(cover.split)}%;--b:{100 - clampSplit(cover.split)}%">
       <div class="l">
@@ -20,9 +58,6 @@
         <span class="nm">{cover.right}</span>
       </div>
       <span class="split"></span>
-      {#if cover.metricLabel}
-        <span class="vs-metric">{cover.metricLabel}</span>
-      {/if}
     </div>
   {:else if cover.kind === "edition"}
     <div class="cv-ed">
@@ -35,7 +70,7 @@
           {/if}
           <div class="stack">
             {#each cover.bars as bar, i}
-              <span class="bar-col" title="{bar.label}{bar.count !== undefined ? ': ' + bar.count : ''}">
+              <span class="bar-col" style="--i:{i}" title="{bar.label}{bar.count !== undefined ? ': ' + bar.count : ''}">
                 {#if bar.count !== undefined}
                   <span class="bar-cnt">{bar.count}</span>
                 {/if}
@@ -54,10 +89,10 @@
       <span class="lab">{cover.label}</span>
       <span class="val">{cover.value}</span>
       <svg viewBox="0 0 400 250" preserveAspectRatio="none">
-        <path d="M0 210 C 40 205, 60 190, 90 196 S 140 150, 170 160 S 220 120, 250 128 S 300 90, 330 98 S 370 80, 400 84 L400 250 L0 250Z" fill="var(--fg)" opacity=".06" />
-        <path class="ln" d="M0 210 C 40 205, 60 190, 90 196 S 140 150, 170 160 S 220 120, 250 128 S 300 90, 330 98 S 370 80, 400 84" fill="none" stroke="var(--fg)" stroke-width="2" />
+        <path class="area" d="M0 210 C 40 205, 60 190, 90 196 S 140 150, 170 160 S 220 120, 250 128 S 300 90, 330 98 S 370 80, 400 84 L400 250 L0 250Z" fill="var(--fg)" />
+        <path class="ln" pathLength="1" d="M0 210 C 40 205, 60 190, 90 196 S 140 150, 170 160 S 220 120, 250 128 S 300 90, 330 98 S 370 80, 400 84" fill="none" stroke="var(--fg)" stroke-width="2" />
         <line x1="0" x2="400" y1="95" y2="95" stroke="var(--line-strong)" stroke-dasharray="3 5" />
-        <circle cx="392" cy="86" r="5" fill="var(--signal)" />
+        <circle class="dot" cx="392" cy="86" r="5" fill="var(--signal)" />
       </svg>
     </div>
   {:else if cover.kind === "mosaic"}
@@ -67,8 +102,8 @@
         <span class="mo-count"><b>{cover.big}</b>{#if cover.unit}<span>{cover.unit}</span>{/if}</span>
       </div>
       <div class="mo-grid">
-        {#each cover.tiles as tile}
-          <span class="mo-tile" class:lead={tile.lead} class:dim={tile.dim} title={tile.name}>
+        {#each cover.tiles as tile, i}
+          <span class="mo-tile" class:lead={tile.lead} class:dim={tile.dim} style="--i:{i}" title={tile.name}>
             <span class="mo-i">{tile.initial}</span>
             <span class="mo-n">{tile.name}</span>
           </span>
@@ -95,7 +130,7 @@
       <span class="cg-lines-wrap"><svg class="cg-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
         {#each cover.venues as _, i}
           {@const y = 18 + (i + 0.5) * (64 / cover.venues.length)}
-          <path d="M0 {y} C 55 {y}, 45 50, 100 50" fill="none" stroke="var(--fg)" stroke-width="1" vector-effect="non-scaling-stroke" opacity={0.55 - i * 0.05} />
+          <path class="cg-line" pathLength="1" style="--i:{i}" d="M0 {y} C 55 {y}, 45 50, 100 50" fill="none" stroke="var(--fg)" stroke-width="1" vector-effect="non-scaling-stroke" opacity={0.55 - i * 0.05} />
         {/each}
       </svg><span class="cg-node"></span></span>
       <div class="cg-right">
@@ -112,7 +147,7 @@
       </div>
       <ol class="alts">
         {#each cover.alternatives as alt, i}
-          <li><span class="n">{String(i + 1).padStart(2, "0")}</span><span class="an">{alt}</span></li>
+          <li style="--i:{i}"><span class="n">{String(i + 1).padStart(2, "0")}</span><span class="an">{alt}</span></li>
         {/each}
       </ol>
       <span class="split"></span>
@@ -200,28 +235,6 @@
     left: var(--a);
     transform: translateX(-1.5px);
     transition: left 1s var(--ease);
-  }
-  .vs-metric {
-    position: absolute;
-    left: 50%;
-    top: 14px;
-    transform: translateX(-50%);
-    z-index: 2;
-    padding: 3px 10px;
-    border-radius: 999px;
-    border: 1px solid var(--line-strong);
-    background: var(--card);
-    color: var(--fg-2);
-    font-family: var(--mono);
-    font-size: 10.5px;
-    letter-spacing: 0.04em;
-    white-space: nowrap;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-  }
-  .ac-hero .vs-metric {
-    top: 18px;
-    font-size: 11.5px;
-    padding: 4px 12px;
   }
   :global(.article-card:hover) .cv-vs {
     --a: 56% !important;
@@ -383,6 +396,10 @@
   }
   .ac-hero .cv-cu .val {
     font-size: clamp(34px, 4.6vw, 60px);
+  }
+
+  .cv-cu .area {
+    opacity: 0.06;
   }
 
   /* Cover: alternatives — subject in ink, the alternatives listed on bone */
@@ -699,5 +716,150 @@
     position: relative;
     display: block;
     background: var(--bg-sunken);
+  }
+
+  /*
+   * Entrance animations for the non-versus covers, using the versus split's
+   * easing and timing (1s, var(--ease)). Each plays once.
+   *
+   * The inline script in app.html adds "ac-motion" to <html> before first paint
+   * when JavaScript runs and the visitor has not asked for reduced motion. Only
+   * then are the animated parts held at their first frame, so the server HTML,
+   * no-JS visitors and reduced-motion visitors always see the finished cover.
+   * The component adds "ac-play" when the cover is on screen (on load, or when
+   * it scrolls into view). Only transform, opacity and stroke-dashoffset move,
+   * and every end frame equals the static style, so nothing shifts layout.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    /* Edition: bars grow up from the baseline, lightly staggered left to right */
+    :global(html.ac-motion) .bar-track i {
+      transform-origin: 50% 100%;
+      transform: scaleY(0);
+    }
+    :global(html.ac-motion) .bar-cnt {
+      opacity: 0;
+    }
+    :global(html.ac-motion) .ac-play .bar-track i {
+      animation: ac-grow 1s var(--ease) both;
+      animation-delay: calc(var(--i, 0) * 60ms);
+    }
+    :global(html.ac-motion) .ac-play .bar-cnt {
+      animation: ac-fade 1s var(--ease) both;
+      animation-delay: calc(300ms + var(--i, 0) * 60ms);
+    }
+
+    /* Curve: the price line draws itself, the area fades in behind it, the signal dot lands last */
+    :global(html.ac-motion) .cv-cu .ln {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+    }
+    :global(html.ac-motion) .cv-cu .area,
+    :global(html.ac-motion) .cv-cu .dot {
+      opacity: 0;
+    }
+    :global(html.ac-motion) .ac-play .cv-cu .ln {
+      animation: ac-draw 1s var(--ease) both;
+    }
+    :global(html.ac-motion) .ac-play .cv-cu .area {
+      animation: ac-area 1s var(--ease) both;
+      animation-delay: 250ms;
+    }
+    :global(html.ac-motion) .ac-play .cv-cu .dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: ac-pop 1s var(--ease) both;
+      animation-delay: 650ms;
+    }
+
+    /* Mosaic: tiles fade in with a light stagger */
+    :global(html.ac-motion) .mo-tile {
+      opacity: 0;
+    }
+    :global(html.ac-motion) .ac-play .mo-tile {
+      animation: ac-tile 1s var(--ease) both;
+      animation-delay: calc(var(--i, 0) * 18ms);
+    }
+
+    /* Converge: venue bars and lines draw toward the signal dot, which settles in last */
+    :global(html.ac-motion) .cg-line {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+    }
+    :global(html.ac-motion) .cg-list li .cg-track i {
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+    }
+    :global(html.ac-motion) .cg-node {
+      opacity: 0;
+    }
+    :global(html.ac-motion) .ac-play .cg-line {
+      animation: ac-draw 1s var(--ease) both;
+      animation-delay: calc(var(--i, 0) * 60ms);
+    }
+    :global(html.ac-motion) .ac-play .cg-list li .cg-track i {
+      animation: ac-grow-x 1s var(--ease) both;
+      animation-delay: calc(var(--i, 0) * 60ms);
+    }
+    :global(html.ac-motion) .ac-play .cg-node {
+      animation: ac-node 1s var(--ease) both;
+      animation-delay: 700ms;
+    }
+
+    /* Alternatives: the list fades in row by row; the signal divider draws down */
+    :global(html.ac-motion) .alts li {
+      opacity: 0;
+    }
+    :global(html.ac-motion) .cv-alt .split {
+      transform: translateX(-1.5px) scaleY(0);
+    }
+    :global(html.ac-motion) .ac-play .alts li {
+      animation: ac-rise 1s var(--ease) both;
+      animation-delay: calc(120ms + var(--i, 0) * 80ms);
+    }
+    :global(html.ac-motion) .ac-play .cv-alt .split {
+      transform-origin: 50% 0;
+      animation: ac-split 1s var(--ease) both;
+    }
+  }
+
+  @keyframes ac-grow {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+  }
+  @keyframes ac-grow-x {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+  @keyframes ac-fade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes ac-draw {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+  }
+  @keyframes ac-area {
+    from { opacity: 0; }
+    to { opacity: 0.06; }
+  }
+  @keyframes ac-pop {
+    from { opacity: 0; transform: scale(0.4); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes ac-tile {
+    from { opacity: 0; transform: scale(0.92); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes ac-node {
+    from { opacity: 0; transform: scale(0.3); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  @keyframes ac-rise {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes ac-split {
+    from { transform: translateX(-1.5px) scaleY(0); }
+    to { transform: translateX(-1.5px) scaleY(1); }
   }
 </style>
