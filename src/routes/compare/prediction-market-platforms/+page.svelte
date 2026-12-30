@@ -340,7 +340,7 @@
     name="description"
     content="A dated comparison of the main prediction market platforms: fees at the same trade, market types, who can trade where, liquidity signals and documented API access. Facts checked {LAST_UPDATED}."
   />
-  <link rel="canonical" href="https://predictiontools.directory/best/prediction-market-platforms" />
+  <link rel="canonical" href="https://predictiontools.directory/compare/prediction-market-platforms" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
@@ -349,7 +349,7 @@
     property="og:description"
     content="Fees, market types, eligibility, liquidity and API access for the main platforms, each with a source and a date checked."
   />
-  <meta property="og:url" content="https://predictiontools.directory/best/prediction-market-platforms" />
+  <meta property="og:url" content="https://predictiontools.directory/compare/prediction-market-platforms" />
   <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
@@ -368,7 +368,7 @@
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Best prediction market platforms — ' + EDITION,
-    url: 'https://predictiontools.directory/best/prediction-market-platforms',
+    url: 'https://predictiontools.directory/compare/prediction-market-platforms',
     description:
       'A dated comparison of prediction market platforms: fees at the same trade, market types, eligibility, liquidity signals and documented API access.',
     datePublished: '2026-10-21',
@@ -403,7 +403,7 @@
     </ol>
   </nav>
 
-  <ArticleHero href="/best/prediction-market-platforms" />
+  <ArticleHero href="/compare/prediction-market-platforms" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -773,5 +773,5 @@
       the ones on this page.
     </p>
   </div>
-	<ArticleHero href="/best/prediction-market-platforms" part="related" />
+	<ArticleHero href="/compare/prediction-market-platforms" part="related" />
 </div>

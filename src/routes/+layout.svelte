@@ -10,10 +10,10 @@
   // The footer lists the main comparisons only; the rest are one click away on /compare.
   const FOOTER_COMPARE = [
     "/compare/polymarket-vs-kalshi",
-    "/best/prediction-market-aggregators",
-    "/best/prediction-market-platforms",
-    "/best/polymarket-tools",
-    "/best/kalshi-tools"
+    "/compare/prediction-market-aggregators",
+    "/compare/prediction-market-platforms",
+    "/compare/polymarket-tools",
+    "/compare/kalshi-tools"
   ];
   const allCompare = articlesIn("compare");
   const compareLinks = FOOTER_COMPARE.map((href) => allCompare.find((a) => a.href === href))
@@ -24,9 +24,7 @@
   let searchOpen = false;
   $: isLegacySurface =
     $page.url.pathname.startsWith("/compare/") ||
-    $page.url.pathname.startsWith("/learn/") ||
-    $page.url.pathname === "/best/prediction-market-platforms" ||
-    $page.url.pathname === "/best/custom-index-creation-tools";
+    $page.url.pathname.startsWith("/learn/");
 </script>
 
 <div class="min-h-screen flex flex-col bg-bg text-fg selection:bg-signal-wash selection:text-fg">

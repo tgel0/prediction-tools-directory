@@ -252,7 +252,7 @@
     name="description"
     content="Four routes to a custom prediction-market index: Adjacent, Polyvaults, EDJE, or build it yourself. Compared on method, API, price and coverage, checked 2026-12-05."
   />
-  <link rel="canonical" href="https://predictiontools.directory/best/custom-index-creation-tools" />
+  <link rel="canonical" href="https://predictiontools.directory/compare/custom-index-creation-tools" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
@@ -261,7 +261,7 @@
     property="og:description"
     content="One index provider, one self-serve builder, one institutional feed, and the APIs to build it yourself — with the pricing, coverage and access restrictions in the same table."
   />
-  <meta property="og:url" content="https://predictiontools.directory/best/custom-index-creation-tools" />
+  <meta property="og:url" content="https://predictiontools.directory/compare/custom-index-creation-tools" />
   <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
@@ -280,7 +280,7 @@
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Best custom index creation services for prediction markets — ' + EDITION,
-    url: 'https://predictiontools.directory/best/custom-index-creation-tools',
+    url: 'https://predictiontools.directory/compare/custom-index-creation-tools',
     description:
       'A dated comparison of the ways to create a custom prediction-market index: a published index provider, a self-serve basket builder, an institutional feed, and building from venue APIs.',
     datePublished: '2026-12-05',
@@ -314,7 +314,7 @@
     </ol>
   </nav>
 
-  <ArticleHero href="/best/custom-index-creation-tools" />
+  <ArticleHero href="/compare/custom-index-creation-tools" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -662,5 +662,5 @@
       including the ones on this page.
     </p>
   </div>
-	<ArticleHero href="/best/custom-index-creation-tools" part="related" />
+	<ArticleHero href="/compare/custom-index-creation-tools" part="related" />
 </div>

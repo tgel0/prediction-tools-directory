@@ -505,7 +505,7 @@
         </div>
       </div>
 
-      <!-- Featured in (/best/* collections) -->
+      <!-- Featured in (/compare/* collections) -->
       {#if data.bestLinks && data.bestLinks.length > 0}
         <div class="ng-card p-6">
           <span class="eyebrow">Featured In</span>

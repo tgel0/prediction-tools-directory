@@ -138,7 +138,7 @@ const platformTiles = () => {
 		.map(({ name, initial, lead, dim }) => ({ name, initial, lead, dim }));
 };
 
-/** Venues the aggregators on /best/prediction-market-aggregators list, by how many of them list each. */
+/** Venues the aggregators on /compare/prediction-market-aggregators list, by how many of them list each. */
 const aggregatorVenues = () => {
 	const page = landingPages().find((p) => p.slug === 'prediction-market-aggregators');
 	const list = page?.tools ?? [];
@@ -274,7 +274,7 @@ const alternativesArticles = (): Article[] =>
 
 const editorialCompare = (): Article[] => [
 	{
-		href: '/best/prediction-market-platforms',
+		href: '/compare/prediction-market-platforms',
 		section: 'compare',
 		kicker: 'Best of · ' + BEST_OF_EDITION,
 		title: 'Best prediction market platforms (' + BEST_OF_EDITION + ')',
@@ -291,7 +291,7 @@ const editorialCompare = (): Article[] => [
 		}
 	},
 	{
-		href: '/best/custom-index-creation-tools',
+		href: '/compare/custom-index-creation-tools',
 		section: 'compare',
 		kicker: 'Best of · ' + CUSTOM_INDEX_EDITION,
 		title: 'Best custom index creation services for prediction markets',
@@ -313,7 +313,7 @@ const collectionArticles = (): Article[] =>
 		const copy = COLLECTION_COPY[slug];
 		const n = collectionCount(slug);
 		return {
-			href: '/best/' + slug,
+			href: '/compare/' + slug,
 			section: 'compare' as const,
 			kicker: copy.kicker,
 			title: copy.title,

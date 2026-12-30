@@ -13,8 +13,8 @@
   const learnArticles = articlesIn("learn");
   const homeArticles = [
     "/compare/polymarket-vs-kalshi",
-    "/best/prediction-market-aggregators",
-    "/best/prediction-market-platforms",
+    "/compare/prediction-market-aggregators",
+    "/compare/prediction-market-platforms",
     "/learn/prediction-markets"
   ]
     .map((href) => articleByHref(href))
@@ -265,7 +265,7 @@
         </h1>
         <p class="mt-5 max-w-2xl text-[16px] sm:text-[18px] leading-relaxed text-fg-2">
           An open-source directory of prediction market tools — trading terminals, analytics dashboards, AI bots,
-          <a href="/best/prediction-market-aggregators" class="underline decoration-line-strong underline-offset-4 hover:text-signal-deep hover:decoration-signal-deep">
+          <a href="/compare/prediction-market-aggregators" class="underline decoration-line-strong underline-offset-4 hover:text-signal-deep hover:decoration-signal-deep">
             prediction market aggregators
           </a>, and APIs for Polymarket, Kalshi, and beyond, checked by hand.
         </p>

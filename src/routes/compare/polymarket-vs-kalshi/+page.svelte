@@ -999,7 +999,7 @@
         >prediction market regulation explained</a
       >, and if you are choosing between more than these two venues, the
       <a
-        href="/best/prediction-market-platforms"
+        href="/compare/prediction-market-platforms"
         class="text-neon-blue underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
         >wider platform comparison</a
       >

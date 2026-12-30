@@ -1,11 +1,10 @@
 <script lang="ts">
-  import type { PageData } from "./$types";
+  import type { LandingPage } from '$lib/data/landing-pages';
   import ToolCard from "$lib/components/ToolCard.svelte";
   import { categoryToSlug } from "$lib/data/schema";
   import ArticleHero from "$lib/components/ArticleHero.svelte";
 
-  export let data: PageData;
-  $: landing = data.landing;
+  export let landing: LandingPage;
 </script>
 
 <svelte:head>
@@ -47,7 +46,7 @@
   </nav>
 
   <div class="mt-6">
-    <ArticleHero href="/best/{landing.slug}" />
+    <ArticleHero href="/compare/{landing.slug}" />
   </div>
 
   <header class="border-b border-line pb-8">
@@ -148,5 +147,5 @@
       </div>
     </section>
   {/if}
-  <ArticleHero href="/best/{landing.slug}" part="related" />
+  <ArticleHero href="/compare/{landing.slug}" part="related" />
 </div>

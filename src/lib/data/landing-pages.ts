@@ -1,7 +1,7 @@
 import toolsData from './tools.json';
 import { CATEGORIES, type Tool } from './schema';
 
-// Data-driven landing pages under /best/: one page per market (filtered from each
+// Data-driven landing pages under /compare/: one page per market (filtered from each
 // tool's supportedMarkets) and per use case (curated slug lists). Every
 // count, category breakdown and FAQ answer is computed from tools.json at build
 // time, so the pages cannot drift from the directory.
@@ -336,7 +336,7 @@ function buildMarketPage(config: MarketPageConfig): LandingPage {
 	return {
 		config,
 		slug: config.slug,
-		url: SITE + '/best/' + config.slug,
+		url: SITE + '/compare/' + config.slug,
 		title: config.title,
 		metaTitle: config.metaTitle,
 		metaDescription:
@@ -422,7 +422,7 @@ function buildUseCasePage(config: UseCasePageConfig): LandingPage {
 	return {
 		config,
 		slug: config.slug,
-		url: SITE + '/best/' + config.slug,
+		url: SITE + '/compare/' + config.slug,
 		title: config.title,
 		metaTitle: config.metaTitle,
 		metaDescription:
@@ -455,7 +455,7 @@ export const landingPages = (): LandingPage[] => {
 	for (const page of pages) {
 		page.related = pages
 			.filter((other) => other.slug !== page.slug)
-			.map((other) => ({ href: '/best/' + other.slug, label: other.title }));
+			.map((other) => ({ href: '/compare/' + other.slug, label: other.title }));
 	}
 	return pages;
 };
@@ -463,8 +463,8 @@ export const landingPages = (): LandingPage[] => {
 export const landingPage = (slug: string): LandingPage | undefined =>
 	landingPages().find((page) => page.slug === slug);
 
-/** The /best/ pages whose tool cards include this tool (active members only), for links from tool pages. */
+/** The /compare/ pages whose tool cards include this tool (active members only), for links from tool pages. */
 export const landingLinksFor = (toolSlug: string): { href: string; label: string }[] =>
 	landingPages()
 		.filter((page) => page.tools.some((tool) => tool.slug === toolSlug))
-		.map((page) => ({ href: '/best/' + page.slug, label: page.title }));
+		.map((page) => ({ href: '/compare/' + page.slug, label: page.title }));

@@ -355,8 +355,8 @@ html:not([data-theme="dark"]) .legacy-surface .text-gray-500 {
 
 /* ==========================================================================
    Articles — Neutral ground reading surface for the legacy editorial pages
-   (/compare/*, /learn/*, /best/prediction-market-platforms,
-   /best/custom-index-creation-tools). Ink on paper, sentence case, sans body,
+   (/compare/*, /learn/*, /compare/prediction-market-platforms,
+   /compare/custom-index-creation-tools). Ink on paper, sentence case, sans body,
    mono only for metadata; Signal is kept for links and the cover split.
    ========================================================================== */
 .legacy-surface {

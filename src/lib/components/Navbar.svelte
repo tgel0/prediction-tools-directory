@@ -9,11 +9,11 @@
 
   let theme: "light" | "dark" = "light";
 
-  // Compare holds the /compare pages and the /best/* roundups.
+  // Compare holds every comparison and roundup page, except the aggregators
+  // roundup, which has its own nav link.
   $: isCompare =
-    activeRoute === "/compare" ||
-    activeRoute.startsWith("/compare/") ||
-    (activeRoute.startsWith("/best/") && activeRoute !== "/best/prediction-market-aggregators");
+    (activeRoute === "/compare" || activeRoute.startsWith("/compare/")) &&
+    activeRoute !== "/compare/prediction-market-aggregators";
 
   onMount(() => {
     const current = document.documentElement.dataset.theme;
@@ -65,8 +65,8 @@
         Categories
       </a>
       <a
-        href="/best/prediction-market-aggregators"
-        class="transition-colors {activeRoute === '/best/prediction-market-aggregators' ? 'text-signal-deep' : 'text-fg-2 hover:text-fg'}"
+        href="/compare/prediction-market-aggregators"
+        class="transition-colors {activeRoute === '/compare/prediction-market-aggregators' ? 'text-signal-deep' : 'text-fg-2 hover:text-fg'}"
       >
         prediction market aggregators
       </a>
@@ -143,10 +143,10 @@
         Categories
       </a>
       <a
-        href="/best/prediction-market-aggregators"
+        href="/compare/prediction-market-aggregators"
         aria-label="prediction market aggregators"
-        class:active={activeRoute === '/best/prediction-market-aggregators'}
-        aria-current={activeRoute === '/best/prediction-market-aggregators' ? 'page' : undefined}
+        class:active={activeRoute === '/compare/prediction-market-aggregators'}
+        aria-current={activeRoute === '/compare/prediction-market-aggregators' ? 'page' : undefined}
       >
         Aggregators
       </a>

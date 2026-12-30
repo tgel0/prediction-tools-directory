@@ -99,15 +99,15 @@ function fallbackBestLinks(tool: Tool): { href: string; label: string }[] {
     const markets = tool.supportedMarkets ?? [];
     for (const p of pages) {
         if (p.config.kind === 'market' && markets.includes(p.config.market)) {
-            out.push({ href: '/best/' + p.slug, label: p.title });
+            out.push({ href: '/compare/' + p.slug, label: p.title });
         }
     }
     if (tool.category === 'Platforms') {
-        out.push({ href: '/best/prediction-market-platforms', label: 'Best Prediction Market Platforms' });
+        out.push({ href: '/compare/prediction-market-platforms', label: 'Best Prediction Market Platforms' });
     }
     if (out.length === 0) {
-        out.push({ href: '/best/prediction-market-aggregators', label: 'Prediction Market Aggregators' });
-        out.push({ href: '/best/polymarket-tools', label: 'Polymarket Tools' });
+        out.push({ href: '/compare/prediction-market-aggregators', label: 'Prediction Market Aggregators' });
+        out.push({ href: '/compare/polymarket-tools', label: 'Polymarket Tools' });
     }
     return out;
 }

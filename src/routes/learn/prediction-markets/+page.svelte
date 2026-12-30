@@ -1334,7 +1334,7 @@
         </div>
       </a>
       <a
-        href="/best/prediction-market-platforms"
+        href="/compare/prediction-market-platforms"
         class="border border-terminal-slate hover:border-neon-green/60 bg-terminal-dark p-4 transition-colors group"
       >
         <div class="text-white group-hover:text-neon-green transition-colors">

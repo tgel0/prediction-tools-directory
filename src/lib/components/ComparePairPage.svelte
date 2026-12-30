@@ -1,15 +1,15 @@
 <script lang="ts">
 	import ArticleHero from '$lib/components/ArticleHero.svelte';
-	import type { PageData } from './$types';
+	import type { PageData } from '../../routes/compare/[slug]/$types';
 	import type { Tool } from '$lib/data/schema';
 
 	export let data: PageData;
 
-	$: pair = data.pair;
+	$: pair = data.pair!;
 	// JSON imports are typed broadly; the envelope fields are enforced by validate-tools.mjs.
 	$: a = pair.a as unknown as Tool;
 	$: b = pair.b as unknown as Tool;
-	$: relatedPairs = data.relatedPairs;
+	$: relatedPairs = data.relatedPairs ?? [];
 
 	const SITE = 'https://predictiontools.directory';
 
@@ -474,7 +474,7 @@
 			<li class="flex items-start gap-2">
 				<span class="text-neon-green shrink-0">›</span>
 				<a
-					href="/best/prediction-market-platforms"
+					href="/compare/prediction-market-platforms"
 					class="text-neon-green hover:text-white underline decoration-dotted underline-offset-2"
 				>
 					Best prediction market platforms

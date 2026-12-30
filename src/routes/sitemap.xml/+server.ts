@@ -38,12 +38,12 @@ export async function GET() {
     // Hand-maintained editorial pages. A dated monthly edition is not a daily page, so it gets
     // its own changefreq rather than riding on the 'daily' static list above.
     const editorialPages = [
-        '/best/prediction-market-platforms',
-        '/best/custom-index-creation-tools'
+        '/compare/prediction-market-platforms',
+        '/compare/custom-index-creation-tools'
     ];
 
     // Data-driven landing pages by market (and later by use case), generated from tools.json.
-    const landingPagePaths = landingPages().map(page => '/best/' + page.slug);
+    const landingPagePaths = landingPages().map(page => '/compare/' + page.slug);
 
     // Alternatives pages are written by hand in alternatives.ts rather than derived from
     // `compareWith`, so this build step is what asserts their subject and alternative slugs
