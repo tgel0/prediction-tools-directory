@@ -22,6 +22,8 @@ export type ArticleCover =
 			right: string;
 			leftMeta?: string;
 			rightMeta?: string;
+			/** Explicit metric label for the split visual, e.g. "Tools indexed by venue". */
+			metricLabel?: string;
 			/** Share of the cover given to the left side, 20–80. */
 			split?: number;
 	  }
@@ -30,8 +32,10 @@ export type ArticleCover =
 			eyebrow: string;
 			big: string;
 			unit?: string;
-			/** Relative bar heights (0–100), drawn from the dataset where available. */
-			bars: number[];
+			/** Caption explaining what the bars represent, e.g. "Tools by category". */
+			barsCaption?: string;
+			/** Labeled bars drawn from the dataset where available. */
+			bars: { label: string; count?: number; height: number }[];
 	  }
 	| {
 			kind: 'curve';
@@ -87,22 +91,26 @@ const venueMeta = (venue: string): string => {
 	return n === 1 ? '1 tool' : n + ' tools';
 };
 
-const categoryBars = (): number[] => {
-	const counts = new Map<string, number>();
-	for (const tool of tools) counts.set(tool.category, (counts.get(tool.category) ?? 0) + 1);
-	return sortedDesc([...counts.values()]);
+const SHORT_CATEGORY_LABEL: Record<string, string> = {
+	'Data & Analytics': 'Data',
+	'Trading Terminals': 'Terminals',
+	'AI Agents & Bots': 'Bots',
+	Platforms: 'Platforms',
+	'News & Signals': 'News',
+	'Infrastructure & APIs': 'APIs'
 };
 
-const sortedDesc = (values: number[]): number[] => {
-	const max = Math.max(...values, 1);
-	return [...values].sort((a, b) => b - a).map((v) => Math.max(8, Math.round((v / max) * 100)));
-};
-
-/** Category sizes inside one collection, largest first — the bars on collection covers. */
-const groupBars = (slug: string): number[] => {
+/** Category sizes inside one collection, largest first — labeled bars on collection covers. */
+const groupBars = (slug: string): { label: string; count: number; height: number }[] => {
 	const page = landingPages().find((p) => p.slug === slug);
-	if (!page) return [];
-	return sortedDesc(page.groups.map((g) => g.tools.length));
+	if (!page || page.groups.length === 0) return [];
+	const sorted = [...page.groups].sort((a, b) => b.tools.length - a.tools.length);
+	const max = Math.max(...sorted.map((g) => g.tools.length), 1);
+	return sorted.map((g) => ({
+		label: SHORT_CATEGORY_LABEL[g.category] ?? g.category,
+		count: g.tools.length,
+		height: Math.max(12, Math.round((g.tools.length / max) * 100))
+	}));
 };
 
 const collectionCount = (slug: string): number =>
@@ -223,8 +231,9 @@ const pairArticles = (): Article[] =>
 					kind: 'vs',
 					left: 'Polymarket',
 					right: 'Kalshi',
-					leftMeta: venueMeta('Polymarket'),
-					rightMeta: venueMeta('Kalshi'),
+					leftMeta: venueMeta('Polymarket') + ' indexed',
+					rightMeta: venueMeta('Kalshi') + ' indexed',
+					metricLabel: 'Tools indexed by venue',
 					split: venueShare('Polymarket', 'Kalshi')
 				}
 			};
@@ -303,7 +312,13 @@ const editorialCompare = (): Article[] => [
 			eyebrow: 'Checked ' + CUSTOM_INDEX_EDITION,
 			big: '4',
 			unit: 'routes',
-			bars: [100, 78, 56, 34]
+			barsCaption: 'Routes compared',
+			bars: [
+				{ label: 'Adjacent', height: 100 },
+				{ label: 'Polyvaults', height: 78 },
+				{ label: 'EDJE', height: 56 },
+				{ label: 'DIY', height: 34 }
+			]
 		}
 	}
 ];
@@ -340,6 +355,7 @@ const collectionArticles = (): Article[] =>
 							eyebrow: n + ' active tools',
 							big: String(n),
 							unit: 'tools',
+							barsCaption: 'Tools by category',
 							bars: groupBars(slug)
 						}
 		};

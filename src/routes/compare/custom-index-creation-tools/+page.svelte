@@ -1,5 +1,7 @@
 <script lang="ts">
   import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
   import { CUSTOM_INDEX_EDITION, CUSTOM_INDEX_NEXT_REVIEW } from '$lib/data/best-of';
 
   // This page is a dated edition of its own (the index-market edition, not the platforms one).
@@ -340,6 +342,33 @@
     </div>
   </header>
 
+  <ArticleGuideNav
+    verifiedDate={LAST_UPDATED}
+    verifiedNote="{sources.length} cited sources"
+    summary={[
+      {
+        label: "Routes compared",
+        value: "4 options",
+        detail: "Adjacent, Polyvaults, EDJE, and building an index directly from venue APIs"
+      },
+      {
+        label: "Evaluation criteria",
+        value: "Method, API, pricing, coverage",
+        detail: "Compared on venue coverage, index methodology, and verifiable documentation"
+      }
+    ]}
+    sections={[
+      { id: "quick-answer", label: "Short answer" },
+      { id: "meaning", label: "What custom index creation means" },
+      { id: "table", label: "Comparison table", jump: true },
+      { id: "detail", label: "Option breakdowns" },
+      { id: "how-to-choose", label: "How to choose", jump: true },
+      { id: "accuracy", label: "Accuracy & coverage" },
+      { id: "checks", label: "Five checks before committing" },
+      { id: "sources", label: "Sources" }
+    ]}
+  />
+
   <!-- Quick answer -->
   <section class="mb-12" aria-labelledby="quick-answer">
     <h2 id="quick-answer" class="text-2xl font-black text-white uppercase tracking-tight mb-3 flex items-center">
@@ -662,5 +691,7 @@
       including the ones on this page.
     </p>
   </div>
-	<ArticleHero href="/compare/custom-index-creation-tools" part="related" />
+	<BackToTop />
+
+  <ArticleHero href="/compare/custom-index-creation-tools" part="related" />
 </div>

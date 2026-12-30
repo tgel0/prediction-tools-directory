@@ -1,5 +1,7 @@
 <script lang="ts">
   import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
   import tools from '$lib/data/tools.json';
   import { isToolActive, type Tool } from '$lib/data/schema';
   import { BEST_OF_EDITION, BEST_OF_NEXT_EDITION } from '$lib/data/best-of';
@@ -428,6 +430,37 @@
     </div>
   </header>
 
+  <ArticleGuideNav
+    verifiedDate={LAST_UPDATED}
+    verifiedNote="{EDITION} edition · {sources.length} cited sources"
+    summary={[
+      {
+        label: "Edition",
+        value: EDITION,
+        detail: `Next scheduled refresh: ${NEXT_EDITION}`
+      },
+      {
+        label: "Core dimensions",
+        value: "Fees, eligibility, liquidity, API",
+        detail: "Same worked trade benchmarked across featured real-money & play-money venues"
+      },
+      {
+        label: "Directory scope",
+        value: `${tools.filter((t) => t.category === 'Platforms').length} platforms indexed`,
+        detail: "Featured venues in the table plus remaining active platforms below"
+      }
+    ]}
+    sections={[
+      { id: "changes", label: "What changed" },
+      { id: "how-to-pick", label: "How to pick", jump: true },
+      { id: "table", label: "Comparison table (fees, eligibility, liquidity)", jump: true },
+      { id: "venues", label: "Venue breakdowns" },
+      { id: "more", label: "Rest of the platforms" },
+      { id: "cadence", label: "How this page is kept current" },
+      { id: "sources", label: "Sources" }
+    ]}
+  />
+
   <!-- What changed this edition -->
   <section class="mb-12" aria-labelledby="changes">
     <h2 id="changes" class="text-2xl font-black text-white uppercase tracking-tight mb-3 flex items-center">
@@ -774,5 +807,7 @@
       the ones on this page.
     </p>
   </div>
-	<ArticleHero href="/compare/prediction-market-platforms" part="related" />
+	<BackToTop />
+
+  <ArticleHero href="/compare/prediction-market-platforms" part="related" />
 </div>

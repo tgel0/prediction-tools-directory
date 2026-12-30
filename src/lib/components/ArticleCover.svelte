@@ -20,16 +20,32 @@
         <span class="nm">{cover.right}</span>
       </div>
       <span class="split"></span>
+      {#if cover.metricLabel}
+        <span class="vs-metric">{cover.metricLabel}</span>
+      {/if}
     </div>
   {:else if cover.kind === "edition"}
     <div class="cv-ed">
       <span class="eyebrow">{cover.eyebrow}</span>
       <div class="ed-bottom">
         <div class="big">{cover.big}{#if cover.unit}<sup>{cover.unit}</sup>{/if}</div>
-        <div class="stack">
-          {#each cover.bars as h, i}
-            <i style="height:{h}%" class:lead={i === 0}></i>
-          {/each}
+        <div class="stack-wrap">
+          {#if cover.barsCaption}
+            <span class="stack-cap">{cover.barsCaption}</span>
+          {/if}
+          <div class="stack">
+            {#each cover.bars as bar, i}
+              <span class="bar-col" title="{bar.label}{bar.count !== undefined ? ': ' + bar.count : ''}">
+                {#if bar.count !== undefined}
+                  <span class="bar-cnt">{bar.count}</span>
+                {/if}
+                <span class="bar-track">
+                  <i style="height:{bar.height}%" class:lead={i === 0}></i>
+                </span>
+                <span class="bar-lab">{bar.label}</span>
+              </span>
+            {/each}
+          </div>
         </div>
       </div>
     </div>
@@ -185,6 +201,28 @@
     transform: translateX(-1.5px);
     transition: left 1s var(--ease);
   }
+  .vs-metric {
+    position: absolute;
+    left: 50%;
+    top: 14px;
+    transform: translateX(-50%);
+    z-index: 2;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    background: var(--card);
+    color: var(--fg-2);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  .ac-hero .vs-metric {
+    top: 18px;
+    font-size: 11.5px;
+    padding: 4px 12px;
+  }
   :global(.article-card:hover) .cv-vs {
     --a: 56% !important;
     --b: 44% !important;
@@ -233,31 +271,77 @@
     margin-left: 6px;
     color: var(--signal-deep);
   }
+  .stack-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+  }
+  .ac-hero .stack-wrap {
+    flex: 1;
+    max-width: 64%;
+  }
+  .stack-cap {
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
   .stack {
     display: flex;
-    gap: 3px;
+    gap: 6px;
     align-items: flex-end;
-    height: 44px;
   }
-  .ac-hero .stack {
-    flex: 1;
-    height: 62%;
-    max-width: 62%;
-    justify-content: flex-end;
-  }
-  .ac-hero .stack i {
-    max-width: 44px;
-  }
-  .stack i {
+  .bar-col {
     flex: 1 1 0;
-    max-width: 28px;
+    min-width: 0;
+    max-width: 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+  .bar-cnt {
+    font-family: var(--mono);
+    font-size: 10px;
+    line-height: 1;
+    color: var(--fg-2);
+  }
+  .bar-track {
+    width: 100%;
+    height: 42px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+  .ac-hero .bar-track {
+    height: 82px;
+  }
+  .bar-track i {
+    display: block;
+    width: 100%;
+    max-width: 34px;
     background: var(--fg);
     border-radius: 2px 2px 0 0;
     opacity: 0.85;
   }
-  .stack i.lead {
+  .bar-track i.lead {
     background: var(--signal);
     opacity: 1;
+  }
+  .bar-lab {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    line-height: 1.1;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  .ac-hero .bar-lab {
+    font-size: 11px;
   }
 
   /* Cover: curve — price line */

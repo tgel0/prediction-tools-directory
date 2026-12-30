@@ -1,5 +1,7 @@
 <script lang="ts">
 	import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
 	import type { PageData } from '../../routes/compare/[slug]/$types';
 	import type { Tool } from '$lib/data/schema';
 
@@ -190,6 +192,29 @@
 		</div>
 	</header>
 
+  <ArticleGuideNav
+    verifiedDate={[a.lastVerified ?? a.addedDate ?? "", b.lastVerified ?? b.addedDate ?? ""].sort().pop() || "2026-12-30"}
+    verifiedNote="From directory records"
+    summary={[
+      {
+        label: a.name,
+        value: `${a.category} · ${a.pricing ?? "Pricing unlisted"}`,
+        detail: a.eligibility ? a.eligibility.slice(0, 90) : (a.supportedMarkets ?? []).join(", ")
+      },
+      {
+        label: b.name,
+        value: `${b.category} · ${b.pricing ?? "Pricing unlisted"}`,
+        detail: b.eligibility ? b.eligibility.slice(0, 90) : (b.supportedMarkets ?? []).join(", ")
+      }
+    ]}
+    sections={[
+      { id: "field-by-field", label: "Field by field", jump: true },
+      { id: "records", label: "Both records in full" },
+      { id: "sources", label: "Where these records come from" },
+      { id: "keep-reading", label: "Keep reading" }
+    ]}
+  />
+
 	<!-- Verdict. Generated from the two records: what each one is, the first recorded difference
 	     that decides most people, and an explicit refusal to rank what the records do not measure. -->
 	<div class="border border-neon-green/40 bg-terminal-dark p-6 mb-10">
@@ -266,7 +291,7 @@
 	</div>
 
 	<!-- Field-by-field table -->
-	<section class="mb-12">
+	<section id="field-by-field" class="mb-12">
 		<h2 class="text-xl font-black font-sans tracking-tighter text-white uppercase mb-4 flex items-center">
 			<span class="text-neon-green mr-3">▸</span>Field by field
 		</h2>
@@ -312,7 +337,7 @@
 	</section>
 
 	<!-- Both records in full -->
-	<section class="mb-12">
+	<section id="records" class="mb-12">
 		<h2 class="text-xl font-black font-sans tracking-tighter text-white uppercase mb-4 flex items-center">
 			<span class="text-neon-green mr-3">▸</span>Both records in full
 		</h2>
@@ -409,7 +434,7 @@
 	</section>
 
 	<!-- Provenance -->
-	<section class="mb-12">
+	<section id="sources" class="mb-12">
 		<h2 class="text-xl font-black font-sans tracking-tighter text-white uppercase mb-4 flex items-center">
 			<span class="text-neon-green mr-3">▸</span>Where these records come from
 		</h2>
@@ -454,7 +479,7 @@
 	</section>
 
 	<!-- Next steps -->
-	<section>
+	<section id="keep-reading">
 		<h2 class="text-xl font-black font-sans tracking-tighter text-white uppercase mb-4 flex items-center">
 			<span class="text-neon-green mr-3">▸</span>Keep reading
 		</h2>
@@ -493,5 +518,7 @@
 			</li>
 		</ul>
 	</section>
-	<ArticleHero href={"/compare/" + pair.slug} part="related" />
+	<BackToTop />
+
+  <ArticleHero href={"/compare/" + pair.slug} part="related" />
 </div>

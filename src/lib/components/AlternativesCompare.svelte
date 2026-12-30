@@ -1,5 +1,7 @@
 <script lang="ts">
 	import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
 	import { toolBySlug, type AlternativesPage } from '$lib/data/alternatives';
 	import { categoryToSlug, type Tool } from '$lib/data/schema';
 
@@ -183,6 +185,30 @@
 			<span>{page.sources.length} sources, listed at the bottom</span>
 		</div>
 	</header>
+
+  <ArticleGuideNav
+    verifiedDate={page.checked}
+    verifiedNote="{page.alternatives.length} alternatives compared"
+    summary={[
+      {
+        label: "Subject",
+        value: subject.name,
+        detail: `${subject.category} · ${subject.pricing ?? "Pricing unlisted"}`
+      },
+      {
+        label: "Alternatives",
+        value: `${page.alternatives.length} tools compared`,
+        detail: "Compared on pricing, venue coverage, and fit"
+      }
+    ]}
+    sections={[
+      { id: "table", label: "Side-by-side table", jump: true },
+      { id: "why", label: "When to pick each one" },
+      { id: "verdict", label: "The decision", jump: true },
+      { id: "subject", label: "Subject record" },
+      { id: "sources", label: "Sources" }
+    ]}
+  />
 
 	<!-- The comparison table -->
 	<section class="mb-12" aria-labelledby="table">
@@ -405,5 +431,7 @@
 			TELL US
 		</a>
 	</div>
-	<ArticleHero href={"/compare/" + page.slug} part="related" />
+	<BackToTop />
+
+  <ArticleHero href={"/compare/" + page.slug} part="related" />
 </div>

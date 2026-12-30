@@ -1,5 +1,7 @@
 <script lang="ts">
   import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
   // Date this page's facts were checked against their sources.
   const LAST_UPDATED = '2026-10-21';
 
@@ -415,6 +417,20 @@
       <span class="text-neon-blue uppercase">Not legal advice</span>
     </div>
   </header>
+
+  <ArticleGuideNav
+    verifiedDate={LAST_UPDATED}
+    verifiedNote="{sources.length} cited sources"
+    sections={[
+      { id: "kalshi", label: "Is Kalshi legal?" },
+      { id: "polymarket", label: "Is Polymarket legal?" },
+      { id: "split", label: "Why there is no single answer yet" },
+      { id: "what-is", label: "What is a prediction market?" },
+      { id: "eligibility", label: "Eligibility: who can trade where", jump: true },
+      { id: "related", label: "Related pages" },
+      { id: "sources", label: "Sources" }
+    ]}
+  />
 
   <!-- Short answers -->
   <div class="border border-neon-green/40 bg-terminal-dark p-6 mb-10">
@@ -1226,7 +1242,7 @@
   </section>
 
   <!-- Summary table -->
-  <section class="mb-12" aria-labelledby="who">
+  <section id="eligibility" class="mb-12" aria-labelledby="who">
     <h2
       id="who"
       class="text-2xl font-black text-white uppercase tracking-tight mb-4 flex items-center"
@@ -1417,5 +1433,7 @@
       acts on No. 26-299, or when a venue changes its eligibility rules — whichever comes first.
     </p>
   </footer>
+  <BackToTop />
+
   <ArticleHero href="/learn/prediction-markets" part="related" />
 </div>

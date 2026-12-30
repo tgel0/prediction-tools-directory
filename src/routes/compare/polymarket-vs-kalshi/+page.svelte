@@ -1,5 +1,8 @@
 <script lang="ts">
   import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
+  import { venueToolCount } from '$lib/data/articles';
   import tools from '$lib/data/tools.json';
 
   const polymarket = tools.find((t) => t.slug === 'polymarket')!;
@@ -15,6 +18,8 @@
 
   // Date this page's facts were checked against their sources.
   const LAST_UPDATED = '2026-12-04';
+  const polymarketToolCount = venueToolCount('Polymarket');
+  const kalshiToolCount = venueToolCount('Kalshi');
 
   type Source = {
     id: string;
@@ -487,6 +492,44 @@
     </div>
   </header>
 
+  <ArticleGuideNav
+    verifiedDate={LAST_UPDATED}
+    verifiedNote="{sources.length} cited sources"
+    summary={[
+      {
+        label: "Eligibility",
+        value: "Kalshi: US + 140+ countries",
+        detail: "Polymarket: non-US global (.com) + CFTC-regulated Polymarket US"
+      },
+      {
+        label: "Settlement",
+        value: "Exchange vs. oracle",
+        detail: "Kalshi clears on CFTC-regulated exchange; Polymarket.com settles via UMA on Polygon"
+      },
+      {
+        label: "Fees",
+        value: "Three fee schedules",
+        detail: "Polymarket.com (0–5% category rates), Polymarket US (tiered), Kalshi (formula-based)"
+      },
+      {
+        label: "Tools indexed",
+        value: `${polymarketToolCount} Polymarket · ${kalshiToolCount} Kalshi`,
+        detail: `${crossPlatformTools.length} tools in this directory support both venues`
+      }
+    ]}
+    sections={[
+      { id: "fees", label: "Fees: three schedules" },
+      { id: "example", label: "Worked cost example" },
+      { id: "eligibility", label: "Eligibility & access", jump: true },
+      { id: "settlement", label: "Settlement & disputes", jump: true },
+      { id: "liquidity", label: "Liquidity & market breadth", jump: true },
+      { id: "verdict", label: "The decision" },
+      { id: "faq", label: "Common questions" },
+      { id: "tools", label: "Cross-platform tools" },
+      { id: "sources", label: "Sources" }
+    ]}
+  />
+
   <!-- Short answer -->
   <div class="border border-neon-green/40 bg-terminal-dark p-6 mb-10">
     <h2 class="text-sm font-mono text-gray-500 uppercase tracking-wider mb-3 flex items-center">
@@ -788,7 +831,7 @@
   </section>
 
   <!-- Access -->
-  <section class="mb-12" aria-labelledby="access">
+  <section id="eligibility" class="mb-12" aria-labelledby="access">
     <h2
       id="access"
       class="text-2xl font-black text-white uppercase tracking-tight mb-3 flex items-center"
@@ -1124,7 +1167,7 @@
   </section>
 
   <!-- Breadth vs liquidity -->
-  <section class="mb-12" aria-labelledby="depth">
+  <section id="liquidity" class="mb-12" aria-labelledby="depth">
     <h2
       id="depth"
       class="text-2xl font-black text-white uppercase tracking-tight mb-3 flex items-center"
@@ -1355,5 +1398,7 @@
       TELL US
     </a>
   </div>
+  <BackToTop />
+
   <ArticleHero href="/compare/polymarket-vs-kalshi" part="related" />
 </div>
