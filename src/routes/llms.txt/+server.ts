@@ -103,6 +103,9 @@ function buildLlmsTxt(): string {
     lines.push('## Optional', '');
     lines.push('- [Sitemap](' + SITE + '/sitemap.xml): every page on the site.');
     lines.push(
+        '- [Directory history](' + SITE + '/data/events.json): dated events for each tool (added, status, pricing, access, verification and other listing changes), with the source and whether each was detected automatically or checked by hand.'
+    );
+    lines.push(
         '- [Source code](https://github.com/tgel0/prediction-tools-directory): the open-source repository and tools.json dataset.'
     );
     lines.push('');

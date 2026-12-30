@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2026-04-07-chance-field_changed-url-4f71fec",
+    "toolSlug": "chance",
+    "occurredAt": null,
+    "observedAt": "2026-04-07T18:21:17Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/4f71fece6d958db971222c4eed55ec86efbd7181",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://chance.markets",
+    "newValue": "https://chance.cc"
+  },
+  {
+    "id": "2026-04-07-markium-field_changed-category-4f71fec",
+    "toolSlug": "markium",
+    "occurredAt": null,
+    "observedAt": "2026-04-07T18:21:17Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/4f71fece6d958db971222c4eed55ec86efbd7181",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "category",
+    "summary": "Category changed from Trading Terminal to Analytics",
+    "oldValue": "Trading Terminal",
+    "newValue": "Analytics"
+  }
+]

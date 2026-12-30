@@ -1,0 +1,13 @@
+[
+  {
+    "id": "2026-07-06-predmart-added-e41e237",
+    "toolSlug": "predmart",
+    "occurredAt": "2026-07-06",
+    "observedAt": "2026-07-06T20:23:46+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e41e237cdbca728fc4bc88a0e774b13218fc9b21",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PredMart",
+    "summary": "Added to the directory"
+  }
+]

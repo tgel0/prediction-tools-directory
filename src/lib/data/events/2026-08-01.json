@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2026-08-01-alphascope-added-20fee9f",
+    "toolSlug": "alphascope",
+    "occurredAt": "2026-07-21",
+    "observedAt": "2026-08-01T16:38:12Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/20fee9f122a7346f6f8c02b46c5fc7ef8f529ac6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Alphascope",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-08-01-polymarket-pulse-added-20fee9f",
+    "toolSlug": "polymarket-pulse",
+    "occurredAt": "2026-07-13",
+    "observedAt": "2026-08-01T16:38:12Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/20fee9f122a7346f6f8c02b46c5fc7ef8f529ac6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polymarket Pulse",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-08-01-polymaster-added-20fee9f",
+    "toolSlug": "polymaster",
+    "occurredAt": "2026-07-30",
+    "observedAt": "2026-08-01T16:38:12Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/20fee9f122a7346f6f8c02b46c5fc7ef8f529ac6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyMaster",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-08-01-traderbear-added-20fee9f",
+    "toolSlug": "traderbear",
+    "occurredAt": "2026-07-24",
+    "observedAt": "2026-08-01T16:38:12Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/20fee9f122a7346f6f8c02b46c5fc7ef8f529ac6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "TraderBear",
+    "summary": "Added to the directory"
+  }
+]

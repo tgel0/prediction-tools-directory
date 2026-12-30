@@ -1,0 +1,79 @@
+[
+  {
+    "id": "2026-03-30-betmoar-field_changed-description-4278457",
+    "toolSlug": "betmoar",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-03-30-copytrade-field_changed-description-4278457",
+    "toolSlug": "copytrade",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-03-30-pmx-trade-field_changed-description-4278457",
+    "toolSlug": "pmx-trade",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-03-30-polym-trade-field_changed-description-4278457",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-03-30-polysimplr-field_changed-description-4278457",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-03-30-stand-trade-field_changed-description-4278457",
+    "toolSlug": "stand-trade",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-03-30-thetradefox-field_changed-description-4278457",
+    "toolSlug": "thetradefox",
+    "occurredAt": null,
+    "observedAt": "2026-03-30T14:50:09Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/427845777f15e17e5cdf2e358bda5a671d88fb82",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  }
+]

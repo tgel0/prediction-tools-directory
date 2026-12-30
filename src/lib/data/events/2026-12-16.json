@@ -1,0 +1,1512 @@
+[
+  {
+    "id": "2026-12-16-ledger-check-added-357d648",
+    "toolSlug": "ledger-check",
+    "occurredAt": "2026-12-16",
+    "observedAt": "2026-12-16T06:48:35+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/357d648828dd38fd58dd36479df43d59aa270588",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Ledger Check",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-16-copytrade-status_changed-status-722fae0",
+    "toolSlug": "copytrade",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-12-16-copytrade-verified-722fae0",
+    "toolSlug": "copytrade",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-14",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-forecast-trader-field_changed-description-722fae0",
+    "toolSlug": "forecast-trader",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "A regulated platform by Interactive Brokers offering exchange-listed forecast and event contracts on political, economic, financial, and climate events. It provides a secure environment for trading real-world outcomes with limited risk.",
+    "newValue": "A regulated platform by Interactive Brokers offering exchange-listed forecast and event contracts on political, economic, financial, and climate events. It provides a secure environment for trading real-world outcomes with limited risk. The product's website is now presented as IBKR Prediction Markets."
+  },
+  {
+    "id": "2026-12-16-forecast-trader-field_changed-url-722fae0",
+    "toolSlug": "forecast-trader",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://forecasttrader.interactivebrokers.com",
+    "newValue": "https://www.interactivebrokers.com/predictionmarkets/en/home.php"
+  },
+  {
+    "id": "2026-12-16-forecast-trader-verified-722fae0",
+    "toolSlug": "forecast-trader",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-hashdive-acquired-722fae0",
+    "toolSlug": "hashdive",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "acquired",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "acquired",
+    "summary": "Marked as acquired"
+  },
+  {
+    "id": "2026-12-16-hashdive-field_changed-description-722fae0",
+    "toolSlug": "hashdive",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "Hashdive is a powerful Polymarket Analytics platform for deep market and wallet analytics including PnL, positions, scoring, and trends.",
+    "newValue": "Hashdive is a powerful Polymarket Analytics platform for deep market and wallet analytics including PnL, positions, scoring, and trends. Hashdive is now part of Unusual Predictions, the prediction-market product from Unusual Whales."
+  },
+  {
+    "id": "2026-12-16-hashdive-verified-722fae0",
+    "toolSlug": "hashdive",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-kalshi-eye-field_changed-xUrl-722fae0",
+    "toolSlug": "kalshi-eye",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/observepredict",
+    "newValue": "https://x.com/kalshieye"
+  },
+  {
+    "id": "2026-12-16-kalshi-eye-verified-722fae0",
+    "toolSlug": "kalshi-eye",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-11",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-kiyotaka-field_changed-description-722fae0",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-12-16-kiyotaka-field_changed-url-722fae0",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://kiyotaka.ai",
+    "newValue": "https://openmarket.xyz"
+  },
+  {
+    "id": "2026-12-16-kiyotaka-field_changed-xUrl-722fae0",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/kiyotaka_ai",
+    "newValue": "https://x.com/openmarket_xyz"
+  },
+  {
+    "id": "2026-12-16-kiyotaka-renamed-722fae0",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "renamed",
+    "field": "name",
+    "oldValue": "Kiyotaka",
+    "newValue": "OpenMarket",
+    "summary": "Renamed from Kiyotaka to OpenMarket"
+  },
+  {
+    "id": "2026-12-16-kiyotaka-verified-722fae0",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-layer-status_changed-status-722fae0",
+    "toolSlug": "layer",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-12-16-layer-verified-722fae0",
+    "toolSlug": "layer",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-11",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-nevua-markets-status_changed-status-722fae0",
+    "toolSlug": "nevua-markets",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-12-16-nevua-markets-verified-722fae0",
+    "toolSlug": "nevua-markets",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-09",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-pmx-trade-status_changed-status-722fae0",
+    "toolSlug": "pmx-trade",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-pmx-trade-verified-722fae0",
+    "toolSlug": "pmx-trade",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-polydata-field_changed-description-722fae0",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity. NOTE: The domain registration expired in November 2026 — polydata.cc now serves the registrar's renewal page and the HTTPS handshake fails.",
+    "newValue": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity."
+  },
+  {
+    "id": "2026-12-16-polydata-field_changed-url-722fae0",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://www.polydata.cc",
+    "newValue": "https://www.polydata.org"
+  },
+  {
+    "id": "2026-12-16-polydata-status_changed-status-722fae0",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "shut-down",
+    "newValue": "active",
+    "summary": "Status changed from shut down to active"
+  },
+  {
+    "id": "2026-12-16-polydata-verified-722fae0",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-11-03",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-polyterminal-x-status_changed-status-722fae0",
+    "toolSlug": "polyterminal-x",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-polyterminal-x-verified-722fae0",
+    "toolSlug": "polyterminal-x",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-09",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-prediction-hunt-field_changed-description-722fae0",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "Compare prediction market odds across Kalshi, Polymarket, PredictIt, and ProphetX. Live arbitrage alerts and cross-platform price comparison.",
+    "newValue": "Formerly Prediction Hunt and now part of Genius Sports (NYSE: GENI). Compare prediction market odds across Kalshi, Polymarket, PredictIt, and ProphetX. Live arbitrage alerts and cross-platform price comparison."
+  },
+  {
+    "id": "2026-12-16-prediction-hunt-field_changed-url-722fae0",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://predictionhunt.com",
+    "newValue": "https://prediction.com"
+  },
+  {
+    "id": "2026-12-16-prediction-hunt-field_changed-xUrl-722fae0",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/PredictionHunt",
+    "newValue": "https://x.com/predictioncom"
+  },
+  {
+    "id": "2026-12-16-prediction-hunt-renamed-722fae0",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "renamed",
+    "field": "name",
+    "oldValue": "Prediction Hunt",
+    "newValue": "Prediction.com",
+    "summary": "Renamed from Prediction Hunt to Prediction.com"
+  },
+  {
+    "id": "2026-12-16-prediction-hunt-verified-722fae0",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-14",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-predictions-io-status_changed-status-722fae0",
+    "toolSlug": "predictions-io",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-12-16-predictions-io-verified-722fae0",
+    "toolSlug": "predictions-io",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-11-20",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-probex-status_changed-status-722fae0",
+    "toolSlug": "probex",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-12-16-probex-verified-722fae0",
+    "toolSlug": "probex",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-14",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-thales-field_changed-description-722fae0",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "A decentralized protocol offering parimutuel markets, enabling peer-to-peer prediction markets and sports betting on Ethereum L2s like Optimism, Arbitrum, and Base. It acts as a liquidity and settlement layer, utilizing Chainlink Data Feeds for trustless resolution.",
+    "newValue": "A decentralized protocol offering parimutuel markets, enabling peer-to-peer prediction markets and sports betting on Ethereum L2s like Optimism, Arbitrum, and Base. It acts as a liquidity and settlement layer, utilizing Chainlink Data Feeds for trustless resolution. Thales Market is now Overtime."
+  },
+  {
+    "id": "2026-12-16-thales-status_changed-status-722fae0",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-thales-verified-722fae0",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T09:03:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-forcazt-status_changed-status-065bb35",
+    "toolSlug": "forcazt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-forcazt-verified-065bb35",
+    "toolSlug": "forcazt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-hedgehog-status_changed-status-065bb35",
+    "toolSlug": "hedgehog",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-hedgehog-verified-065bb35",
+    "toolSlug": "hedgehog",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-polymaster-status_changed-status-065bb35",
+    "toolSlug": "polymaster",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-polymaster-verified-065bb35",
+    "toolSlug": "polymaster",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-11-20",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-polysimplr-field_changed-xUrl-065bb35",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/polysimplr",
+    "newValue": "https://www.polysimplr.com"
+  },
+  {
+    "id": "2026-12-16-polysimplr-status_changed-status-065bb35",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "shut-down",
+    "newValue": "active",
+    "summary": "Status changed from shut down to active"
+  },
+  {
+    "id": "2026-12-16-polysimplr-verified-065bb35",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-09-09",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-predicting-top-status_changed-status-065bb35",
+    "toolSlug": "predicting-top",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "shut-down",
+    "newValue": "active",
+    "summary": "Status changed from shut down to active"
+  },
+  {
+    "id": "2026-12-16-predicting-top-verified-065bb35",
+    "toolSlug": "predicting-top",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-03",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-predictshark-status_changed-status-065bb35",
+    "toolSlug": "predictshark",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-predictshark-verified-065bb35",
+    "toolSlug": "predictshark",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-14",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-share-field_changed-xUrl-065bb35",
+    "toolSlug": "share",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/sharexyz",
+    "newValue": "https://share.xyz"
+  },
+  {
+    "id": "2026-12-16-share-verified-065bb35",
+    "toolSlug": "share",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-11",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-suimarket-status_changed-status-065bb35",
+    "toolSlug": "suimarket",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-suimarket-verified-065bb35",
+    "toolSlug": "suimarket",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-09",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-zeitgeist-field_changed-description-065bb35",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "An evolving decentralized prediction market and futarchy protocol built as a parachain on Polkadot/Kusama. It harnesses collective wisdom by enabling users to create and trade on prediction markets.",
+    "newValue": "An evolving decentralized prediction market and futarchy protocol built as a parachain on Polkadot/Kusama. It harnesses collective wisdom by enabling users to create and trade on prediction markets. The former Zeitgeist app now runs as Fenyx, a beta on the Polkadot Hub test network using test USDC."
+  },
+  {
+    "id": "2026-12-16-zeitgeist-field_changed-url-065bb35",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://zeitgeist.pm",
+    "newValue": "https://app.zeitgeist.pm/"
+  },
+  {
+    "id": "2026-12-16-zeitgeist-renamed-065bb35",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "renamed",
+    "field": "name",
+    "oldValue": "Zeitgeist",
+    "newValue": "Fenyx (formerly Zeitgeist)",
+    "summary": "Renamed from Zeitgeist to Fenyx (formerly Zeitgeist)"
+  },
+  {
+    "id": "2026-12-16-zeitgeist-status_changed-status-065bb35",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-16-zeitgeist-verified-065bb35",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T10:01:05+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/065bb35a3aaccbb4f7b812b19ea1bc22a213d7e1",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-15",
+    "newValue": "2026-12-16",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-16-arbtrader-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "arbtrader",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "2026-12-16-betmoar-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "betmoar",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-12-16-bravado-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "bravado",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Predict.fun"
+    ]
+  },
+  {
+    "id": "2026-12-16-chance-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "chance",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-12-16-cobot-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "cobot",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Limitless"
+    ]
+  },
+  {
+    "id": "2026-12-16-dozor-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "dozor",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Hyperliquid",
+      "Predict.fun"
+    ]
+  },
+  {
+    "id": "2026-12-16-eloedge-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "eloedge",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Polymarket US"
+    ]
+  },
+  {
+    "id": "2026-12-16-foregate-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "foregate",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "ForeGate"
+    ]
+  },
+  {
+    "id": "2026-12-16-futarchy-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "futarchy",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Futarchy"
+    ]
+  },
+  {
+    "id": "2026-12-16-glypse-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "glypse",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-12-16-kairos-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "kairos",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Hyperliquid",
+      "Predict.fun"
+    ]
+  },
+  {
+    "id": "2026-12-16-kiyotaka-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-12-16-kuest-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "kuest",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets added",
+    "newValue": [
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-12-16-lazyedge-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "lazyedge",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets added",
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Novig"
+    ]
+  },
+  {
+    "id": "2026-12-16-liquary-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "liquary",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Liquary"
+    ],
+    "newValue": [
+      "Liquary",
+      "Polymarket",
+      "Hyperliquid"
+    ]
+  },
+  {
+    "id": "2026-12-16-melbo-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "melbo",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets added",
+    "newValue": [
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-12-16-nautilustrader-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "nautilustrader",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-12-16-noasight-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "noasight",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "NoaSight"
+    ]
+  },
+  {
+    "id": "2026-12-16-outcometick-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "outcometick",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Predict.fun"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Predict.fun",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-12-16-pizzint-watch-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "pizzint-watch",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "PizzINT"
+    ],
+    "newValue": [
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-12-16-pmxt-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "pmxt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Limitless",
+      "Opinion",
+      "Probable",
+      "Myriad",
+      "Metaculus",
+      "Polymarket US",
+      "Gemini",
+      "Hyperliquid",
+      "Rain"
+    ]
+  },
+  {
+    "id": "2026-12-16-polypulse-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "polypulse",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US"
+    ]
+  },
+  {
+    "id": "2026-12-16-polyrouter-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "polyrouter",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Manifold",
+      "Limitless",
+      "ProphetX",
+      "Novig",
+      "SX Bet"
+    ]
+  },
+  {
+    "id": "2026-12-16-predict-fun-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Predict.fun"
+    ]
+  },
+  {
+    "id": "2026-12-16-predictfolio-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "predictfolio",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Pascal.trade"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Pascal.trade",
+      "Hyperliquid"
+    ]
+  },
+  {
+    "id": "2026-12-16-predicting-top-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "predicting-top",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Hyperliquid",
+      "Myriad"
+    ]
+  },
+  {
+    "id": "2026-12-16-prediction-hunt-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi",
+      "PredictIt",
+      "ProphetX"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "PredictIt",
+      "ProphetX",
+      "Novig",
+      "Opinion",
+      "Predict.fun",
+      "Polymarket US"
+    ]
+  },
+  {
+    "id": "2026-12-16-predxy-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "predxy",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi",
+      "Limitless",
+      "Hyperliquid",
+      "Outcome",
+      "Gemini"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Limitless",
+      "Hyperliquid",
+      "Outcome",
+      "Gemini",
+      "Opinion",
+      "Myriad",
+      "Novig",
+      "Pascal",
+      "Polymarket US",
+      "Predict.fun",
+      "SX Bet"
+    ]
+  },
+  {
+    "id": "2026-12-16-rain-protocol-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "rain-protocol",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Rain"
+    ]
+  },
+  {
+    "id": "2026-12-16-stand-trade-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "stand-trade",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi",
+      "Hyperliquid"
+    ]
+  },
+  {
+    "id": "2026-12-16-suimarket-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "suimarket",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "SuiMarket"
+    ]
+  },
+  {
+    "id": "2026-12-16-synpath-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "synpath",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US",
+      "Hyperliquid",
+      "Opinion",
+      "Predict.fun",
+      "Limitless"
+    ],
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US",
+      "Hyperliquid",
+      "Opinion",
+      "Predict.fun",
+      "Limitless",
+      "SX Bet",
+      "Novig",
+      "ProphetX",
+      "Azuro",
+      "Myriad",
+      "Gemini"
+    ]
+  },
+  {
+    "id": "2026-12-16-turbinefi-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "turbinefi",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Kalshi",
+      "Polymarket"
+    ],
+    "newValue": [
+      "Kalshi",
+      "Polymarket",
+      "Polymarket US"
+    ]
+  },
+  {
+    "id": "2026-12-16-vultax-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-12-16-yinyang-field_changed-supportedMarkets-bddf0c8",
+    "toolSlug": "yinyang",
+    "occurredAt": null,
+    "observedAt": "2026-12-16T13:31:37+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bddf0c8c4679c312a06535e90256d646678b2f9e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "YinYang"
+    ]
+  },
+  {
+    "id": "2026-12-16-predictscope-added-4223bd4",
+    "toolSlug": "predictscope",
+    "occurredAt": "2026-12-16",
+    "observedAt": "2026-12-16T18:15:24+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/4223bd417ccfd7b2e5b5d1dfc84c27389bd61ad3",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PredictScope",
+    "summary": "Added to the directory"
+  }
+]

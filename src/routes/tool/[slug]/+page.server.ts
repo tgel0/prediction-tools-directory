@@ -5,7 +5,8 @@ import { compareLinksFor } from '$lib/data/compare';
 import { alternativesLinksFor } from '$lib/data/alternatives';
 import { landingLinksFor, landingPages } from '$lib/data/landing-pages';
 import { isToolActive, type Tool } from '$lib/data/schema';
-import type { PageLoad, EntryGenerator } from './$types';
+import type { PageServerLoad, EntryGenerator } from './$types';
+import { recentActivityFor } from '$lib/server/events';
 
 export type BuilderSignal = {
     rank: number;
@@ -112,7 +113,7 @@ function fallbackBestLinks(tool: Tool): { href: string; label: string }[] {
     return out;
 }
 
-export const load: PageLoad = ({ params }) => {
+export const load: PageServerLoad = ({ params }) => {
     const tool = allTools.find((t) => t.slug === params.slug);
 
     if (!tool) {
@@ -155,7 +156,9 @@ export const load: PageLoad = ({ params }) => {
         ...seoFor(tool),
         compareLinks: compareLinksFor(tool.slug),
         alternativesLinks: alternativesLinksFor(tool.slug),
-        bestLinks: fallbackBestLinks(tool)
+        bestLinks: fallbackBestLinks(tool),
+        // Only the latest few events for this tool are serialised into the page.
+        activity: recentActivityFor(params.slug, 5)
     };
 };
 

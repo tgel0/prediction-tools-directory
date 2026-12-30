@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2026-02-13-chance-added-445aa7d",
+    "toolSlug": "chance",
+    "occurredAt": null,
+    "observedAt": "2026-02-13T17:00:05Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/445aa7d1d7c3e0d56769fa6e4e76672b229016f8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Chance",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-13-nevua-markets-added-445aa7d",
+    "toolSlug": "nevua-markets",
+    "occurredAt": null,
+    "observedAt": "2026-02-13T17:00:05Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/445aa7d1d7c3e0d56769fa6e4e76672b229016f8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Nevua Markets",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-13-polytale-added-445aa7d",
+    "toolSlug": "polytale",
+    "occurredAt": null,
+    "observedAt": "2026-02-13T17:00:05Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/445aa7d1d7c3e0d56769fa6e4e76672b229016f8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyTale",
+    "summary": "Added to the directory"
+  }
+]

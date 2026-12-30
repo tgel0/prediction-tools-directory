@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2026-01-09-polyfactual-added-bc992b4",
+    "toolSlug": "polyfactual",
+    "occurredAt": null,
+    "observedAt": "2026-01-09T14:53:45+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bc992b43b6c8c8a0c2cd0a80c00f014cd63556f6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polyfactual",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-09-polysights-added-bc992b4",
+    "toolSlug": "polysights",
+    "occurredAt": null,
+    "observedAt": "2026-01-09T14:53:45+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bc992b43b6c8c8a0c2cd0a80c00f014cd63556f6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polysights",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-09-predictshark-added-bc992b4",
+    "toolSlug": "predictshark",
+    "occurredAt": null,
+    "observedAt": "2026-01-09T14:53:45+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bc992b43b6c8c8a0c2cd0a80c00f014cd63556f6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Predict Shark Analytics",
+    "summary": "Added to the directory"
+  }
+]

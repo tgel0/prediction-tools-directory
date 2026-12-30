@@ -1,0 +1,57 @@
+[
+  {
+    "id": "2026-01-13-betmoar-added-443b857",
+    "toolSlug": "betmoar",
+    "occurredAt": null,
+    "observedAt": "2026-01-13T17:08:17+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/443b85776e4bee60fdf37b1215d21c918bdf665d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Betmoar",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-13-polym-trade-added-443b857",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-01-13T17:08:17+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/443b85776e4bee60fdf37b1215d21c918bdf665d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polym.trade",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-13-stand-trade-added-443b857",
+    "toolSlug": "stand-trade",
+    "occurredAt": null,
+    "observedAt": "2026-01-13T17:08:17+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/443b85776e4bee60fdf37b1215d21c918bdf665d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Stand.trade",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-13-synthesis-added-443b857",
+    "toolSlug": "synthesis",
+    "occurredAt": null,
+    "observedAt": "2026-01-13T17:08:17+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/443b85776e4bee60fdf37b1215d21c918bdf665d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "SynthesisTrade",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-13-thetradefox-added-443b857",
+    "toolSlug": "thetradefox",
+    "occurredAt": null,
+    "observedAt": "2026-01-13T17:08:17+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/443b85776e4bee60fdf37b1215d21c918bdf665d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "The Trade Fox",
+    "summary": "Added to the directory"
+  }
+]

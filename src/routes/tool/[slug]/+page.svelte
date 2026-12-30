@@ -666,6 +666,27 @@
         </div>
       {/if}
 
+      <!-- Recent activity (directory history events) -->
+      {#if data.activity && data.activity.length > 0}
+        <div class="ng-card p-6">
+          <span class="eyebrow">Recent Activity</span>
+          <ol class="mt-4 space-y-3">
+            {#each data.activity as item (item.id)}
+              <li class="text-[13.5px] leading-snug text-fg-2">
+                <time datetime={item.date} class="font-medium text-fg">{item.dateLabel}</time>: {item.summary}.
+                <a
+                  href={item.source}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="ml-1 font-mono text-[11.5px] text-muted underline decoration-line-strong underline-offset-2 hover:text-signal-deep"
+                  aria-label="Source for: {item.summary}"
+                >{item.sourceLabel} ↗</a>
+              </li>
+            {/each}
+          </ol>
+        </div>
+      {/if}
+
       <!-- Maker Badge for this tool -->
       <div class="ng-card p-6">
         <span class="eyebrow">Maker Badge</span>

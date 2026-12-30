@@ -118,3 +118,61 @@ npm run dev
 ## 📄 License
 
 MIT © [Prediction Tools Directory](https://github.com/tgel0/prediction-tools-directory)
+
+## 🕘 Directory history (events)
+
+Every change to a listing is kept as an event in `src/lib/data/events/`, one file per day named
+`YYYY-MM-DD.json`. Each file holds an array of events. The history was backfilled from the git
+history of `tools.json` (all events marked `automated`), and it is shown as a "Recent activity"
+log on each tool page. The raw data is also published at `/data/events.json`.
+
+### Event schema
+
+```json
+{
+  "id": "2026-12-28-polyquant-access_changed-aed682c",
+  "toolSlug": "polyquant",
+  "type": "access_changed",
+  "field": "access",
+  "oldValue": "Invite-only",
+  "newValue": "Public",
+  "summary": "Access changed from Invite-only to Public",
+  "occurredAt": null,
+  "observedAt": "2026-12-28T14:09:22-03:00",
+  "source": "https://github.com/tgel0/prediction-tools-directory/commit/aed682cb1985dcc9d8db2087c6f52111ab38cff5",
+  "verification": "automated"
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Stable, unique id. Generated ids are `<day>-<toolSlug>-<type>[-<field>]-<commit>`. |
+| `toolSlug` | The tool's `slug` in `tools.json`. Removed tools are allowed if their history has a `removed` event. |
+| `type` | One of `added`, `removed`, `status_changed`, `acquired`, `renamed`, `pricing_changed`, `access_changed`, `field_changed`, `verified`. |
+| `field` | Optional. The `tools.json` field that changed (`pricing+pricingDetails` when both changed together). |
+| `oldValue` / `newValue` | Optional. The value before and after the change. |
+| `summary` | Short human-readable line shown in the activity log, e.g. "Pricing information updated". |
+| `occurredAt` | When the change actually happened, if known (`YYYY-MM-DD` or ISO timestamp); otherwise `null`. For `added`, the tool's `addedDate`. |
+| `observedAt` | When the change was observed or recorded (`YYYY-MM-DD` or ISO timestamp with offset). Its calendar day in Europe/Berlin must match the file name. |
+| `source` | URL supporting the event: a commit, PR, issue, changelog or post. |
+| `verification` | `automated` (detected from a diff) or `manual` (checked by a person). |
+
+The activity log sorts by `occurredAt`, falling back to the day of `observedAt`, newest first, and
+shows the latest five events. Routine re-verifications (`verified`) are collapsed to the most recent
+one so they don't crowd out real changes.
+
+### Recording events
+
+After changing `tools.json`, record the change:
+
+```bash
+npm run events:record            # compares the working tree with HEAD (or HEAD~1 if already committed)
+npm run events:record -- --dry-run
+npm run events:record -- --base origin/main
+```
+
+The script appends today's events to `src/lib/data/events/<today>.json` and skips events that are
+already recorded, so it is safe to run twice. Review the generated summaries, point `source` at the
+PR if you have one, and commit the events file together with the `tools.json` change.
+`npm run validate:events` (part of `npm run ci`) checks the files; if `tools.json` changed in the
+latest commit without matching events, it prints a warning but does not fail.

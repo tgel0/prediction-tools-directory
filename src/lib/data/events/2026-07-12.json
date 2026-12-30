@@ -1,0 +1,14 @@
+[
+  {
+    "id": "2026-07-12-predmart-field_changed-xUrl-f038d5f",
+    "toolSlug": "predmart",
+    "occurredAt": null,
+    "observedAt": "2026-07-12T17:30:17Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f038d5fda0d7758161e4e429315a85cc3b27874b",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link added",
+    "newValue": "https://x.com/sev_kach"
+  }
+]

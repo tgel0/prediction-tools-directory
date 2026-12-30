@@ -1,0 +1,24 @@
+[
+  {
+    "id": "2026-01-02-kalshi-added-29d4cd4",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-01-02T17:33:38+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/29d4cd4432f74307fac1e578ce05ba7ec2c4d0f6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Kalshi",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-02-polymarket-added-29d4cd4",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-01-02T17:33:38+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/29d4cd4432f74307fac1e578ce05ba7ec2c4d0f6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polymarket",
+    "summary": "Added to the directory"
+  }
+]
