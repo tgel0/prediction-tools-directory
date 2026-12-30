@@ -8408,5 +8408,44 @@
       "Reports with dated sources and objections",
       "Read-only public address tracking"
     ]
+  },
+  {
+    "id": "willthishappen",
+    "name": "WillThisHappen",
+    "slug": "willthishappen",
+    "shortDescription": "Live odds on questions about the future, sourced from prediction markets.",
+    "description": "WillThisHappen tracks live probabilities for questions across 10 topics, with each number showing its source and an as-of time. Browsing is free, and its public API works without a key for 100 calls per day.",
+    "category": "Data & Analytics",
+    "url": "https://www.willthishappen.com",
+    "xUrl": "https://www.willthishappen.com",
+    "websiteName": "WillThisHappen",
+    "tags": [
+      "Odds",
+      "Prediction Markets",
+      "Forecasting",
+      "API"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Browsing and the Observer plan are free. Analyst is $19 per month and adds move alerts and full history with CSV export.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-29",
+    "lastVerified": "2026-12-30",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web",
+      "API"
+    ],
+    "features": [
+      "Live Probabilities",
+      "Questions Across 10 Topics",
+      "Public API",
+      "Move Alerts",
+      "Historical Data and CSV Export"
+    ],
+    "apiAccess": "Yes. The public API needs no key and allows 100 requests per day per IP address, with attribution."
   }
 ]
