@@ -66,7 +66,7 @@
   <!-- The prediction market aggregators roundup, folded in from the old Aggregators nav item, leads the page. -->
   {#if aggregators}
     <section class="mt-10" aria-label="Featured: prediction market aggregators">
-      <ArticleCard article={aggregators} featured />
+      <ArticleCard article={aggregators} featured horizontal />
     </section>
   {/if}
 

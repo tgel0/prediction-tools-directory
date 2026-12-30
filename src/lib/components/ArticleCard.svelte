@@ -4,9 +4,11 @@
 
   export let article: Article;
   export let featured = false;
+  /** Lay the featured card out with the cover beside the text on wide screens (lead card on /compare). */
+  export let horizontal = false;
 </script>
 
-<a href={article.href} class="article-card" class:featured>
+<a href={article.href} class="article-card" class:featured class:horizontal>
   <div class="cover-frame">
     <ArticleCover cover={article.cover} />
   </div>
@@ -67,16 +69,16 @@
   }
   /* Featured lead card on /compare: cover beside the text on wide screens. */
   @media (min-width: 768px) {
-    .featured {
+      .featured.horizontal {
       display: grid;
       grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
       align-items: stretch;
     }
-    .featured .cover-frame {
+    .featured.horizontal .cover-frame {
       border-bottom: 0;
       border-right: 1px solid var(--line);
     }
-    .featured .body {
+    .featured.horizontal .body {
       justify-content: center;
       padding: 28px 32px;
     }
