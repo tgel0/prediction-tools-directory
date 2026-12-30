@@ -11,6 +11,13 @@ export const PRICING_OPTIONS = ['Free', 'Freemium', 'Paid', 'Custom'] as const;
 export const ACCESS_OPTIONS = ['Public', 'Waitlist', 'Invite-only'] as const;
 export const STATUS_OPTIONS = ['active', 'inactive', 'acquired', 'shut-down'] as const;
 
+/** Single source of truth for whether a tool listing is currently active. */
+export const isToolActive = (tool: Pick<Tool, 'status' | 'isActive'>): boolean =>
+	tool.isActive !== false && (tool.status === undefined || tool.status === 'active');
+
+export const isToolInactive = (tool: Pick<Tool, 'status' | 'isActive'>): boolean =>
+	!isToolActive(tool);
+
 export type ToolCategory = (typeof CATEGORIES)[number];
 export type PricingOption = (typeof PRICING_OPTIONS)[number];
 export type AccessOption = (typeof ACCESS_OPTIONS)[number];

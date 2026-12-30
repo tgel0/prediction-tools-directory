@@ -1,5 +1,5 @@
 import tools from '$lib/data/tools.json';
-import type { Tool } from '$lib/data/schema';
+import { isToolActive, type Tool } from '$lib/data/schema';
 
 export const prerender = true;
 
@@ -23,7 +23,7 @@ function toRfc822(isoDate?: string): string {
 export async function GET() {
 	const allTools = tools as unknown as Tool[];
 	const latest = [...allTools]
-		.filter((t) => t.status !== 'shut-down')
+		.filter((t) => isToolActive(t as unknown as Tool))
 		.sort((a, b) => {
 			const dateDiff = (b.addedDate ?? '').localeCompare(a.addedDate ?? '');
 			if (dateDiff !== 0) return dateDiff;

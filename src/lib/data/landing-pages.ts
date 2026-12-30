@@ -1,5 +1,5 @@
 import toolsData from './tools.json';
-import { CATEGORIES, type Tool } from './schema';
+import { CATEGORIES, type Tool , isToolActive } from './schema';
 
 // Data-driven landing pages under /compare/: one page per market (filtered from each
 // tool's supportedMarkets) and per use case (curated slug lists). Every
@@ -58,7 +58,7 @@ export type LandingPage = {
 	related: { href: string; label: string }[];
 };
 
-const isActive = (tool: Tool) => tool.status === 'active';
+const isActive = (tool: Tool) => isToolActive(tool);
 
 const plural = (n: number, one: string, many = one + 's') => n + ' ' + (n === 1 ? one : many);
 

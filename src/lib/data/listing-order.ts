@@ -1,6 +1,6 @@
 import signalsData from './signals.json';
 import toolsData from './tools.json';
-import type { Tool } from './schema';
+import { isToolInactive, type Tool } from './schema';
 
 /**
  * Category listing order.
@@ -50,7 +50,7 @@ const newestVerified = (toolsData as unknown as Tool[]).reduce<number | null>((m
 }, null);
 
 export function isInactiveListing(tool: Tool): boolean {
-	return tool.isActive === false || (tool.status !== undefined && tool.status !== 'active');
+	return isToolInactive(tool);
 }
 
 function builderPoints(tool: Tool): number {

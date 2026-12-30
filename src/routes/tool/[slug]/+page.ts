@@ -4,7 +4,7 @@ import signalsData from '$lib/data/signals.json';
 import { compareLinksFor } from '$lib/data/compare';
 import { alternativesLinksFor } from '$lib/data/alternatives';
 import { landingLinksFor, landingPages } from '$lib/data/landing-pages';
-import type { Tool } from '$lib/data/schema';
+import { isToolActive, type Tool } from '$lib/data/schema';
 import type { PageLoad, EntryGenerator } from './$types';
 
 export type BuilderSignal = {
@@ -73,7 +73,7 @@ function findSimilarTools(tool: Tool): Tool[] {
     const tags = new Set((tool.tags ?? []).map((t) => t.toLowerCase()));
 
     return allTools
-        .filter((candidate) => candidate.id !== tool.id && candidate.status !== 'shut-down' && candidate.isActive !== false)
+        .filter((candidate) => candidate.id !== tool.id && isToolActive(candidate))
         .map((candidate) => {
             let score = 0;
             if (candidate.category === tool.category) score += 5;

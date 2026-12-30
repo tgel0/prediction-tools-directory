@@ -1,12 +1,12 @@
 <script lang="ts">
   import type { PageData } from "./$types";
   import ToolCard from "$lib/components/ToolCard.svelte";
-  import { CATEGORIES, categoryToSlug, type Tool } from "$lib/data/schema";
+  import { CATEGORIES, categoryToSlug, isToolActive, type Tool } from "$lib/data/schema";
 
   export let data: PageData;
 
   $: tools = data.filteredTools as unknown as Tool[];
-  $: activeCount = tools.filter((t) => t.isActive !== false && t.status !== "shut-down").length;
+  $: activeCount = tools.filter(isToolActive).length;
   $: canonicalUrl = `https://predictiontools.directory/category/${data.categorySlug}`;
   $: pageTitle = `${data.categoryName} — Prediction Market Tools | predictiontools.directory`;
 

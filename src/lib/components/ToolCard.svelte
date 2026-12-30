@@ -1,11 +1,11 @@
 <script lang="ts">
-  import { getXHandle, type Tool } from "$lib/data/schema";
+  import { getXHandle, type Tool , isToolInactive } from "$lib/data/schema";
   import ToolMark from "./ToolMark.svelte";
 
   export let tool: Tool;
 
   $: handle = getXHandle(tool.xUrl);
-  $: isInactive = tool.isActive === false || (tool.status && tool.status !== "active");
+  $: isInactive = isToolInactive(tool);
   $: markets = (tool.supportedMarkets ?? []).slice(0, 3);
   $: extraMarkets = Math.max(0, (tool.supportedMarkets?.length ?? 0) - 3);
 </script>

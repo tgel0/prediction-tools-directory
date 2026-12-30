@@ -1,6 +1,6 @@
 import tools from '$lib/data/tools.json';
 import categories from '$lib/data/categories.json';
-import { CATEGORIES, categoryToSlug, type Tool } from '$lib/data/schema';
+import { CATEGORIES, categoryToSlug, type Tool , isToolActive } from '$lib/data/schema';
 import { comparePairs } from '$lib/data/compare';
 import { alternativesPages } from '$lib/data/alternatives';
 import { BEST_OF_EDITION, CUSTOM_INDEX_EDITION } from '$lib/data/best-of';
@@ -17,7 +17,7 @@ const allTools = tools as unknown as Tool[];
 const categoryDescriptions: Record<string, string> = categories;
 
 // Only status "active" listings are offered to AI crawlers as usable tools.
-const isActive = (tool: Tool) => tool.status === 'active';
+const isActive = (tool: Tool) => isToolActive(tool);
 
 const oneLine = (text: string) => text.replace(/\s+/g, ' ').trim();
 

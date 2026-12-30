@@ -1,5 +1,5 @@
 import toolsData from './tools.json';
-import type { Tool } from './schema';
+import { isToolActive, type Tool } from './schema';
 import { comparePairs } from './compare';
 import { alternativesPages } from './alternatives';
 import { landingPages } from './landing-pages';
@@ -130,7 +130,7 @@ const platformTiles = () => {
 				name: tool.name,
 				initial: initialOf(tool.name),
 				lead: tool.name === 'Polymarket' || tool.name === 'Kalshi',
-				dim: tool.status !== 'active',
+				dim: !isToolActive(tool),
 				size: Math.max(0, ...markets.map((m) => venueCounts.get(m) ?? 0))
 			};
 		})

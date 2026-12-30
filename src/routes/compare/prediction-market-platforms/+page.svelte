@@ -1,6 +1,7 @@
 <script lang="ts">
   import ArticleHero from '$lib/components/ArticleHero.svelte';
   import tools from '$lib/data/tools.json';
+  import { isToolActive, type Tool } from '$lib/data/schema';
   import { BEST_OF_EDITION, BEST_OF_NEXT_EDITION } from '$lib/data/best-of';
 
   // This page is a monthly edition. Bump BEST_OF_EDITION (src/lib/data/best-of.ts) and
@@ -330,7 +331,7 @@
 
   const featured = new Set(venues.map((v) => v.slug).filter((s) => s !== 'polymarket-us'));
   const otherPlatforms = tools.filter(
-    (t) => t.category === 'Platforms' && !featured.has(t.slug) && t.status !== 'shut-down'
+    (t) => t.category === 'Platforms' && !featured.has(t.slug) && isToolActive(t as unknown as Tool)
   );
 </script>
 

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
   import type { PageData } from "./$types";
-  import { categoryToSlug, getXHandle, type Tool } from "$lib/data/schema";
+  import { categoryToSlug, getXHandle, isToolInactive, type Tool } from "$lib/data/schema";
   import ToolCard from "$lib/components/ToolCard.svelte";
   import ToolMark from "$lib/components/ToolMark.svelte";
 
@@ -9,7 +9,7 @@
 
   $: t = data.tool as Tool;
   $: xHandle = getXHandle(t.xUrl);
-  $: isInactive = t.isActive === false || (t.status && t.status !== "active");
+  $: isInactive = isToolInactive(t);
   $: builderSignal = data.builderSignal;
   $: verSignal = data.verificationSignal;
 

@@ -4,7 +4,7 @@
   import categoriesData from "$lib/data/categories.json";
   import ToolCard from "$lib/components/ToolCard.svelte";
   import ToolMark from "$lib/components/ToolMark.svelte";
-  import { CATEGORIES, categoryToSlug, getXHandle, type Tool } from "$lib/data/schema";
+  import { CATEGORIES, categoryToSlug, getXHandle, isToolActive, type Tool } from "$lib/data/schema";
   import { sortCategoryListings } from "$lib/data/listing-order";
   import ArticleCard from "$lib/components/ArticleCard.svelte";
   import { articleByHref, articlesIn, type Article } from "$lib/data/articles";
@@ -23,7 +23,7 @@
   const allTools = toolsData as unknown as Tool[];
   const categoryDescriptions: Record<string, string> = categoriesData;
 
-  const activeTools = allTools.filter((t) => t.isActive !== false && t.status !== "shut-down");
+  const activeTools = allTools.filter(isToolActive);
   const totalCount = allTools.length;
   const activeCount = activeTools.length;
 
