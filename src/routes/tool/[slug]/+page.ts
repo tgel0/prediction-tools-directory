@@ -132,9 +132,18 @@ export const load: PageLoad = ({ params }) => {
         isGithubRepo = host === 'github.com';
     } catch {}
 
+    const successorTool = tool.acquiredBy
+        ? allTools.find((candidate) => candidate.slug === tool.acquiredBy || candidate.id === tool.acquiredBy) ?? null
+        : null;
+
+    const relatedTools = findSimilarTools(tool).filter(
+        (candidate) => !successorTool || candidate.slug !== successorTool.slug
+    );
+
     return {
         tool,
-        relatedTools: findSimilarTools(tool),
+        successorTool,
+        relatedTools,
         builderSignal: builderSignals[tool.slug] ?? null,
         verificationSignal: {
             status: tool.status ?? (tool.isActive === false ? 'inactive' : 'active'),

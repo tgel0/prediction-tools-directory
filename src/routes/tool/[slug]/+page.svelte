@@ -2,6 +2,7 @@
   import { onMount } from "svelte";
   import type { PageData } from "./$types";
   import { categoryToSlug, getXHandle, isToolInactive, type Tool } from "$lib/data/schema";
+  import { formatShortDate } from "$lib/data/dates";
   import ToolCard from "$lib/components/ToolCard.svelte";
   import ToolMark from "$lib/components/ToolMark.svelte";
 
@@ -10,6 +11,10 @@
   $: t = data.tool as Tool;
   $: xHandle = getXHandle(t.xUrl);
   $: isInactive = isToolInactive(t);
+  $: successorTool = (data.successorTool ?? null) as Tool | null;
+  $: statusKey = t.status ?? (t.isActive === false ? "inactive" : "active");
+  $: isShutDown = statusKey === "shut-down";
+  $: isAcquired = statusKey === "acquired";
   $: builderSignal = data.builderSignal;
   $: verSignal = data.verificationSignal;
 
@@ -154,26 +159,114 @@
     </div>
 
     <div class="flex flex-wrap items-center gap-2.5 lg:pt-2">
-      <a
-        href={visitUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="ng-btn ng-btn-primary"
-      >
-        Visit {t.websiteName || "website"} ↗
-      </a>
-      {#if xHandle}
+      {#if isInactive}
+        {#if isAcquired && successorTool}
+          <a href="/tool/{successorTool.slug}" class="ng-btn ng-btn-primary">
+            View {successorTool.name} →
+          </a>
+        {/if}
+        {#if !isInactive && data.relatedTools && data.relatedTools.length > 0}
+          <a
+            href="#alternatives"
+            class="ng-btn {isAcquired && successorTool ? '' : 'ng-btn-primary'}"
+          >
+            Active alternatives ↓
+          </a>
+        {:else if t.category}
+          <a
+            href="/category/{categoryToSlug(t.category)}"
+            class="ng-btn {isAcquired && successorTool ? '' : 'ng-btn-primary'}"
+          >
+            Browse active {t.category} →
+          </a>
+        {/if}
+        {#if !isShutDown}
+          <a
+            href={visitUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ng-btn !text-muted"
+          >
+            Original URL ↗
+          </a>
+        {/if}
+      {:else}
         <a
-          href="https://x.com/{xHandle}"
+          href={visitUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="ng-btn"
+          class="ng-btn ng-btn-primary"
         >
-          Follow @{xHandle}
+          Visit {t.websiteName || "website"} ↗
         </a>
+        {#if xHandle}
+          <a
+            href="https://x.com/{xHandle}"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ng-btn"
+          >
+            Follow @{xHandle}
+          </a>
+        {/if}
       {/if}
     </div>
   </header>
+
+  {#if isInactive}
+    <section
+      aria-label="Listing status notice"
+      class="mt-6 rounded-2xl border {isAcquired ? 'border-signal/40 bg-signal-wash/60' : 'border-no/30 bg-no/5'} p-5 sm:p-6"
+    >
+      <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <div class="max-w-3xl">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-[0.08em] {isAcquired ? 'text-signal-deep' : 'text-no'}">
+              {#if isAcquired}
+                Acquired
+              {:else if isShutDown}
+                Shut down
+              {:else}
+                Inactive listing
+              {/if}
+            </span>
+            {#if t.lastVerified}
+              <span class="font-mono text-[11.5px] text-muted tnum">
+                · Last checked {formatShortDate(t.lastVerified)}
+              </span>
+            {/if}
+          </div>
+          <p class="mt-2 text-[15px] leading-relaxed text-fg">
+            {#if isAcquired && successorTool}
+              <strong>{t.name}</strong> was acquired and is now part of
+              <a href="/tool/{successorTool.slug}" class="font-semibold text-signal-deep underline underline-offset-4">
+                {successorTool.name}
+              </a>. Use the successor listing below for current access, pricing, and links.
+            {:else if isAcquired && t.acquiredBy}
+              <strong>{t.name}</strong> was acquired by <strong>{t.acquiredBy}</strong> and is no longer listed as an active standalone tool.
+            {:else if isShutDown}
+              <strong>{t.name}</strong> has shut down and is no longer operating. We keep this record for historical reference and link to active alternatives below.
+            {:else}
+              <strong>{t.name}</strong> is currently marked inactive and may no longer be maintained or reachable. Consider one of the active alternatives below instead.
+            {/if}
+          </p>
+        </div>
+
+        {#if isAcquired && successorTool}
+          <a
+            href="/tool/{successorTool.slug}"
+            class="flex flex-none items-center gap-3 rounded-xl border border-line-strong bg-card px-4 py-3 transition-colors hover:border-fg"
+          >
+            <ToolMark name={successorTool.name} category={successorTool.category} size="sm" />
+            <div class="min-w-0">
+              <div class="font-mono text-[10.5px] uppercase tracking-wider text-signal-deep">Successor</div>
+              <div class="font-semibold text-[14.5px] text-fg">{successorTool.name} →</div>
+            </div>
+          </a>
+        {/if}
+      </div>
+    </section>
+  {/if}
 
   <!-- Tabular Spec Strip -->
   <section
@@ -216,10 +309,27 @@
     </div>
   </section>
 
-  {#if t.acquiredBy}
-    <div class="mt-5 rounded-xl border border-line-strong bg-bg-sunken px-4 py-3 text-[13.5px] text-fg-2">
-      <strong class="font-semibold text-fg">Acquisition note:</strong> Acquired by {t.acquiredBy}.
-    </div>
+  {#if isInactive && data.relatedTools && data.relatedTools.length > 0}
+    <section id="alternatives" class="mt-8 rounded-2xl border border-line bg-bg-sunken/70 p-5 sm:p-6">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <span class="eyebrow">Active Alternatives</span>
+          <h2 class="mt-1.5 font-sans text-[22px] sm:text-[26px] font-semibold tracking-[-0.03em] text-fg">
+            Active tools similar to <em>{t.name}</em>
+          </h2>
+        </div>
+        {#if t.category}
+          <a href="/category/{categoryToSlug(t.category)}" class="font-mono text-[12px] text-signal-deep hover:underline">
+            All active {t.category} →
+          </a>
+        {/if}
+      </div>
+      <div class="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+        {#each data.relatedTools as related (related.slug)}
+          <ToolCard tool={related} />
+        {/each}
+      </div>
+    </section>
   {/if}
 
   <!-- Main 2-column content -->

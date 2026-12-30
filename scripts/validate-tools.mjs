@@ -187,6 +187,9 @@ for (const [index, tool] of tools.entries()) {
 		errors.push(`${label}: invalid access "${tool.access}" — must be one of: ${[...VALID_ACCESS].join(', ')}`);
 	}
 
+	if (tool.acquiredBy !== undefined && (typeof tool.acquiredBy !== 'string' || !tool.acquiredBy.trim())) {
+		errors.push(`${label}: "acquiredBy" must be a non-empty string when provided`);
+	}
 	if (tool.status !== undefined && !VALID_STATUS.has(tool.status)) {
 		errors.push(`${label}: invalid status "${tool.status}" — must be one of: ${[...VALID_STATUS].join(', ')}`);
 	}

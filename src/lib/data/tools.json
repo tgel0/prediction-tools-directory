@@ -1516,6 +1516,7 @@
         "pricingDetails": "Free Polymarket analytics platform.",
         "access": "Public",
         "status": "acquired",
+        "acquiredBy": "unusual-predictions",
         "addedDate": "2026-03-15",
         "lastVerified": "2026-12-16",
         "supportedMarkets": [
