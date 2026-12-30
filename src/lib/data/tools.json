@@ -8410,18 +8410,139 @@
     ]
   },
   {
+    "id": "willthishappen",
+    "name": "WillThisHappen",
+    "slug": "willthishappen",
+    "shortDescription": "Live odds on questions about the future, sourced from prediction markets.",
+    "description": "WillThisHappen tracks live probabilities for questions across 10 topics, with each number showing its source and an as-of time. Browsing is free, and its public API works without a key for 100 calls per day.",
+    "category": "Data & Analytics",
+    "url": "https://www.willthishappen.com",
+    "xUrl": "https://www.willthishappen.com",
+    "websiteName": "WillThisHappen",
+    "tags": [
+      "Odds",
+      "Prediction Markets",
+      "Forecasting",
+      "API"
+    ],
+    "isPromoted": false,
+    "pricing": "Freemium",
+    "pricingDetails": "Browsing and the Observer plan are free. Analyst is $19 per month and adds move alerts and full history with CSV export.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-29",
+    "lastVerified": "2026-12-30",
+    "supportedMarkets": [
+      "Polymarket"
+    ],
+    "platform": [
+      "Web",
+      "API"
+    ],
+    "features": [
+      "Live Probabilities",
+      "Questions Across 10 Topics",
+      "Public API",
+      "Move Alerts",
+      "Historical Data and CSV Export"
+    ],
+    "apiAccess": "Yes. The public API needs no key and allows 100 requests per day per IP address, with attribution."
+  },
+  {
+    "id": "prediction-recap-trade-calculator",
+    "name": "Prediction Recap Trade Calculator",
+    "slug": "prediction-recap-trade-calculator",
+    "shortDescription": "Free calculator for two-leg positions across two prediction markets, showing each settlement outcome after fees.",
+    "description": "The Prediction Recap Trade Calculator works out a two-leg cross-market position, such as buying No on market A and Yes on market B. You enter both prices, the fees per pair and the number of pairs, and it shows the net result for all four settlement combinations, including cases where the two markets settle differently. It is a free web tool from Prediction Recap, a publication about prediction market settlements.",
+    "category": "Data & Analytics",
+    "url": "https://predictionrecap.com/calculator/",
+    "xUrl": "https://predictionrecap.com/calculator/",
+    "websiteName": "Prediction Recap",
+    "tags": [
+      "Calculator",
+      "Settlement",
+      "Fees",
+      "Cross-Market"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Two-leg cross-market positions",
+      "All four settlement outcomes side by side",
+      "Fees per pair",
+      "Adjustable number of pairs"
+    ]
+  },
+  {
+    "id": "scenariomark",
+    "name": "ScenarioMark",
+    "slug": "scenariomark",
+    "shortDescription": "Free, open-source checker that scores your own Manifold forecasts against market resolutions.",
+    "description": "Check your own Manifold forecasts against resolutions: drops post-close updates and compares first vs. last estimates by Brier score. Runs locally, no account.",
+    "category": "Data & Analytics",
+    "url": "https://eric2003yuan-sys.github.io/scenariomark/markets.html",
+    "xUrl": "https://eric2003yuan-sys.github.io/scenariomark/markets.html",
+    "websiteName": "ScenarioMark",
+    "tags": [
+      "Manifold",
+      "Forecast Evaluation",
+      "Brier Score",
+      "Open Source"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free and open source under the MIT license.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "supportedMarkets": [
+      "Manifold"
+    ],
+    "platform": [
+      "Web",
+      "Python CLI"
+    ],
+    "features": [
+      "Joins a dated forecast log to saved Manifold market data",
+      "Drops updates at or after close or resolution",
+      "First vs. last estimate comparison by Brier score",
+      "Optional 24-hour or seven-day lead time",
+      "Runs locally with no account or upload"
+    ],
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/eric2003yuan-sys/scenariomark"
+      },
+      {
+        "label": "Format and checks",
+        "url": "https://github.com/eric2003yuan-sys/scenariomark/blob/v0.5.0/docs/markets.md"
+      }
+    ]
+  },
+  {
     "id": "gribstream",
     "name": "GribStream",
     "slug": "gribstream",
-    "shortDescription": "Weather API for comparing current and archived forecasts across model runs.",
-    "description": "GribStream provides forecasts from NOAA, ECMWF and other agencies by location and time. Researchers can compare how the predicted temperature for the same hour changed between runs or count how many ensemble members exceed a threshold. Forecast initialization times and publication times can differ.",
+    "shortDescription": "Compare daily high forecasts at the weather stations used by Kalshi and Polymarket.",
+    "description": "GribStream maps Kalshi and Polymarket temperature markets to weather stations in nine US cities. The dashboard shows how many GEFS, IFS ENS and AIFS ENS members forecast a high in each temperature range and how that share changed since the previous run. The API provides current and archived forecasts.",
     "category": "Infrastructure & APIs",
-    "url": "https://gribstream.com/",
+    "url": "https://gribstream.com/demo/weather-prediction-markets",
     "xUrl": "https://x.com/GribStream",
     "xHandle": "@GribStream",
     "websiteName": "GribStream",
     "tags": [
       "Weather",
+      "Kalshi",
+      "Polymarket",
       "Forecasts",
       "API",
       "Backtesting"
@@ -8432,16 +8553,27 @@
     "access": "Public",
     "status": "active",
     "addedDate": "2026-12-29",
-    "lastVerified": "2026-12-29",
+    "lastVerified": "2026-12-30",
+    "supportedMarkets": [
+      "Kalshi",
+      "Polymarket"
+    ],
     "platform": [
+      "Web",
       "API"
     ],
     "features": [
-      "Location and time queries",
-      "Archived forecast runs",
-      "Ensemble member forecasts"
+      "Market and station selection for nine US cities",
+      "Forecast member counts by daily high range",
+      "Changes between forecast runs",
+      "New York replays with settled ranges and station reports",
+      "Current and archived forecasts via API"
     ],
     "links": [
+      {
+        "label": "How to read weather forecasts for Kalshi and Polymarket",
+        "url": "https://gribstream.com/blog/kalshi-polymarket-weather-forecast-backtest"
+      },
       {
         "label": "API documentation",
         "url": "https://gribstream.com/docs"
