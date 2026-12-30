@@ -1,5 +1,6 @@
 <script lang="ts">
   import toolsData from "$lib/data/tools.json";
+  import GitHubIcon from "$lib/components/GitHubIcon.svelte";
 </script>
 
 <svelte:head>
@@ -48,6 +49,7 @@
           rel="noopener noreferrer"
           class="ng-btn ng-btn-primary mt-7 w-full"
         >
+          <GitHubIcon size={15} />
           Open Pull Request ↗
         </a>
       </div>
@@ -72,6 +74,7 @@
           rel="noopener noreferrer"
           class="ng-btn mt-7 w-full"
         >
+          <GitHubIcon size={15} />
           Create GitHub Issue ↗
         </a>
       </div>

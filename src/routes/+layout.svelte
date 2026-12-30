@@ -78,6 +78,7 @@
           <a href="https://x.com/predictiontools" target="_blank" rel="noopener noreferrer">Follow on X</a>
           <a href="/rss.xml">RSS feed</a>
           <a href="/brand">Brand kit</a>
+          <a href="mailto:support@predictiontools.directory?subject=Sponsor%20predictiontools.directory">Sponsor</a>
           <a href="mailto:support@predictiontools.directory?subject=Change%20or%20removal%20request">Request a change or removal</a>
         </nav>
       </div>

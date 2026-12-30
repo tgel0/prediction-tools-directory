@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import { afterNavigate } from "$app/navigation";
   import SplitMark from "./SplitMark.svelte";
+  import GitHubIcon from "./GitHubIcon.svelte";
   import toolsData from "$lib/data/tools.json";
 
   export let activeRoute = "/";
@@ -27,32 +27,21 @@
       localStorage.setItem("ptd-theme", theme);
     } catch {}
   }
-  // SvelteKit restores the pre-scroll position after cross-page anchor navigation.
-  // Realign those anchors below the taller mobile header.
-  afterNavigate(({ from, to, type }) => {
-    if (!to?.url.hash || !from || from.url.pathname === to.url.pathname || type === "popstate") return;
-    if (!window.matchMedia("(max-width: 1023.98px)").matches) return;
-    const hash = to.url.hash;
-    setTimeout(() => {
-      if (location.hash !== hash) return;
-      let id: string;
-      try {
-        id = decodeURIComponent(hash.slice(1));
-      } catch {
-        return;
-      }
-      document.getElementById(id)?.scrollIntoView({ behavior: "instant", block: "start" });
-    }, 50);
-  });
 </script>
 
 <header class="sticky top-0 z-40 border-b border-line bg-bg/92 backdrop-blur-md">
-  <div class="ng-wrap flex h-16 items-center justify-between gap-3">
-    <!-- Brand -->
-    <a href="/" class="flex min-w-0 items-center gap-2.5 text-fg hover:opacity-90 transition-opacity">
-      <SplitMark size={28} />
-      <span class="truncate font-sans text-[15px] sm:text-[17px] font-semibold tracking-[-0.035em]">
-        predictiontools<span class="font-mono text-[12px] sm:text-[13px] font-normal text-muted">.directory</span>
+  <div class="ng-wrap flex h-16 items-center justify-between gap-2 sm:gap-3">
+    <!-- Responsive brand wordmark — never truncated -->
+    <a href="/" aria-label="predictiontools.directory home" class="brand-link flex flex-none items-center gap-2 sm:gap-2.5 text-fg hover:opacity-90 transition-opacity">
+      <SplitMark size={26} />
+      <span class="wm-desktop font-sans text-[17px] font-semibold tracking-[-0.035em] whitespace-nowrap">
+        predictiontools<span class="font-mono text-[13px] font-normal text-muted">.directory</span>
+      </span>
+      <span class="wm-mobile font-sans text-[15px] font-semibold tracking-[-0.035em] whitespace-nowrap">
+        predictiontools
+      </span>
+      <span class="wm-narrow font-sans text-[15px] font-semibold tracking-[-0.035em] whitespace-nowrap">
+        pt<span class="font-mono text-[12px] font-normal text-muted">.dir</span>
       </span>
     </a>
 
@@ -66,9 +55,10 @@
       </a>
       <a
         href="/compare/prediction-market-aggregators"
+        aria-label="prediction market aggregators"
         class="transition-colors {activeRoute === '/compare/prediction-market-aggregators' ? 'text-signal-deep' : 'text-fg-2 hover:text-fg'}"
       >
-        prediction market aggregators
+        Aggregators
       </a>
       <a
         href="/compare"
@@ -87,7 +77,7 @@
     </nav>
 
     <!-- Actions: Search, Theme, Submit (always visible on mobile & desktop) -->
-    <div class="flex flex-none items-center gap-2">
+    <div class="flex flex-none items-center gap-1.5 sm:gap-2">
       <button
         type="button"
         on:click={onOpenSearch}
@@ -125,50 +115,80 @@
 
       <a
         href="/submit"
-        class="ng-btn ng-btn-primary !h-9 !px-3 sm:!px-4 !text-[13px]"
+        class="ng-btn ng-btn-primary !h-9 !px-2.5 sm:!px-3.5 !text-[13px] !gap-1.5"
       >
+        <GitHubIcon size={14} />
         <span class="sm:hidden">Submit</span>
         <span class="hidden sm:inline">Submit a tool</span>
       </a>
     </div>
   </div>
-  <!-- Primary nav (mobile and tablet) -->
-  <nav aria-label="Mobile" class="border-t border-line lg:hidden">
-    <div class="mobile-nav ng-wrap">
-      <a
-        href="/#categories"
-        class:active={activeRoute.startsWith('/category')}
-        aria-current={activeRoute.startsWith('/category') ? 'page' : undefined}
-      >
-        Categories
-      </a>
-      <a
-        href="/compare/prediction-market-aggregators"
-        aria-label="prediction market aggregators"
-        class:active={activeRoute === '/compare/prediction-market-aggregators'}
-        aria-current={activeRoute === '/compare/prediction-market-aggregators' ? 'page' : undefined}
-      >
-        Aggregators
-      </a>
-      <a
-        href="/compare"
-        class:active={isCompare}
-        aria-current={isCompare ? 'page' : undefined}
-      >
-        Compare
-      </a>
-      <a
-        href="/learn"
-        class:active={activeRoute.startsWith('/learn')}
-        aria-current={activeRoute.startsWith('/learn') ? 'page' : undefined}
-      >
-        Learn
-      </a>
-    </div>
-  </nav>
 </header>
 
+<!-- Primary nav (mobile and tablet) — intentionally NOT sticky so content gets full viewport -->
+<nav aria-label="Mobile" class="border-b border-line bg-bg lg:hidden">
+  <div class="mobile-nav ng-wrap">
+    <a
+      href="/#categories"
+      class:active={activeRoute.startsWith('/category')}
+      aria-current={activeRoute.startsWith('/category') ? 'page' : undefined}
+    >
+      Categories
+    </a>
+    <a
+      href="/compare/prediction-market-aggregators"
+      aria-label="prediction market aggregators"
+      class:active={activeRoute === '/compare/prediction-market-aggregators'}
+      aria-current={activeRoute === '/compare/prediction-market-aggregators' ? 'page' : undefined}
+    >
+      Aggregators
+    </a>
+    <a
+      href="/compare"
+      class:active={isCompare}
+      aria-current={isCompare ? 'page' : undefined}
+    >
+      Compare
+    </a>
+    <a
+      href="/learn"
+      class:active={activeRoute.startsWith('/learn')}
+      aria-current={activeRoute.startsWith('/learn') ? 'page' : undefined}
+    >
+      Learn
+    </a>
+  </div>
+</nav>
+
 <style>
+  .wm-desktop {
+    display: none;
+  }
+  .wm-mobile {
+    display: inline;
+  }
+  .wm-narrow {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    .wm-desktop {
+      display: inline;
+    }
+    .wm-mobile {
+      display: none;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .wm-mobile {
+      display: none;
+    }
+    .wm-narrow {
+      display: inline;
+    }
+  }
+
   .mobile-nav {
     display: flex;
     align-items: stretch;
