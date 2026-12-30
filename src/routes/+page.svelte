@@ -1,13 +1,27 @@
 <script lang="ts">
+  import { onMount } from "svelte";
   import { goto } from "$app/navigation";
   import toolsData from "$lib/data/tools.json";
   import categoriesData from "$lib/data/categories.json";
   import ToolCard from "$lib/components/ToolCard.svelte";
   import ToolMark from "$lib/components/ToolMark.svelte";
-  import { CATEGORIES, categoryToSlug, getXHandle, isToolActive, type Tool } from "$lib/data/schema";
+  import GitHubIcon from "$lib/components/GitHubIcon.svelte";
+  import {
+    CATEGORIES,
+    PRICING_OPTIONS,
+    categoryToSlug,
+    getXHandle,
+    isToolActive,
+    type Tool
+  } from "$lib/data/schema";
   import { sortCategoryListings } from "$lib/data/listing-order";
+  import { searchTools } from "$lib/data/search";
+  import { formatRelativeDay, formatUpdatedLabel } from "$lib/data/dates";
   import ArticleCard from "$lib/components/ArticleCard.svelte";
   import { articleByHref, articlesIn, type Article } from "$lib/data/articles";
+
+  // Toggle to re-enable the inline homepage sponsor callout later.
+  const SHOW_SPONSOR_SLOT = false;
 
   const compareArticles = articlesIn("compare");
   const learnArticles = articlesIn("learn");
@@ -31,13 +45,13 @@
     .map((t) => t.lastVerified ?? t.addedDate ?? "")
     .filter(Boolean)
     .sort()
-    .pop() ?? "2026-12-27";
+    .pop() ?? "2026-12-30";
 
   const latestAdded = allTools
     .map((t) => t.addedDate ?? "")
     .filter(Boolean)
     .sort()
-    .pop() ?? "2026-12-27";
+    .pop() ?? "2026-12-30";
 
   const latestDateMs = new Date(latestAdded + "T00:00:00Z").getTime();
   const sevenDaysMs = 7 * 24 * 60 * 60 * 1000;
@@ -64,59 +78,106 @@
       venueMap.set(m, (venueMap.get(m) ?? 0) + 1);
     }
   }
-  const topVenues = [...venueMap.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 8)
+  const allVenues = [...venueMap.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .map(([name, count]) => ({ name, count }));
 
-  const polyCount = venueMap.get("Polymarket") ?? 0;
-  const kalshiCount = venueMap.get("Kalshi") ?? 0;
-  const polyShare = polyCount + kalshiCount > 0 ? Math.round((polyCount / (polyCount + kalshiCount)) * 100) : 64;
+  const topVenues = allVenues.slice(0, 8);
+  const PRIMARY_VENUE_NAMES = ["Polymarket", "Kalshi"];
+  const primaryVenues = PRIMARY_VENUE_NAMES.map((name) => ({
+    name,
+    count: venueMap.get(name) ?? 0
+  })).filter((v) => v.count > 0);
+  const extraVenues = topVenues.filter((v) => !PRIMARY_VENUE_NAMES.includes(v.name));
 
-  // Category breakdown
+  let showMoreVenues = false;
+
+  // Slug helpers for clean, shareable URL parameters
+  const toSlug = (value: string) =>
+    value
+      .toLowerCase()
+      .replace(/&/g, " ")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+
+  const CATEGORY_ALIASES: Record<string, string> = {
+    platforms: "Platforms",
+    terminals: "Trading Terminals",
+    "trading-terminals": "Trading Terminals",
+    bots: "AI Agents & Bots",
+    agents: "AI Agents & Bots",
+    "ai-agents-bots": "AI Agents & Bots",
+    analytics: "Data & Analytics",
+    data: "Data & Analytics",
+    "data-analytics": "Data & Analytics",
+    news: "News & Signals",
+    signals: "News & Signals",
+    "news-signals": "News & Signals",
+    apis: "Infrastructure & APIs",
+    api: "Infrastructure & APIs",
+    infrastructure: "Infrastructure & APIs",
+    "infrastructure-apis": "Infrastructure & APIs"
+  };
+
+  function resolveVenueParam(param: string | null): string {
+    if (!param) return "All";
+    const key = toSlug(param);
+    const match = allVenues.find((v) => toSlug(v.name) === key || v.name.toLowerCase() === param.toLowerCase());
+    return match ? match.name : "All";
+  }
+
+  function resolveCategoryParam(param: string | null): string {
+    if (!param) return "All";
+    const key = toSlug(param);
+    if (CATEGORY_ALIASES[key]) return CATEGORY_ALIASES[key];
+    const match = CATEGORIES.find((c) => categoryToSlug(c) === key || c.toLowerCase() === param.toLowerCase());
+    return match ?? "All";
+  }
+
+  function resolvePricingParam(param: string | null): string {
+    if (!param) return "All";
+    const key = param.trim().toLowerCase();
+    const match = PRICING_OPTIONS.find((p) => p.toLowerCase() === key);
+    return match ?? "All";
+  }
+
+  // Category breakdown (with reconciled active counts)
   const categoryStats = CATEGORIES.map((name) => {
     const items = allTools.filter((t) => t.category === name);
+    const activeInCat = items.filter(isToolActive).length;
     const newCount = items.filter(isNewThisWeek).length;
     const share = totalCount > 0 ? (items.length / totalCount) * 100 : 0;
     return {
       name,
       slug: categoryToSlug(name),
       count: items.length,
+      activeCount: activeInCat,
       newCount,
       share,
       description: categoryDescriptions[name] ?? ""
     };
   }).sort((a, b) => b.count - a.count);
 
+  // Client-hydrated date for relative labels ("Updated today", "Updated yesterday")
+  let clientNow: Date | undefined = undefined;
+  $: updatedLabel = formatUpdatedLabel(latestVerified, clientNow);
 
-  // Hero instant search
+  // Hero instant search (shared ranking with Command Palette)
   let heroQuery = "";
   let heroFocused = false;
   let heroSelectedIndex = 0;
 
-  $: heroMatches = heroQuery.trim()
-    ? allTools
-        .filter((t) => {
-          const q = heroQuery.trim().toLowerCase();
-          const handle = getXHandle(t.xUrl) ?? "";
-          return (
-            t.name.toLowerCase().includes(q) ||
-            t.shortDescription.toLowerCase().includes(q) ||
-            t.category.toLowerCase().includes(q) ||
-            (t.supportedMarkets ?? []).some((m) => m.toLowerCase().includes(q)) ||
-            (t.tags ?? []).some((tag) => tag.toLowerCase().includes(q)) ||
-            handle.toLowerCase().includes(q)
-          );
-        })
-        .slice(0, 7)
-    : [];
+  $: heroMatches = heroQuery.trim() ? searchTools(allTools, heroQuery, 7) : [];
 
   $: if (heroSelectedIndex >= heroMatches.length) {
     heroSelectedIndex = Math.max(0, heroMatches.length - 1);
   }
 
   function handleHeroKeydown(e: KeyboardEvent) {
-    if (!heroMatches.length) return;
+    if (!heroMatches.length) {
+      if (e.key === "Escape") heroFocused = false;
+      return;
+    }
     if (e.key === "ArrowDown") {
       e.preventDefault();
       heroSelectedIndex = (heroSelectedIndex + 1) % heroMatches.length;
@@ -131,35 +192,120 @@
     }
   }
 
-  // Interactive directory filters
+  // Interactive directory filters (synced with URL query params)
   let selectedVenue = "All";
   let selectedCategory = "All";
+  let selectedPricing = "All";
+  let directoryQuery = "";
   let showAllDirectory = false;
 
-  $: filteredDirectory = allTools
-    .filter((t) => {
-      if (selectedVenue !== "All" && !(t.supportedMarkets ?? []).includes(selectedVenue)) {
-        return false;
-      }
-      if (selectedCategory !== "All" && t.category !== selectedCategory) {
-        return false;
-      }
-      return true;
-    });
+  function readStateFromUrl() {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    selectedVenue = resolveVenueParam(params.get("venue"));
+    selectedCategory = resolveCategoryParam(params.get("category"));
+    selectedPricing = resolvePricingParam(params.get("pricing"));
+    directoryQuery = (params.get("q") ?? "").trim();
+    if (selectedVenue !== "All" && !PRIMARY_VENUE_NAMES.includes(selectedVenue)) {
+      showMoreVenues = true;
+    }
+  }
 
-  // Every homepage directory view uses the same order as the category pages:
-  // All, a single category, and venue filters.
-  $: directoryTools = sortCategoryListings(filteredDirectory);
+  function writeStateToUrl(mode: "push" | "replace" = "push") {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams();
+    if (selectedVenue !== "All") params.set("venue", toSlug(selectedVenue));
+    if (selectedCategory !== "All") params.set("category", categoryToSlug(selectedCategory));
+    if (selectedPricing !== "All") params.set("pricing", selectedPricing.toLowerCase());
+    if (directoryQuery.trim()) params.set("q", directoryQuery.trim());
+
+    const qs = params.toString();
+    const nextUrl = window.location.pathname + (qs ? `?${qs}` : "") + window.location.hash;
+    const currentUrl = window.location.pathname + window.location.search + window.location.hash;
+    if (nextUrl === currentUrl) return;
+
+    if (mode === "replace") {
+      window.history.replaceState(window.history.state, "", nextUrl);
+    } else {
+      window.history.pushState(window.history.state, "", nextUrl);
+    }
+  }
+
+  onMount(() => {
+    clientNow = new Date();
+    readStateFromUrl();
+
+    const onPopState = () => {
+      readStateFromUrl();
+      showAllDirectory = false;
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  });
+
+  $: filteredDirectory = allTools.filter((t) => {
+    if (selectedVenue !== "All" && !(t.supportedMarkets ?? []).includes(selectedVenue)) {
+      return false;
+    }
+    if (selectedCategory !== "All" && t.category !== selectedCategory) {
+      return false;
+    }
+    if (selectedPricing !== "All" && (t.pricing ?? "").toLowerCase() !== selectedPricing.toLowerCase()) {
+      return false;
+    }
+    return true;
+  });
+
+  // When a text query is active, rank by shared search intent; otherwise use automatic category listing order.
+  $: directoryTools = directoryQuery.trim()
+    ? searchTools(filteredDirectory, directoryQuery)
+    : sortCategoryListings(filteredDirectory);
 
   $: visibleDirectory = showAllDirectory ? directoryTools : directoryTools.slice(0, 12);
+  $: hasActiveFilters =
+    selectedVenue !== "All" ||
+    selectedCategory !== "All" ||
+    selectedPricing !== "All" ||
+    directoryQuery.trim().length > 0;
 
-  function selectVenueFilter(venue: string) {
+  function selectVenueFilter(venue: string, shouldScroll = true) {
     selectedVenue = venue;
     showAllDirectory = false;
-    const el = document.getElementById("directory");
-    if (el && venue !== "All") {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    writeStateToUrl("push");
+    if (shouldScroll && venue !== "All") {
+      const el = document.getElementById("directory");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
+  }
+
+  function selectCategoryFilter(category: string) {
+    selectedCategory = category;
+    showAllDirectory = false;
+    writeStateToUrl("push");
+  }
+
+  function selectPricingFilter(pricing: string) {
+    selectedPricing = pricing;
+    showAllDirectory = false;
+    writeStateToUrl("push");
+  }
+
+  function clearAllFilters() {
+    selectedVenue = "All";
+    selectedCategory = "All";
+    selectedPricing = "All";
+    directoryQuery = "";
+    showAllDirectory = false;
+    writeStateToUrl("push");
+  }
+
+  function applyHeroQueryToDirectory() {
+    directoryQuery = heroQuery.trim();
+    heroFocused = false;
+    showAllDirectory = false;
+    writeStateToUrl("push");
+    const el = document.getElementById("directory");
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   // Newsletter form
@@ -235,36 +381,38 @@
 
 <!-- Hero -->
 <section class="border-b border-line">
-  <div class="ng-wrap py-12 sm:py-16 lg:py-20">
-    <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-      <span class="eyebrow">Index</span>
-      <span class="font-mono text-[11.5px] text-muted tnum">
-        {totalCount} tools ({activeCount} active) · Last verified {latestVerified}
+  <div class="ng-wrap py-10 sm:py-14 lg:py-18">
+    <!-- Prominent metadata bar (no "Index" intro word, human-readable relative date) -->
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+      <span class="inline-flex items-center gap-2 font-mono text-[12.5px] sm:text-[13px] font-medium text-fg-2 tnum">
+        <span class="h-2 w-2 rounded-full bg-signal"></span>
+        <span><strong class="font-semibold text-fg">{totalCount}</strong> tools ({activeCount} active)</span>
+        <span class="text-line-strong" aria-hidden="true">·</span>
+        <span>{updatedLabel}</span>
       </span>
       {#if newThisWeekCount > 0}
         <a
           href="#recent"
-          class="inline-flex items-center gap-1 rounded-full bg-signal-wash px-2.5 py-0.5 font-mono text-[11px] font-medium text-signal-deep tnum"
+          class="inline-flex items-center gap-1 rounded-full bg-signal-wash px-2.5 py-0.5 font-mono text-[11.5px] font-medium text-signal-deep tnum hover:opacity-90 transition-opacity"
         >
           +{newThisWeekCount} new this week
         </a>
       {/if}
     </div>
 
-    <div class="mt-5 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
-      <div class="lg:col-span-8">
-        <h1 class="h-display text-fg">
-          Every tool for trading <em>the future.</em>
-        </h1>
-        <p class="mt-5 max-w-2xl text-[16px] sm:text-[18px] leading-relaxed text-fg-2">
-          An open-source directory of prediction market tools — trading terminals, analytics dashboards, AI bots,
-          <a href="/compare/prediction-market-aggregators" class="underline decoration-line-strong underline-offset-4 hover:text-signal-deep hover:decoration-signal-deep">
-            prediction market aggregators
-          </a>, and APIs for Polymarket, Kalshi, and beyond, checked by hand.
-        </p>
-      </div>
+    <div class="mt-5 max-w-4xl">
+      <h1 class="h-display text-fg">
+        Every tool for trading <em>the future.</em>
+      </h1>
+      <p class="mt-5 max-w-2xl text-[16px] sm:text-[18px] leading-relaxed text-fg-2">
+        An open-source directory of prediction market tools — trading terminals, analytics dashboards, AI bots,
+        <a href="/compare/prediction-market-aggregators" class="underline decoration-line-strong underline-offset-4 hover:text-signal-deep hover:decoration-signal-deep">
+          prediction market aggregators
+        </a>, and APIs for Polymarket, Kalshi, and beyond, checked by hand.
+      </p>
 
-      <div class="lg:col-span-4">
+      <!-- Hero instant search — aligned directly with the hero stack -->
+      <div class="mt-7 max-w-xl">
         <div class="relative">
           <div class="flex items-center gap-2.5 rounded-xl border border-line-strong bg-card px-3.5 py-2.5 shadow-sm focus-within:border-fg">
             <svg class="h-4 w-4 flex-none text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -285,6 +433,7 @@
               <button
                 type="button"
                 on:click={() => (heroQuery = "")}
+                aria-label="Clear search"
                 class="font-mono text-xs text-muted hover:text-fg"
               >
                 ×
@@ -320,6 +469,15 @@
                     </li>
                   {/each}
                 </ul>
+                <div class="border-t border-line bg-bg-sunken px-3.5 py-2 text-right">
+                  <button
+                    type="button"
+                    on:mousedown|preventDefault={applyHeroQueryToDirectory}
+                    class="font-mono text-[11.5px] text-signal-deep hover:underline"
+                  >
+                    Filter directory for "{heroQuery.trim()}" ↓
+                  </button>
+                </div>
               {/if}
             </div>
           {/if}
@@ -327,17 +485,17 @@
       </div>
     </div>
 
-    <!-- Venue filter pills with live counts -->
-    <div class="mt-8 flex flex-wrap items-center gap-2">
+    <!-- Compact venue filter pills: All venues, Polymarket, Kalshi, + More -->
+    <div class="mt-6 flex flex-wrap items-center gap-2">
       <button
         type="button"
         aria-pressed={selectedVenue === "All"}
-        on:click={() => selectVenueFilter("All")}
+        on:click={() => selectVenueFilter("All", false)}
         class="ng-pill tnum"
       >
         All venues <span class="font-mono text-[11.5px] opacity-70">{totalCount}</span>
       </button>
-      {#each topVenues as venue}
+      {#each primaryVenues as venue}
         <button
           type="button"
           aria-pressed={selectedVenue === venue.name}
@@ -347,32 +505,56 @@
           {venue.name} <span class="font-mono text-[11.5px] opacity-70">{venue.count}</span>
         </button>
       {/each}
+      {#if showMoreVenues}
+        {#each extraVenues as venue}
+          <button
+            type="button"
+            aria-pressed={selectedVenue === venue.name}
+            on:click={() => selectVenueFilter(venue.name)}
+            class="ng-pill tnum"
+          >
+            {venue.name} <span class="font-mono text-[11.5px] opacity-70">{venue.count}</span>
+          </button>
+        {/each}
+      {/if}
+      {#if extraVenues.length > 0}
+        <button
+          type="button"
+          aria-expanded={showMoreVenues}
+          on:click={() => (showMoreVenues = !showMoreVenues)}
+          class="ng-pill font-mono !text-[12px] text-muted"
+        >
+          {showMoreVenues ? "Less" : `More +${extraVenues.length}`}
+        </button>
+      {/if}
     </div>
   </div>
 </section>
 
-<!-- Sponsor Slot (open placeholder) -->
-<section class="ng-wrap pt-8">
-  <div class="flex flex-col justify-between gap-4 rounded-xl border border-dashed border-line-strong bg-card/70 px-5 py-4 sm:flex-row sm:items-center">
-    <div class="flex items-start gap-3">
-      <span class="mt-0.5 flex-none rounded bg-signal-wash px-2 py-0.5 font-mono text-[10.5px] font-medium uppercase tracking-wider text-signal-deep">
-        Sponsor
-      </span>
-      <p class="text-[14px] text-fg-2">
-        <strong class="font-semibold text-fg">Feature your tool here</strong> — reach prediction market traders, quants, and builders across the directory and weekly digest.
-      </p>
+<!-- Sponsor Slot (hidden for now; flip SHOW_SPONSOR_SLOT to true to restore) -->
+{#if SHOW_SPONSOR_SLOT}
+  <section class="ng-wrap pt-8">
+    <div class="flex flex-col justify-between gap-4 rounded-xl border border-dashed border-line-strong bg-card/70 px-5 py-4 sm:flex-row sm:items-center">
+      <div class="flex items-start gap-3">
+        <span class="mt-0.5 flex-none rounded bg-signal-wash px-2 py-0.5 font-mono text-[10.5px] font-medium uppercase tracking-wider text-signal-deep">
+          Sponsor
+        </span>
+        <p class="text-[14px] text-fg-2">
+          <strong class="font-semibold text-fg">Feature your tool here</strong> — reach prediction market traders, quants, and builders across the directory and weekly digest.
+        </p>
+      </div>
+      <a
+        href="mailto:support@predictiontools.directory?subject=Sponsor%20predictiontools.directory"
+        class="ng-btn flex-none !h-8 !px-3.5 !text-[13px]"
+      >
+        Inquire →
+      </a>
     </div>
-    <a
-      href="mailto:support@predictiontools.directory?subject=Sponsor%20predictiontools.directory"
-      class="ng-btn flex-none !h-8 !px-3.5 !text-[13px]"
-    >
-      Inquire →
-    </a>
-  </div>
-</section>
+  </section>
+{/if}
 
-<!-- New this week / Recently Added & Verified (Tabular Ledger with ToolMark) -->
-<section id="recent" class="ng-wrap pt-12 sm:pt-16">
+<!-- New this week (prototype responsive grid — zero horizontal scroll, 5 rows on mobile) -->
+<section id="recent" class="ng-wrap pt-10 sm:pt-14">
   <div class="flex flex-wrap items-end justify-between gap-4">
     <div>
       <span class="eyebrow">Recently Added &amp; Verified</span>
@@ -385,64 +567,182 @@
     </div>
   </div>
 
-  <div class="mt-6 overflow-x-auto rounded-xl border border-line bg-card shadow-sm">
-    <table class="recent-table w-full min-w-[640px] border-collapse text-left">
-      <thead>
-        <tr class="border-b border-line bg-bg-sunken font-mono text-[11px] uppercase tracking-[0.08em] text-muted">
-          <th class="px-4 py-3 font-medium">Tool</th>
-          <th class="px-4 py-3 font-medium">Category</th>
-          <th class="px-4 py-3 font-medium">Works with</th>
-          <th class="px-4 py-3 font-medium">Pricing</th>
-          <th class="px-4 py-3 text-right font-medium">Added</th>
-        </tr>
-      </thead>
-      <tbody class="divide-y divide-line text-[14px]">
-        {#each recentTools as tool (tool.slug)}
-          {@const handle = getXHandle(tool.xUrl)}
-          <tr class="group transition-colors hover:bg-bg-sunken/70">
-            <td class="recent-tool px-3 py-3 sm:px-4">
-              <div class="flex items-center gap-2.5 sm:gap-3">
-                <ToolMark name={tool.name} category={tool.category} size="sm" />
-                <div class="min-w-0">
-                  <div>
-                    <a href="/tool/{tool.slug}" class="whitespace-nowrap font-medium text-fg group-hover:text-signal-deep transition-colors">
-                      {tool.name}
-                    </a>
-                    {#if handle}
-                      <span class="ml-2 font-mono text-[12px] text-muted">@{handle}</span>
-                    {/if}
-                  </div>
-                  <p class="mt-0.5 line-clamp-2 text-[12.5px] leading-snug text-muted sm:line-clamp-1 sm:max-w-xl">
-                    {tool.shortDescription}
-                  </p>
-                </div>
-              </div>
-            </td>
-            <td class="px-4 py-3 font-mono text-[12px] text-fg-2 whitespace-nowrap">
-              <a href="/category/{categoryToSlug(tool.category)}" class="hover:text-fg">
-                {tool.category}
-              </a>
-            </td>
-            <td class="px-4 py-3">
-              <div class="flex flex-wrap gap-1">
-                {#each (tool.supportedMarkets ?? []).slice(0, 3) as market}
-                  <span class="rounded bg-bg-sunken px-1.5 py-0.5 font-mono text-[11px] text-fg-2">
-                    {market}
-                  </span>
-                {/each}
-              </div>
-            </td>
-            <td class="px-4 py-3 font-mono text-[12px] text-muted whitespace-nowrap">
-              {tool.pricing ?? "—"}
-            </td>
-            <td class="px-4 py-3 text-right font-mono text-[12px] text-muted tnum whitespace-nowrap">
-              {tool.addedDate ?? "—"}
-            </td>
-          </tr>
-        {/each}
-      </tbody>
-    </table>
+  <div class="recent-ledger mt-6" role="table" aria-label="Recently added tools">
+    <div class="r-tr r-th" role="row">
+      <span role="columnheader">Tool</span>
+      <span role="columnheader">Category</span>
+      <span role="columnheader">Works with</span>
+      <span role="columnheader">Pricing</span>
+      <span role="columnheader" class="text-right">Added</span>
+    </div>
+    {#each recentTools as tool, idx (tool.slug)}
+      {@const handle = getXHandle(tool.xUrl)}
+      {@const addedRel = formatRelativeDay(tool.addedDate, clientNow)}
+      <a
+        href="/tool/{tool.slug}"
+        role="row"
+        class="r-tr group {idx >= 5 ? 'r-mobile-extra' : ''}"
+      >
+        <div class="r-tool" role="cell">
+          <ToolMark name={tool.name} category={tool.category} size="sm" />
+          <div class="min-w-0 flex-1">
+            <div class="flex items-baseline gap-2 min-w-0">
+              <span class="truncate font-medium text-fg group-hover:text-signal-deep transition-colors">
+                {tool.name}
+              </span>
+              {#if handle}
+                <span class="hidden sm:inline flex-none font-mono text-[11.5px] text-muted">@{handle}</span>
+              {/if}
+            </div>
+            <p class="mt-0.5 truncate text-[12.5px] text-muted">
+              {tool.shortDescription}
+            </p>
+          </div>
+        </div>
+        <span class="r-cat" role="cell">{tool.category}</span>
+        <span class="r-markets" role="cell">
+          {#each (tool.supportedMarkets ?? []).slice(0, 3) as market}
+            <span class="rounded bg-bg-sunken px-1.5 py-0.5 font-mono text-[11px] text-fg-2">
+              {market}
+            </span>
+          {/each}
+          {#if (tool.supportedMarkets ?? []).length > 3}
+            <span class="rounded bg-bg-sunken px-1.5 py-0.5 font-mono text-[11px] text-muted">
+              +{(tool.supportedMarkets ?? []).length - 3}
+            </span>
+          {/if}
+        </span>
+        <span class="r-pricing" role="cell">{tool.pricing ?? "—"}</span>
+        <span
+          class="r-added tnum {addedRel === 'today' ? 'text-signal-deep' : 'text-muted'}"
+          role="cell"
+        >
+          {addedRel}
+        </span>
+      </a>
+    {/each}
   </div>
+
+  <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+    <span class="font-mono text-[11.5px] uppercase tracking-[0.06em] text-muted tnum">
+      <span class="md:hidden">Showing 5 of {totalCount}</span>
+      <span class="hidden md:inline">Showing {recentTools.length} of {totalCount}</span>
+    </span>
+    <a href="#directory" class="font-mono text-[12px] text-fg-2 hover:text-signal-deep transition-colors">
+      Explore full index ↓
+    </a>
+  </div>
+</section>
+
+<!-- Interactive Filtered Directory Grid — directly below New this week -->
+<section id="directory" class="ng-wrap pt-12 sm:pt-16">
+  <div class="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+    <div>
+      <span class="eyebrow">Full Directory</span>
+      <h2 class="h-section mt-2 text-fg">
+        {#if selectedVenue !== "All"}
+          {selectedVenue} <em>tools</em>
+        {:else if selectedCategory !== "All"}
+          {selectedCategory}
+        {:else}
+          Explore the <em>index</em>
+        {/if}
+      </h2>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-1.5">
+      <button
+        type="button"
+        aria-pressed={selectedCategory === "All"}
+        on:click={() => selectCategoryFilter("All")}
+        class="ng-pill !py-1 !text-[12px]"
+      >
+        All
+      </button>
+      {#each CATEGORIES as cat}
+        <button
+          type="button"
+          aria-pressed={selectedCategory === cat}
+          on:click={() => selectCategoryFilter(cat)}
+          class="ng-pill !py-1 !text-[12px]"
+        >
+          {cat}
+        </button>
+      {/each}
+    </div>
+  </div>
+
+  <!-- Pricing filter pills (synced with ?pricing=...) -->
+  <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex flex-wrap items-center gap-1.5">
+      <span class="mr-1 font-mono text-[11px] uppercase tracking-[0.06em] text-muted">Pricing:</span>
+      <button
+        type="button"
+        aria-pressed={selectedPricing === "All"}
+        on:click={() => selectPricingFilter("All")}
+        class="ng-pill !py-0.5 !px-2.5 !text-[11.5px]"
+      >
+        Any
+      </button>
+      {#each PRICING_OPTIONS as price}
+        <button
+          type="button"
+          aria-pressed={selectedPricing === price}
+          on:click={() => selectPricingFilter(price)}
+          class="ng-pill !py-0.5 !px-2.5 !text-[11.5px]"
+        >
+          {price}
+        </button>
+      {/each}
+    </div>
+
+    {#if hasActiveFilters}
+      <div class="flex flex-wrap items-center gap-3 font-mono text-[12px] text-muted tnum">
+        <span>
+          Showing {directoryTools.length} matching {directoryTools.length === 1 ? "tool" : "tools"}
+          {#if directoryQuery.trim()}for "{directoryQuery.trim()}"{/if}
+        </span>
+        <button
+          type="button"
+          on:click={clearAllFilters}
+          class="text-signal-deep hover:underline"
+        >
+          Clear filters
+        </button>
+      </div>
+    {/if}
+  </div>
+
+  {#if visibleDirectory.length === 0}
+    <div class="mt-6 rounded-xl border border-line bg-card px-6 py-10 text-center">
+      <p class="text-[15px] text-fg-2">No tools matched these filters.</p>
+      <button type="button" on:click={clearAllFilters} class="ng-btn mt-4">
+        Reset filters
+      </button>
+    </div>
+  {:else}
+    <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      {#each visibleDirectory as tool (tool.slug)}
+        <ToolCard {tool} />
+      {/each}
+    </div>
+  {/if}
+
+  {#if directoryTools.length > 12}
+    <div class="mt-8 text-center">
+      <button
+        type="button"
+        on:click={() => (showAllDirectory = !showAllDirectory)}
+        class="ng-btn"
+      >
+        {#if showAllDirectory}
+          Show fewer tools
+        {:else}
+          Show all {directoryTools.length} tools
+        {/if}
+      </button>
+    </div>
+  {/if}
 </section>
 
 <!-- Category Directory Rows -->
@@ -479,8 +779,8 @@
               style="width: {Math.max(6, cat.share)}%"
             ></div>
           </div>
-          <span class="font-mono text-[13px] font-medium text-fg tnum w-20 text-right">
-            {cat.count} tools
+          <span class="font-mono text-[13px] font-medium text-fg tnum w-28 text-right">
+            {cat.activeCount} active
           </span>
           <span class="font-mono text-muted group-hover:text-signal-deep transition-colors">→</span>
         </div>
@@ -489,81 +789,7 @@
   </div>
 </section>
 
-<!-- Interactive Filtered Directory Grid -->
-<section id="directory" class="ng-wrap pt-12 sm:pt-16">
-  <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-    <div>
-      <span class="eyebrow">Full Directory</span>
-      <h2 class="h-section mt-2 text-fg">
-        {#if selectedVenue !== "All"}
-          {selectedVenue} <em>tools</em>
-        {:else if selectedCategory !== "All"}
-          {selectedCategory}
-        {:else}
-          Explore the <em>index</em>
-        {/if}
-      </h2>
-    </div>
-
-    <div class="flex flex-wrap items-center gap-1.5">
-      <button
-        type="button"
-        aria-pressed={selectedCategory === "All"}
-        on:click={() => { selectedCategory = "All"; showAllDirectory = false; }}
-        class="ng-pill !py-1 !text-[12px]"
-      >
-        All
-      </button>
-      {#each CATEGORIES as cat}
-        <button
-          type="button"
-          aria-pressed={selectedCategory === cat}
-          on:click={() => { selectedCategory = cat; showAllDirectory = false; }}
-          class="ng-pill !py-1 !text-[12px]"
-        >
-          {cat}
-        </button>
-      {/each}
-    </div>
-  </div>
-
-  {#if selectedVenue !== "All" || selectedCategory !== "All"}
-    <div class="mt-4 flex items-center gap-3 font-mono text-[12px] text-muted tnum">
-      <span>Showing {filteredDirectory.length} matching {filteredDirectory.length === 1 ? "tool" : "tools"}</span>
-      <button
-        type="button"
-        on:click={() => { selectedVenue = "All"; selectedCategory = "All"; showAllDirectory = false; }}
-        class="text-signal-deep hover:underline"
-      >
-        Clear filters
-      </button>
-    </div>
-  {/if}
-
-  <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
-    {#each visibleDirectory as tool (tool.slug)}
-      <ToolCard {tool} />
-    {/each}
-  </div>
-
-  {#if filteredDirectory.length > 12}
-    <div class="mt-8 text-center">
-      <button
-        type="button"
-        on:click={() => (showAllDirectory = !showAllDirectory)}
-        class="ng-btn"
-      >
-        {#if showAllDirectory}
-          Show fewer tools
-        {:else}
-          Show all {filteredDirectory.length} tools
-        {/if}
-      </button>
-    </div>
-  {/if}
-</section>
-
-<!-- Newsletter Signup (sponsor-friendly copy) -->
+<!-- Newsletter Signup -->
 <section class="ng-wrap pt-12 sm:pt-16">
   <div class="rounded-2xl border border-line bg-bg-sunken p-6 sm:p-8 lg:p-10">
     <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
@@ -603,35 +829,35 @@
   </div>
 </section>
 
-<!-- Open source -->
-<section id="submit" class="ng-wrap pt-12 sm:pt-16">
-  <div class="rounded-2xl border border-line bg-card p-6 sm:p-8 lg:p-10">
-    <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
-      <div class="lg:col-span-7">
-        <span class="eyebrow">Open Source · MIT</span>
-        <h2 class="h-section mt-2 text-fg">
-          Built in public on <em>GitHub</em>
-        </h2>
-        <p class="mt-3 max-w-xl text-[15px] leading-relaxed text-fg-2">
-          The whole directory is open source, and every change is reviewed in the open on GitHub.
-          Know a prediction market tool we're missing, or spotted something out of date? Tell us and we'll check it by hand.
+<!-- Open Source CTA -->
+<section class="ng-wrap pt-12 sm:pt-16">
+  <div class="ng-card p-6 sm:p-8 lg:p-10">
+    <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Open Source · MIT Licensed</span>
+        <h2 class="h-section mt-2 text-fg">Built in public on <em>GitHub.</em></h2>
+        <p class="mt-3 text-[15px] leading-relaxed text-fg-2">
+          Built a tool, spotted a missing venue, or noticed a status change? Every listing lives in our open-source repository and is checked by hand before it goes live.
         </p>
       </div>
-      <div class="flex flex-wrap gap-3 lg:col-span-5 lg:justify-end">
-        <a href="/submit" class="ng-btn ng-btn-primary">Submit a tool</a>
+      <div class="flex flex-wrap gap-2.5">
+        <a href="/submit" class="ng-btn ng-btn-primary">
+          <GitHubIcon size={15} />
+          Submit a tool
+        </a>
         <a
           href="https://github.com/tgel0/prediction-tools-directory"
           target="_blank"
           rel="noopener noreferrer"
           class="ng-btn"
         >
+          <GitHubIcon size={15} />
           View on GitHub →
         </a>
       </div>
     </div>
   </div>
 </section>
-
 
 <!-- Compare & Learn (article cards with the brand-book covers), at the bottom of the page -->
 <section id="guides" class="ng-wrap pt-12 sm:pt-16">
@@ -661,16 +887,85 @@
 </section>
 
 <style>
-  /* "New this week": on phones the Tool column takes most of the visible table,
-     so names stay on one line and more of each description shows before the
-     other columns scroll into view. */
-  @media (max-width: 640px) {
-    .recent-table {
-      min-width: 600px;
+  /* Prototype "New this week" responsive grid ledger — zero horizontal scroll on any viewport */
+  .recent-ledger {
+    border-top: 1px solid var(--fg);
+  }
+  .r-tr {
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr) minmax(0, 1.2fr) 92px 96px;
+    gap: 18px;
+    align-items: center;
+    padding: 13px 6px;
+    border-bottom: 1px solid var(--line);
+    transition: background-color 0.15s var(--ease);
+  }
+  .r-tr.r-th {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 11px 6px;
+  }
+  .r-tr:not(.r-th):hover {
+    background: var(--card);
+  }
+  .r-tool {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+  .r-cat {
+    font-size: 13px;
+    color: var(--fg-2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .r-markets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    min-width: 0;
+  }
+  .r-pricing {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--fg-2);
+    white-space: nowrap;
+  }
+  .r-added {
+    font-family: var(--mono);
+    font-size: 12px;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 900px) {
+    .r-tr {
+      grid-template-columns: minmax(0, 1fr) 74px 68px;
+      gap: 10px;
+      padding: 12px 2px;
     }
-    .recent-table .recent-tool {
-      width: 72vw;
-      min-width: 250px;
+    .r-tr > :nth-child(2),
+    .r-tr > :nth-child(3) {
+      display: none;
+    }
+    .r-tool {
+      gap: 10px;
+    }
+    .r-pricing,
+    .r-added {
+      font-size: 11.5px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .r-tr.r-mobile-extra {
+      display: none;
     }
   }
 </style>
