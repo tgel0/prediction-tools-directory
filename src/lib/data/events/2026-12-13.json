@@ -91,19 +91,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-13-kalshi-verified-bfed2ea",
-    "toolSlug": "kalshi",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-12",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-13-lazyedge-verified-bfed2ea",
     "toolSlug": "lazyedge",
     "occurredAt": null,
@@ -117,19 +104,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-13-limitless-verified-bfed2ea",
-    "toolSlug": "limitless",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-12",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-13-magicmarkets-verified-bfed2ea",
     "toolSlug": "magicmarkets",
     "occurredAt": null,
@@ -139,19 +113,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-06",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-13-manifold-verified-bfed2ea",
-    "toolSlug": "manifold",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-12",
     "newValue": "2026-12-13",
     "summary": "Listing verified"
   },
@@ -178,19 +139,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-06",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-13-outcome-verified-bfed2ea",
-    "toolSlug": "outcome",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-12",
     "newValue": "2026-12-13",
     "summary": "Listing verified"
   },
@@ -247,19 +195,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-13-polymarket-verified-bfed2ea",
-    "toolSlug": "polymarket",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-12",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-13-polyoracle-verified-bfed2ea",
     "toolSlug": "polyoracle",
     "occurredAt": null,
@@ -295,19 +230,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-06",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-13-predict-fun-verified-bfed2ea",
-    "toolSlug": "predict-fun",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-12",
     "newValue": "2026-12-13",
     "summary": "Listing verified"
   },

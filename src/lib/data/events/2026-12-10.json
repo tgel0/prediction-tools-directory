@@ -104,58 +104,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-10-kalshi-verified-1ede1ef",
-    "toolSlug": "kalshi",
-    "occurredAt": null,
-    "observedAt": "2026-12-10T10:01:27Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1ede1ef73d6f205bcbc46cac4e3503f8e6df4b0e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
-    "newValue": "2026-12-10",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-10-limitless-verified-1ede1ef",
-    "toolSlug": "limitless",
-    "occurredAt": null,
-    "observedAt": "2026-12-10T10:01:27Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1ede1ef73d6f205bcbc46cac4e3503f8e6df4b0e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
-    "newValue": "2026-12-10",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-10-manifold-verified-1ede1ef",
-    "toolSlug": "manifold",
-    "occurredAt": null,
-    "observedAt": "2026-12-10T10:01:27Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1ede1ef73d6f205bcbc46cac4e3503f8e6df4b0e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
-    "newValue": "2026-12-10",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-10-outcome-verified-1ede1ef",
-    "toolSlug": "outcome",
-    "occurredAt": null,
-    "observedAt": "2026-12-10T10:01:27Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1ede1ef73d6f205bcbc46cac4e3503f8e6df4b0e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
-    "newValue": "2026-12-10",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-10-overround-verified-1ede1ef",
     "toolSlug": "overround",
     "occurredAt": null,
@@ -165,19 +113,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-05",
-    "newValue": "2026-12-10",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-10-polymarket-verified-1ede1ef",
-    "toolSlug": "polymarket",
-    "occurredAt": null,
-    "observedAt": "2026-12-10T10:01:27Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1ede1ef73d6f205bcbc46cac4e3503f8e6df4b0e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
     "newValue": "2026-12-10",
     "summary": "Listing verified"
   },
@@ -230,19 +165,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-05",
-    "newValue": "2026-12-10",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-10-predict-fun-verified-1ede1ef",
-    "toolSlug": "predict-fun",
-    "occurredAt": null,
-    "observedAt": "2026-12-10T10:01:27Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1ede1ef73d6f205bcbc46cac4e3503f8e6df4b0e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
     "newValue": "2026-12-10",
     "summary": "Listing verified"
   },

@@ -389,3 +389,103 @@ export function isBulkCategorySweep(groups, threshold = 10) {
 	for (const g of groups) if (g.kind === 'changed' && g.changes.some((c) => c.field === 'category')) n++;
 	return n >= threshold;
 }
+
+// ---------------------------------------------------------------------------
+// Event store helpers: reading/writing daily files and keeping one "verified" event per tool.
+// ---------------------------------------------------------------------------
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+export const DAY_FILE_RE = /^\d{4}-\d{2}-\d{2}\.json$/;
+
+/** Stable order within a day: by observedAt, then slug, then type, then id. */
+export const compareEvents = (a, b) =>
+	a.observedAt.localeCompare(b.observedAt) || a.toolSlug.localeCompare(b.toolSlug) || a.type.localeCompare(b.type) || a.id.localeCompare(b.id);
+
+/** Read every daily events file. Returns Map<day, events[]>. */
+export function readEventFiles(dir = EVENTS_DIR) {
+	const out = new Map();
+	if (!fs.existsSync(dir)) return out;
+	for (const f of fs.readdirSync(dir).sort()) {
+		if (!DAY_FILE_RE.test(f)) continue;
+		out.set(f.slice(0, 10), JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
+	}
+	return out;
+}
+
+/**
+ * Write daily files back. Days whose array is empty are removed from disk (no empty files are kept).
+ * Only files whose content changed are rewritten. Returns the list of changed file paths.
+ */
+export function writeEventFiles(byDay, dir = EVENTS_DIR) {
+	const changed = [];
+	fs.mkdirSync(dir, { recursive: true });
+	const onDisk = fs.readdirSync(dir).filter((f) => DAY_FILE_RE.test(f)).map((f) => f.slice(0, 10));
+	for (const day of new Set([...byDay.keys(), ...onDisk])) {
+		const file = path.join(dir, `${day}.json`);
+		const events = byDay.get(day) ?? [];
+		if (!events.length) {
+			if (fs.existsSync(file)) {
+				fs.unlinkSync(file);
+				changed.push(file);
+			}
+			continue;
+		}
+		const text = JSON.stringify([...events].sort(compareEvents), null, 2) + '\n';
+		if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) {
+			fs.writeFileSync(file, text);
+			changed.push(file);
+		}
+	}
+	return changed;
+}
+
+const verifiedTime = (e) => {
+	const t = Date.parse(e.observedAt);
+	return Number.isNaN(t) ? 0 : t;
+};
+
+/** Is verified event `a` later than `b`? Ties fall back to newValue (the lastVerified date), then id. */
+export function isLaterVerification(a, b) {
+	const ta = verifiedTime(a);
+	const tb = verifiedTime(b);
+	if (ta !== tb) return ta > tb;
+	const na = String(a.newValue ?? '');
+	const nb = String(b.newValue ?? '');
+	if (na !== nb) return na > nb;
+	return a.id > b.id;
+}
+
+/**
+ * Keep only the latest "verified" event per tool across all days; every other event type is untouched.
+ * Mutates and returns the Map. Returns the number of removed events.
+ */
+export function collapseVerified(byDay) {
+	const latest = new Map();
+	for (const events of byDay.values()) {
+		for (const e of events) {
+			if (e.type !== 'verified') continue;
+			const prev = latest.get(e.toolSlug);
+			if (!prev || isLaterVerification(e, prev)) latest.set(e.toolSlug, e);
+		}
+	}
+	let removed = 0;
+	for (const [day, events] of byDay) {
+		const kept = events.filter((e) => e.type !== 'verified' || latest.get(e.toolSlug) === e || latest.get(e.toolSlug)?.id === e.id);
+		removed += events.length - kept.length;
+		byDay.set(day, kept);
+	}
+	return removed;
+}
+
+/** Latest stored "verified" event for a tool, or undefined. */
+export function latestVerifiedFor(byDay, slug) {
+	let best;
+	for (const events of byDay.values()) {
+		for (const e of events) {
+			if (e.type === 'verified' && e.toolSlug === slug && (!best || isLaterVerification(e, best))) best = e;
+		}
+	}
+	return best;
+}

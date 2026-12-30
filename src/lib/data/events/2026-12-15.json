@@ -52,32 +52,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-15-forcazt-verified-7d3dca8",
-    "toolSlug": "forcazt",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-15-forecast-trader-verified-7d3dca8",
-    "toolSlug": "forecast-trader",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-08",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-15-goldsky-verified-7d3dca8",
     "toolSlug": "goldsky",
     "occurredAt": null,
@@ -91,32 +65,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-15-hashdive-verified-7d3dca8",
-    "toolSlug": "hashdive",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-15-hedgehog-verified-7d3dca8",
-    "toolSlug": "hedgehog",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-08",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-15-kalshi-verified-7d3dca8",
     "toolSlug": "kalshi",
     "occurredAt": null,
@@ -126,19 +74,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-14",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-15-kiyotaka-verified-7d3dca8",
-    "toolSlug": "kiyotaka",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-08",
     "newValue": "2026-12-15",
     "summary": "Listing verified"
   },
@@ -191,19 +126,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-14",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-15-pmx-trade-verified-7d3dca8",
-    "toolSlug": "pmx-trade",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-09",
     "newValue": "2026-12-15",
     "summary": "Listing verified"
   },
@@ -301,32 +223,6 @@
   {
     "id": "2026-12-15-sx-bet-verified-7d3dca8",
     "toolSlug": "sx-bet",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-08",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-15-thales-verified-7d3dca8",
-    "toolSlug": "thales",
-    "occurredAt": null,
-    "observedAt": "2026-12-15T10:01:24Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-08",
-    "newValue": "2026-12-15",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-15-zeitgeist-verified-7d3dca8",
-    "toolSlug": "zeitgeist",
     "occurredAt": null,
     "observedAt": "2026-12-15T10:01:24Z",
     "source": "https://github.com/tgel0/prediction-tools-directory/commit/7d3dca8f5b01159515aff81b2b51947d2c0b20a7",

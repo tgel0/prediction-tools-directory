@@ -87,6 +87,16 @@ for (const { ev, file, label } of all) {
 	if (ev.field !== undefined && (typeof ev.field !== 'string' || !ev.field)) errors.push(`${label}: "field" must be a non-empty string when present`);
 }
 
+// Each tool keeps only its latest "verified" event; older verifications are replaced, not accumulated.
+{
+	const seen = new Map();
+	for (const { ev, label } of all) {
+		if (ev?.type !== 'verified' || typeof ev.toolSlug !== 'string') continue;
+		if (seen.has(ev.toolSlug)) errors.push(`${label}: second "verified" event for "${ev.toolSlug}" (also ${seen.get(ev.toolSlug)}); keep only the latest verification per tool`);
+		else seen.set(ev.toolSlug, label);
+	}
+}
+
 // Warning: tools.json changed in HEAD but no event recorded for the changed tools on that day.
 if (!process.argv.includes('--no-git-warning')) {
 	try {

@@ -158,12 +158,25 @@ log on each tool page. The raw data is also published at `/data/events.json`.
 | `verification` | `automated` (detected from a diff) or `manual` (checked by a person). |
 
 The activity log sorts by `occurredAt`, falling back to the day of `observedAt`, newest first, and
-shows the latest five events. Routine re-verifications (`verified`) are collapsed to the most recent
-one so they don't crowd out real changes.
+shows the latest five events.
+
+**Verifications:** each tool keeps only its latest `verified` event. When a new verification is
+recorded, it replaces that tool's previous `verified` event, so routine re-verification sweeps don't
+pile up. `npm run validate:events` fails if a tool has more than one `verified` event. Daily files
+that end up empty are deleted.
 
 ### Recording events
 
-After changing `tools.json`, record the change:
+Events are recorded automatically. On every push to `main`, the deploy workflow
+(`.github/workflows/firebase-hosting-merge.yml`) diffs `tools.json` between the commit that `main`
+pointed to before the push and the new head, whatever the source of the change (maintainer commits,
+merged contributor pull requests, or edits in the GitHub UI). It writes the resulting events with
+`verification: "automated"`, the commit date of the change as `observedAt`, and the merged pull
+request URL (or the commit URL) as `source`. The site is then built and deployed with those events,
+and the workflow commits the new or changed files in `src/lib/data/events/` back to `main` as
+`grokbot-tomi <grokbot@tomigelo.com>` with the message `Record directory events [skip ci]`.
+
+You can still record events yourself, for example to review or edit the summaries in a pull request:
 
 ```bash
 npm run events:record            # compares the working tree with HEAD (or HEAD~1 if already committed)
@@ -171,8 +184,9 @@ npm run events:record -- --dry-run
 npm run events:record -- --base origin/main
 ```
 
-The script appends today's events to `src/lib/data/events/<today>.json` and skips events that are
-already recorded, so it is safe to run twice. Review the generated summaries, point `source` at the
-PR if you have one, and commit the events file together with the `tools.json` change.
-`npm run validate:events` (part of `npm run ci`) checks the files; if `tools.json` changed in the
-latest commit without matching events, it prints a warning but does not fail.
+The script writes events to `src/lib/data/events/<day>.json` (today for local runs) and skips events
+that are already recorded, so it is safe to run twice. If you commit events together with your
+`tools.json` change, the workflow on `main` detects them and does not record them again. A new
+`verified` event replaces the tool's previous one. `npm run validate:events` (part of `npm run ci`)
+checks the files; if `tools.json` changed in the latest commit without matching events, it prints a
+warning but does not fail, so pull requests are never blocked by missing events.

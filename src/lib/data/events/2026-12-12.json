@@ -39,19 +39,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-12-kalshi-verified-f023b2a",
-    "toolSlug": "kalshi",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-11",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-12-kalshi-trading-bot-cli-verified-f023b2a",
     "toolSlug": "kalshi-trading-bot-cli",
     "occurredAt": null,
@@ -78,19 +65,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-12-limitless-verified-f023b2a",
-    "toolSlug": "limitless",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-11",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-12-lucyd-verified-f023b2a",
     "toolSlug": "lucyd",
     "occurredAt": null,
@@ -100,19 +74,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-06",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-12-manifold-verified-f023b2a",
-    "toolSlug": "manifold",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-11",
     "newValue": "2026-12-12",
     "summary": "Listing verified"
   },
@@ -182,32 +143,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-12-outcome-verified-f023b2a",
-    "toolSlug": "outcome",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-11",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-12-pmxt-verified-f023b2a",
-    "toolSlug": "pmxt",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-07",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-12-polyfollow-verified-f023b2a",
     "toolSlug": "polyfollow",
     "occurredAt": null,
@@ -221,19 +156,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-12-polymarket-verified-f023b2a",
-    "toolSlug": "polymarket",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-11",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-12-polymarketbot-verified-f023b2a",
     "toolSlug": "polymarketbot",
     "occurredAt": null,
@@ -243,19 +165,6 @@
     "type": "verified",
     "field": "lastVerified",
     "oldValue": "2026-12-07",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
-    "id": "2026-12-12-predict-fun-verified-f023b2a",
-    "toolSlug": "predict-fun",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-11",
     "newValue": "2026-12-12",
     "summary": "Listing verified"
   },

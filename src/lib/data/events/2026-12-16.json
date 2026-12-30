@@ -412,19 +412,6 @@
     "summary": "Renamed from Prediction Hunt to Prediction.com"
   },
   {
-    "id": "2026-12-16-prediction-hunt-verified-722fae0",
-    "toolSlug": "prediction-hunt",
-    "occurredAt": null,
-    "observedAt": "2026-12-16T09:03:40+01:00",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/722fae0a7a7e64d190805eaf82493b759b01f6bd",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-14",
-    "newValue": "2026-12-16",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-16-predictions-io-status_changed-status-722fae0",
     "toolSlug": "predictions-io",
     "occurredAt": null,

@@ -17,7 +17,11 @@ import {
 	eventsForGroup,
 	git,
 	isBulkCategorySweep,
-	readToolsAt
+	readToolsAt,
+	collapseVerified,
+	compareEvents,
+	readEventFiles,
+	writeEventFiles
 } from './lib/tool-events.mjs';
 
 const args = process.argv.slice(2);
@@ -106,24 +110,33 @@ for (const events of byDay.values()) {
 // Stable order within a day: by observedAt, then slug, then type.
 const order = (a, b) => a.observedAt.localeCompare(b.observedAt) || a.toolSlug.localeCompare(b.toolSlug) || a.type.localeCompare(b.type) || a.id.localeCompare(b.id);
 
-fs.mkdirSync(EVENTS_DIR, { recursive: true });
+// Keep only the latest "verified" event per tool: routine re-verifications are not kept as a trail.
+{
+	stats.olderVerifiedEventsDropped = collapseVerified(byDay);
+}
+
+// Merge with manual events already on disk, then keep only the latest verification per tool again
+// (a manual verification may be newer or older than the generated ones).
+const existing = readEventFiles();
+const generatedIds = new Set([...byDay.values()].flat().map((e) => e.id));
+for (const [day, events] of existing) {
+	const manual = events.filter((e) => e.verification === 'manual' && !generatedIds.has(e.id));
+	if (manual.length) byDay.set(day, [...(byDay.get(day) ?? []), ...manual]);
+}
+stats.olderVerifiedEventsDropped += collapseVerified(byDay);
+
 const counts = {};
 let total = 0;
 const ids = new Set();
 for (const [day, events] of [...byDay.entries()].sort()) {
-	const file = path.join(EVENTS_DIR, `${day}.json`);
-	let manual = [];
-	if (fs.existsSync(file)) {
-		manual = JSON.parse(fs.readFileSync(file, 'utf8')).filter((e) => e.verification === 'manual');
-	}
-	const out = [...events, ...manual].sort(order);
-	for (const e of out) {
+	for (const e of [...events].sort(compareEvents)) {
 		if (ids.has(e.id)) throw new Error('duplicate id ' + e.id);
 		ids.add(e.id);
 		counts[e.type] = (counts[e.type] || 0) + 1;
 		total++;
 	}
-	if (!dryRun) fs.writeFileSync(file, JSON.stringify(out, null, 2) + '\n');
 }
-const days = [...byDay.keys()].sort();
-console.log(JSON.stringify({ ...stats, files: days.length, from: days[0], to: days[days.length - 1], total, counts }, null, 2));
+// Writes changed files and deletes daily files that end up empty.
+const changedFiles = dryRun ? [] : writeEventFiles(byDay);
+const days = [...byDay.entries()].filter(([, e]) => e.length).map(([d]) => d).sort();
+console.log(JSON.stringify({ ...stats, files: days.length, from: days[0], to: days[days.length - 1], total, counts, changedFiles: changedFiles.length }, null, 2));
