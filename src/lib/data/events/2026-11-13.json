@@ -1,0 +1,103 @@
+[
+  {
+    "id": "2026-11-13-adjacent-news-field_changed-description-f0ca18c",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription",
+    "summary": "Description updated",
+    "oldValue": "Index and benchmark provider for political prediction markets, with a public JSON API and MCP tools.",
+    "newValue": "Index and benchmark provider for prediction markets and event contracts, with a public JSON API and MCP tools."
+  },
+  {
+    "id": "2026-11-13-mirai-field_changed-description-f0ca18c",
+    "toolSlug": "mirai",
+    "occurredAt": null,
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "The first unified platform on BNB Chain bringing together prediction markets from Entrave, Polymarket, Kalshi, Darkbet, and Opinion Labs. One app with shared order books, enabling deeper liquidity and better odds for everyone from retail traders to whales.",
+    "newValue": "The first unified platform on BNB Chain bringing together prediction markets from Entrave, Polymarket, Kalshi, Darkbet, and Opinion Labs. One app with shared order books, enabling deeper liquidity and better odds for everyone from retail traders to whales. NOTE: The domain expired in November 2026 — mirai.bet now serves the registrar's \"Your domain is expired\" page and the site's content is unavailable."
+  },
+  {
+    "id": "2026-11-13-mirai-status_changed-status-f0ca18c",
+    "toolSlug": "mirai",
+    "occurredAt": null,
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-11-13-mirai-verified-f0ca18c",
+    "toolSlug": "mirai",
+    "occurredAt": null,
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-11-07",
+    "newValue": "2026-11-13",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-11-13-polym-trade-field_changed-features-f0ca18c",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Mobile-first Trading",
+      "Real-time Data",
+      "AI-powered Insights",
+      "Trend Analysis",
+      "Limit Orders (GTC/GTD/FAK/FOK)"
+    ],
+    "newValue": [
+      "Mobile-first Trading",
+      "Real-time Data",
+      "AI-powered Insights",
+      "Trend Analysis",
+      "Limit Orders (GTC/GTD/FAK/FOK)",
+      "Perps Trading",
+      "15-Minute Crypto Markets"
+    ]
+  },
+  {
+    "id": "2026-11-13-print-watch-added-f0ca18c",
+    "toolSlug": "print-watch",
+    "occurredAt": "2026-11-13",
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Print Watch",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-13-ticktilt-added-f0ca18c",
+    "toolSlug": "ticktilt",
+    "occurredAt": "2026-11-13",
+    "observedAt": "2026-11-13T16:16:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f0ca18c6db9599f53519b8cdfac9514e2c868a44",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "TickTilt",
+    "summary": "Added to the directory"
+  }
+]

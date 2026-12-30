@@ -1,0 +1,391 @@
+{
+  "generatedAt": "2026-12-28",
+  "sources": {
+    "polymarketBuilders": {
+      "label": "Polymarket Builders API (30d)",
+      "endpoint": "https://data-api.polymarket.com/v2/builders/leaderboard?time_period=month&limit=500",
+      "fetchedAt": "2026-12-28",
+      "matchedCount": 42
+    }
+  },
+  "polymarketBuilders": {
+    "betmoar": {
+      "rank": 1,
+      "builderName": "betmoar",
+      "volumeShares30d": 103330913,
+      "activeUsers30d": 696,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "traderline": {
+      "rank": 2,
+      "builderName": "traderline",
+      "volumeShares30d": 47760077,
+      "activeUsers30d": 434,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polym-trade": {
+      "rank": 5,
+      "builderName": "polymtrade",
+      "volumeShares30d": 33658615,
+      "activeUsers30d": 3999,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "sharktool": {
+      "rank": 6,
+      "builderName": "Sharktool",
+      "volumeShares30d": 20782097,
+      "activeUsers30d": 144,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "layback": {
+      "rank": 7,
+      "builderName": "Layback",
+      "volumeShares30d": 20154900,
+      "activeUsers30d": 2034,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "spreadcore": {
+      "rank": 8,
+      "builderName": "SpreadCore.xyz",
+      "volumeShares30d": 19379358,
+      "activeUsers30d": 68,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "chainui": {
+      "rank": 9,
+      "builderName": "chainui",
+      "volumeShares30d": 19091966,
+      "activeUsers30d": 83,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "poly-helper": {
+      "rank": 10,
+      "builderName": "PolyHelper.io",
+      "volumeShares30d": 16739533,
+      "activeUsers30d": 38,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "stand-trade": {
+      "rank": 15,
+      "builderName": "standtrade",
+      "volumeShares30d": 11200810,
+      "activeUsers30d": 92,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "nautilustrader": {
+      "rank": 16,
+      "builderName": "NautilusTrader",
+      "volumeShares30d": 11101322,
+      "activeUsers30d": 183,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "bagel": {
+      "rank": 18,
+      "builderName": "Bagel",
+      "volumeShares30d": 10374858,
+      "activeUsers30d": 616,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "preddy": {
+      "rank": 19,
+      "builderName": "Preddy.trade",
+      "volumeShares30d": 9351282,
+      "activeUsers30d": 340,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "tailgate": {
+      "rank": 23,
+      "builderName": "Tailgate",
+      "volumeShares30d": 7428250,
+      "activeUsers30d": 2951,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "almanac": {
+      "rank": 24,
+      "builderName": "almanac.market",
+      "volumeShares30d": 7107463,
+      "activeUsers30d": 117,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "flipx": {
+      "rank": 26,
+      "builderName": "FlipX",
+      "volumeShares30d": 6438252,
+      "activeUsers30d": 179,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polycop": {
+      "rank": 30,
+      "builderName": "PolyCop",
+      "volumeShares30d": 4661279,
+      "activeUsers30d": 674,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "protrade": {
+      "rank": 31,
+      "builderName": "protrade.tech",
+      "volumeShares30d": 4559786,
+      "activeUsers30d": 33,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polytraderpro": {
+      "rank": 36,
+      "builderName": "polytraderpro",
+      "volumeShares30d": 3549043,
+      "activeUsers30d": 27,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "dg3": {
+      "rank": 40,
+      "builderName": "DG3",
+      "volumeShares30d": 2520378,
+      "activeUsers30d": 7,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "share": {
+      "rank": 41,
+      "builderName": "Share",
+      "volumeShares30d": 2402608,
+      "activeUsers30d": 154,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "pots": {
+      "rank": 46,
+      "builderName": "POTS",
+      "volumeShares30d": 1294535,
+      "activeUsers30d": 346,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polysights": {
+      "rank": 49,
+      "builderName": "Polysights",
+      "volumeShares30d": 1058364,
+      "activeUsers30d": 9,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polycool": {
+      "rank": 51,
+      "builderName": "Polycool",
+      "volumeShares30d": 973917,
+      "activeUsers30d": 246,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polygun": {
+      "rank": 54,
+      "builderName": "Polygun",
+      "volumeShares30d": 820505,
+      "activeUsers30d": 477,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "olympus": {
+      "rank": 57,
+      "builderName": "Olympusx.app",
+      "volumeShares30d": 738585,
+      "activeUsers30d": 172,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polyquant": {
+      "rank": 60,
+      "builderName": "polyquant",
+      "volumeShares30d": 690881,
+      "activeUsers30d": 29,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polybot": {
+      "rank": 61,
+      "builderName": "PolyBot",
+      "volumeShares30d": 681740,
+      "activeUsers30d": 171,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "kreo": {
+      "rank": 64,
+      "builderName": "Kreo",
+      "volumeShares30d": 660966,
+      "activeUsers30d": 361,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "synthesis": {
+      "rank": 97,
+      "builderName": "Synthesis.Trade",
+      "volumeShares30d": 116096,
+      "activeUsers30d": 30,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polyscalping": {
+      "rank": 99,
+      "builderName": "PolyScalping",
+      "volumeShares30d": 113711,
+      "activeUsers30d": 9,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polyfollow": {
+      "rank": 110,
+      "builderName": "Polyfollow",
+      "volumeShares30d": 74318,
+      "activeUsers30d": 31,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "coinpilot": {
+      "rank": 139,
+      "builderName": "coinpilot",
+      "volumeShares30d": 32076,
+      "activeUsers30d": 24,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "predmart": {
+      "rank": 153,
+      "builderName": "PredMart",
+      "volumeShares30d": 21278,
+      "activeUsers30d": 1,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "simmer": {
+      "rank": 184,
+      "builderName": "Simmer.Markets",
+      "volumeShares30d": 7464,
+      "activeUsers30d": 9,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "predictengine": {
+      "rank": 188,
+      "builderName": "Predict Engine",
+      "volumeShares30d": 6689,
+      "activeUsers30d": 7,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "synpath": {
+      "rank": 195,
+      "builderName": "synpath",
+      "volumeShares30d": 5099,
+      "activeUsers30d": 1,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polyalert": {
+      "rank": 223,
+      "builderName": "PolyAlertHub",
+      "volumeShares30d": 1588,
+      "activeUsers30d": 2,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "okbet": {
+      "rank": 242,
+      "builderName": "okbet.trade",
+      "volumeShares30d": 536,
+      "activeUsers30d": 1,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "offmarket": {
+      "rank": 256,
+      "builderName": "OffMarket",
+      "volumeShares30d": 209,
+      "activeUsers30d": 4,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "kiyotaka": {
+      "rank": 271,
+      "builderName": "OpenMarket",
+      "volumeShares30d": 85,
+      "activeUsers30d": 2,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "bravado": {
+      "rank": 282,
+      "builderName": "Bravado",
+      "volumeShares30d": 35,
+      "activeUsers30d": 2,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    },
+    "polyedge": {
+      "rank": 298,
+      "builderName": "PolyEdge",
+      "volumeShares30d": 10,
+      "activeUsers30d": 1,
+      "verified": true,
+      "timePeriod": "30d",
+      "fetchedAt": "2026-12-28"
+    }
+  }
+}

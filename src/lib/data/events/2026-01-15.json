@@ -1,0 +1,13 @@
+[
+  {
+    "id": "2026-01-15-polydata-added-141d5d8",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-01-15T16:31:31+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/141d5d85da77b14be62a1028574aac09ee6d56f6",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polydata",
+    "summary": "Added to the directory"
+  }
+]

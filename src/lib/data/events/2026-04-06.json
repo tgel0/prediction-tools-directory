@@ -1,0 +1,103 @@
+[
+  {
+    "id": "2026-04-06-parsec-field_changed-description-d1db867",
+    "toolSlug": "parsec",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-04-06-parsec-field_changed-tags-d1db867",
+    "toolSlug": "parsec",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "AI",
+      "Search"
+    ],
+    "newValue": [
+      "Analytics",
+      "AI",
+      "Search",
+      "Shut Down"
+    ]
+  },
+  {
+    "id": "2026-04-06-parsec-status_changed-status-d1db867",
+    "toolSlug": "parsec",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "newValue": "inactive",
+    "summary": "Marked as inactive"
+  },
+  {
+    "id": "2026-04-06-predict-fun-field_changed-description-d1db867",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-04-06-probable-field_changed-description-d1db867",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-04-06-probable-field_changed-tags-d1db867",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Crypto",
+      "BNB Chain",
+      "Zero Fees"
+    ],
+    "newValue": [
+      "Crypto",
+      "BNB Chain",
+      "Zero Fees",
+      "Acquired"
+    ]
+  },
+  {
+    "id": "2026-04-06-probable-status_changed-status-d1db867",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-04-06T14:24:30Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/d1db867221eaf91091a01e7968233638ac7c666b",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "newValue": "inactive",
+    "summary": "Marked as inactive"
+  }
+]

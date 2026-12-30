@@ -1,0 +1,290 @@
+[
+  {
+    "id": "2026-12-08-polym-trade-verified-ae6758d",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T10:01:24Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/ae6758d3bb21f4282c10b6a62ede5c23405c29b0",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-03",
+    "newValue": "2026-12-08",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-08-polycool-field_changed-description-350faba",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T21:47:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/350faba717ad5ef2a1d86709361c384f19a7dfbc",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-12-08-polycool-field_changed-features-350faba",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T21:47:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/350faba717ad5ef2a1d86709361c384f19a7dfbc",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Copy Trading",
+      "One-tap Trading",
+      "Insider Signals",
+      "Smart Feed",
+      "Mobile App"
+    ],
+    "newValue": [
+      "Copy Trading",
+      "Live Smart-Money",
+      "Non-Custodial Wallet",
+      "Polymarket Markets",
+      "Telegram Access"
+    ]
+  },
+  {
+    "id": "2026-12-08-polycool-field_changed-platform-350faba",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T21:47:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/350faba717ad5ef2a1d86709361c384f19a7dfbc",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "platform",
+    "summary": "Platforms updated",
+    "oldValue": [
+      "Web",
+      "Mobile"
+    ],
+    "newValue": [
+      "Web",
+      "Android",
+      "Telegram"
+    ]
+  },
+  {
+    "id": "2026-12-08-polycool-field_changed-tags-350faba",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T21:47:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/350faba717ad5ef2a1d86709361c384f19a7dfbc",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Wallet Tracking",
+      "Insiders",
+      "Copy Trading",
+      "Mobile"
+    ],
+    "newValue": [
+      "Copy Trading",
+      "Polymarket",
+      "Mobile",
+      "Telegram",
+      "Smart Money"
+    ]
+  },
+  {
+    "id": "2026-12-08-polycool-field_changed-url-350faba",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T21:47:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/350faba717ad5ef2a1d86709361c384f19a7dfbc",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://polycool.live",
+    "newValue": "https://polycoolapp.com/"
+  },
+  {
+    "id": "2026-12-08-polycool-pricing_changed-350faba",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T21:47:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/350faba717ad5ef2a1d86709361c384f19a7dfbc",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing information updated"
+  },
+  {
+    "id": "2026-12-08-inflection-pricing_changed-7ccd9c1",
+    "toolSlug": "inflection",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-kairos-pricing_changed-7ccd9c1",
+    "toolSlug": "kairos",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Freemium",
+    "newValue": "Freemium"
+  },
+  {
+    "id": "2026-12-08-layer-pricing_changed-7ccd9c1",
+    "toolSlug": "layer",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Custom",
+    "newValue": "Custom"
+  },
+  {
+    "id": "2026-12-08-liquary-pricing_changed-7ccd9c1",
+    "toolSlug": "liquary",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-mnx-pricing_changed-7ccd9c1",
+    "toolSlug": "mnx",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-myriad-pricing_changed-7ccd9c1",
+    "toolSlug": "myriad",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-offmarket-pricing_changed-7ccd9c1",
+    "toolSlug": "offmarket",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-overtime-pricing_changed-7ccd9c1",
+    "toolSlug": "overtime",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-pmxt-field_changed-supportedMarkets-7ccd9c1",
+    "toolSlug": "pmxt",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets added",
+    "newValue": [
+      "Polymarket",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-12-08-polybot-pricing_changed-7ccd9c1",
+    "toolSlug": "polybot",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Custom",
+    "newValue": "Custom"
+  },
+  {
+    "id": "2026-12-08-polyoracle-pricing_changed-7ccd9c1",
+    "toolSlug": "polyoracle",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Custom",
+    "newValue": "Custom"
+  },
+  {
+    "id": "2026-12-08-share-pricing_changed-7ccd9c1",
+    "toolSlug": "share",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-simmer-pricing_changed-7ccd9c1",
+    "toolSlug": "simmer",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  },
+  {
+    "id": "2026-12-08-spend-market-pricing_changed-7ccd9c1",
+    "toolSlug": "spend-market",
+    "occurredAt": null,
+    "observedAt": "2026-12-08T23:28:53+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7ccd9c1dcaa9c006cb0590e95f7da853514f0729",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing",
+    "summary": "Pricing recorded as Free",
+    "newValue": "Free"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2026-11-03-kairos-added-7522419",
+    "toolSlug": "kairos",
+    "occurredAt": "2026-11-03",
+    "observedAt": "2026-11-03T14:47:03Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7522419abeb177527c54428ef7a5b655cc77f01d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Kairos",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-03-protrade-added-7522419",
+    "toolSlug": "protrade",
+    "occurredAt": "2026-11-03",
+    "observedAt": "2026-11-03T14:47:03Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7522419abeb177527c54428ef7a5b655cc77f01d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "ProTrade",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-03-share-added-7522419",
+    "toolSlug": "share",
+    "occurredAt": "2026-11-03",
+    "observedAt": "2026-11-03T14:47:03Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/7522419abeb177527c54428ef7a5b655cc77f01d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Share",
+    "summary": "Added to the directory"
+  }
+]

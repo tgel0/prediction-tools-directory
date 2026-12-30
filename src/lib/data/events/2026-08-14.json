@@ -1,0 +1,15 @@
+[
+  {
+    "id": "2026-08-14-brosonpm-verified-c1523d9",
+    "toolSlug": "brosonpm",
+    "occurredAt": null,
+    "observedAt": "2026-08-14T14:18:43Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c1523d99626a690a91e3ebfd9c6f0364c24e189d",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-07-28",
+    "newValue": "2026-08-04",
+    "summary": "Listing verified"
+  }
+]

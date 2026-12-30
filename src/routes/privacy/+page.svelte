@@ -1,65 +1,75 @@
 <script lang="ts">
-    import { PRIVACY_LAST_UPDATED } from "$lib/legal";
+  import { PRIVACY_LAST_UPDATED } from "$lib/legal";
 </script>
 
 <svelte:head>
-    <title>Privacy Policy - predictiontools.directory</title>
-    <meta
-        name="description"
-        content="Read the privacy policy for predictiontools.directory. Learn how we protect your data using privacy-friendly tools like Plausible Analytics."
-    />
+  <title>Privacy Policy — predictiontools.directory</title>
+  <meta
+    name="description"
+    content="Privacy policy for predictiontools.directory. We use cookie-free Plausible Analytics and collect no personal tracking data."
+  />
+  <link rel="canonical" href="https://predictiontools.directory/privacy" />
 </svelte:head>
 
-<div class="max-w-4xl mx-auto px-4 py-8">
-    <div class="bg-terminal-dark border border-terminal-slate p-8 md:p-12">
-        <h1
-            class="text-3xl md:text-4xl font-black font-sans text-white mb-8 tracking-tight uppercase"
-        >
-            Privacy Policy
-        </h1>
+<div class="ng-wrap py-10 sm:py-14">
+  <article class="ng-card mx-auto max-w-3xl p-7 sm:p-10">
+    <span class="eyebrow">Legal</span>
+    <h1 class="mt-3 font-sans text-[32px] sm:text-[40px] font-semibold tracking-[-0.035em] text-fg">
+      Privacy Policy
+    </h1>
+    <p class="mt-2 font-mono text-[12.5px] text-muted">Last updated: {PRIVACY_LAST_UPDATED}</p>
 
-        <div
-            class="prose prose-invert prose-lg max-w-none font-mono text-gray-400"
-        >
-            <p>Last updated: {PRIVACY_LAST_UPDATED}</p>
+    <div class="mt-8 space-y-6 text-[15px] leading-relaxed text-fg-2">
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">1. Introduction</h2>
+        <p class="mt-2">
+          predictiontools.directory ("we", "our", or "us") respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you visit our website.
+        </p>
+      </section>
 
-            <h3>1. Introduction</h3>
-            <p>
-                predictiontools.directory ("we", "our", or "us") respects your
-                privacy. This Privacy Policy explains how we collect, use, and
-                protect your information when you visit our website.
-            </p>
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">2. Data Collection</h2>
+        <p class="mt-2">
+          We prioritize user privacy. We do not collect personal data such as names or phone numbers. We collect an email address only if you subscribe to our newsletter or contact us by email.
+        </p>
+        <p class="mt-2">
+          We use <strong class="font-semibold text-fg">Plausible Analytics</strong>, a privacy-friendly analytics service that does not use cookies and does not track personal data. All site measurement is carried out anonymously.
+        </p>
+      </section>
 
-            <h3>2. Data Collection</h3>
-            <p>
-                We prioritize user privacy. We do not collect personal data such
-                as names, email addresses, or phone numbers unless you
-                voluntarily provide them (e.g., when contacting us via email).
-            </p>
-            <p>
-                We use <strong>Plausible Analytics</strong>, a privacy-friendly
-                analytics alternative that does not use cookies and does not
-                track personal data. All site measurement is carried out
-                absolutely anonymously.
-            </p>
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">3. Newsletter</h2>
+        <p class="mt-2">
+          If you subscribe to our newsletter, we collect your email address and the topics you choose (weekly dispatch, monthly report, and research articles). We use this information only to send you the emails you signed up for.
+        </p>
+        <p class="mt-2">
+          We use <strong class="font-semibold text-fg">Resend</strong> to store subscriber records and to send newsletter emails. Resend processes this data on our behalf.
+        </p>
+        <p class="mt-2">
+          Newsletter subscriptions use double opt-in. After you submit the signup form, we send a confirmation email. Your address is added to the mailing list only after you click the confirmation link in that email.
+        </p>
+        <p class="mt-2">
+          You can unsubscribe at any time using the unsubscribe link included in every newsletter email, or by emailing
+          <a href="mailto:support@predictiontools.directory" class="text-signal-deep hover:underline">support@predictiontools.directory</a>.
+        </p>
+      </section>
 
-            <h3>3. Third-Party Links</h3>
-            <p>
-                Our directory contains links to third-party websites (prediction
-                tools, platforms, etc.). We are not responsible for the privacy
-                practices or content of these external sites. We encourage you
-                to review their privacy policies.
-            </p>
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">4. Third-Party Links</h2>
+        <p class="mt-2">
+          Our directory contains links to third-party websites (prediction tools, platforms, and repositories). We are not responsible for the privacy practices or content of these external sites.
+        </p>
+      </section>
 
-            <h3>4. Contact</h3>
-            <p>
-                If you have any questions about this Privacy Policy, please
-                contact us at <a
-                    href="mailto:hi@predictiontools.directory"
-                    class="text-neon-green hover:underline"
-                    >hi@predictiontools.directory</a
-                >.
-            </p>
-        </div>
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">5. Contact</h2>
+        <p class="mt-2">
+          If you have any questions about this Privacy Policy, please contact us at
+          <a href="mailto:support@predictiontools.directory" class="text-signal-deep hover:underline">
+            support@predictiontools.directory
+          </a>.
+        </p>
+      </section>
     </div>
+  </article>
 </div>

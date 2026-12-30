@@ -1,0 +1,31 @@
+# Manual-only deploy of the newsletter Firebase Function (and the Hosting rewrites that route
+# /api/subscribe and /api/confirm to it). Never runs on push or pull request.
+# Requires: Blaze plan, and the secrets RESEND_API_KEY and NEWSLETTER_SIGNING_SECRET set in
+# Secret Manager (firebase functions:secrets:set ...). Run only after Tomi's go.
+name: Deploy newsletter functions
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or commit to deploy
+        required: true
+        default: main
+permissions:
+  contents: read
+jobs:
+  deploy_functions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+      - run: npm ci && npm run ci
+      - run: cd functions && npm ci && npm test
+      - name: Deploy function and hosting rewrites
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/firebase-sa.json
+        run: |
+          set -euo pipefail
+          printf '%s' '${{ secrets.FIREBASE_SERVICE_ACCOUNT_PRED_TOOLS_DIR }}' > "$GOOGLE_APPLICATION_CREDENTIALS"
+          npx --yes firebase-tools@latest deploy --only functions:newsletter --project pred-tools-dir --non-interactive --force
+          npx --yes firebase-tools@latest deploy --only hosting --project pred-tools-dir --non-interactive

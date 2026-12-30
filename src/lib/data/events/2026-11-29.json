@@ -1,0 +1,26 @@
+[
+  {
+    "id": "2026-11-29-dissonance-added-8c21bb5",
+    "toolSlug": "dissonance",
+    "occurredAt": "2026-11-29",
+    "observedAt": "2026-11-29T10:10:25+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8c21bb533cd7042d4a9a800caea114433c9618a4",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Dissonance",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-29-dissonance-field_changed-description-939aced",
+    "toolSlug": "dissonance",
+    "occurredAt": null,
+    "observedAt": "2026-11-29T11:14:34+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/939acedd950aaad8c34c95bde1c3fd9f009e0528",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "Dissonance compares prices on the same event across Polymarket, Kalshi and other venues. It publishes real-time public alerts on Telegram, and Pro adds the full live feed of modeled signals. Not financial advice.",
+    "newValue": "Dissonance compares prices on the same event across Polymarket, Kalshi and other venues. It publishes real-time public alerts on Telegram, and Pro adds the full live feed of modeled signals."
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "2026-11-19-kalshi-trading-bot-cli-added-2083bdf",
+    "toolSlug": "kalshi-trading-bot-cli",
+    "occurredAt": "2026-11-19",
+    "observedAt": "2026-11-19T19:17:46Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2083bdff73a25ab923a7944c016285e23a0afd96",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Kalshi Trading Bot CLI",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-19-oracle3-added-2083bdf",
+    "toolSlug": "oracle3",
+    "occurredAt": "2026-11-19",
+    "observedAt": "2026-11-19T19:17:46Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2083bdff73a25ab923a7944c016285e23a0afd96",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Oracle3",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-19-pmxt-added-2083bdf",
+    "toolSlug": "pmxt",
+    "occurredAt": "2026-11-19",
+    "observedAt": "2026-11-19T19:17:46Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2083bdff73a25ab923a7944c016285e23a0afd96",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PMXT",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-19-polysights-field_changed-description-0db6d5f",
+    "toolSlug": "polysights",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-11-19-polysights-field_changed-features-0db6d5f",
+    "toolSlug": "polysights",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Analytics Dashboard",
+      "Data Visualization",
+      "Strategy Tools",
+      "Cross-platform Intel"
+    ],
+    "newValue": [
+      "Markets Browser",
+      "Trader Analytics",
+      "Insider Finder",
+      "Trading Terminal",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-11-19-polysights-field_changed-supportedMarkets-0db6d5f",
+    "toolSlug": "polysights",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket",
+      "Kalshi"
+    ],
+    "newValue": [
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-11-19-sonist-field_changed-xUrl-0db6d5f",
+    "toolSlug": "sonist",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "oldValue": "https://sonist.tech",
+    "newValue": "https://x.com/sonisttrade",
+    "summary": "X profile link added"
+  },
+  {
+    "id": "2026-11-19-vultax-field_changed-category-0db6d5f",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "category",
+    "summary": "Category changed from Analysis Tools to Market Intelligence",
+    "oldValue": "Analysis Tools",
+    "newValue": "Market Intelligence"
+  },
+  {
+    "id": "2026-11-19-vultax-field_changed-description-0db6d5f",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-11-19-vultax-field_changed-features-0db6d5f",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Trader Radar Snapshots",
+      "Eight Measured Axes",
+      "Transparent Underlying Figures",
+      "Free Board Browse",
+      "Paid Trader Depth"
+    ],
+    "newValue": [
+      "Research Notes",
+      "Regulation and Lawsuit Tracker",
+      "Trading Terminal",
+      "Backtesting",
+      "Market Integrity Checks",
+      "Trader Radar"
+    ]
+  },
+  {
+    "id": "2026-11-19-vultax-field_changed-tags-0db6d5f",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Polymarket",
+      "Wallet Analytics",
+      "Prediction Markets",
+      "Trader Research",
+      "Position Snapshots"
+    ],
+    "newValue": [
+      "Research",
+      "Regulation",
+      "Polymarket",
+      "Wallet Analytics",
+      "Terminal"
+    ]
+  },
+  {
+    "id": "2026-11-19-vultax-field_changed-url-0db6d5f",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://vultax.com/features/trader-radar",
+    "newValue": "https://vultax.com/"
+  },
+  {
+    "id": "2026-11-19-vultax-field_changed-xUrl-0db6d5f",
+    "toolSlug": "vultax",
+    "occurredAt": null,
+    "observedAt": "2026-11-19T19:24:23Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/0db6d5f0a010c090cfbc44e24a9712cceb48cfe0",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "oldValue": "https://vultax.com/features/trader-radar",
+    "newValue": "https://x.com/VultaxHQ",
+    "summary": "X profile link added"
+  }
+]

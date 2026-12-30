@@ -1,0 +1,214 @@
+[
+  {
+    "id": "2026-11-02-polydata-field_changed-xUrl-b2e8833",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:26:24Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b2e8833dc8ae49b85c141986c6f1ef7b6f661480",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/polydata_cc",
+    "newValue": "https://x.com/polydataHQ"
+  },
+  {
+    "id": "2026-11-02-polywise-status_changed-status-b2e8833",
+    "toolSlug": "polywise",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:26:24Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b2e8833dc8ae49b85c141986c6f1ef7b6f661480",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-11-02-adjacent-news-field_changed-description-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-11-02-adjacent-news-field_changed-features-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "API Layer",
+      "Market Data",
+      "Multi-platform Coverage",
+      "News Context"
+    ],
+    "newValue": [
+      "Prediction-Market Indices",
+      "Reference Rates",
+      "Index Methodology",
+      "Public JSON API",
+      "MCP Tools"
+    ]
+  },
+  {
+    "id": "2026-11-02-adjacent-news-field_changed-platform-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "platform",
+    "summary": "Platforms updated",
+    "oldValue": [
+      "Web"
+    ],
+    "newValue": [
+      "Web",
+      "API",
+      "MCP"
+    ]
+  },
+  {
+    "id": "2026-11-02-adjacent-news-field_changed-tags-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "News",
+      "API",
+      "Context",
+      "Forward-looking"
+    ],
+    "newValue": [
+      "Prediction Markets",
+      "Indices",
+      "Market Data",
+      "API",
+      "MCP",
+      "Politics"
+    ]
+  },
+  {
+    "id": "2026-11-02-adjacent-news-field_changed-url-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "url",
+    "summary": "Website URL updated",
+    "oldValue": "https://adj.news",
+    "newValue": "https://adjacent.markets"
+  },
+  {
+    "id": "2026-11-02-adjacent-news-field_changed-xUrl-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/AdjacentNews",
+    "newValue": "https://x.com/AdjacentMarkets"
+  },
+  {
+    "id": "2026-11-02-adjacent-news-pricing_changed-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing+pricingDetails",
+    "summary": "Pricing changed from Paid to Freemium",
+    "oldValue": "Paid",
+    "newValue": "Freemium"
+  },
+  {
+    "id": "2026-11-02-adjacent-news-renamed-581a30f",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "renamed",
+    "field": "name",
+    "oldValue": "Adjacent News",
+    "newValue": "Adjacent",
+    "summary": "Renamed from Adjacent News to Adjacent"
+  },
+  {
+    "id": "2026-11-02-kalshi-eye-added-581a30f",
+    "toolSlug": "kalshi-eye",
+    "occurredAt": "2026-11-02",
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Kalshi Eye",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-02-layer-added-581a30f",
+    "toolSlug": "layer",
+    "occurredAt": "2026-11-02",
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Layer",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-02-outcometick-added-581a30f",
+    "toolSlug": "outcometick",
+    "occurredAt": "2026-11-02",
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "outcometick",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-02-simmer-added-581a30f",
+    "toolSlug": "simmer",
+    "occurredAt": "2026-11-02",
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Simmer",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-02-synpath-added-581a30f",
+    "toolSlug": "synpath",
+    "occurredAt": "2026-11-02",
+    "observedAt": "2026-11-02T19:58:42Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/581a30fb48ae574ecd3d66da34e95d7926ac6b47",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Synpath",
+    "summary": "Added to the directory"
+  }
+]

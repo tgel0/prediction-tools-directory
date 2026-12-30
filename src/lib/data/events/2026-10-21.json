@@ -1,0 +1,48 @@
+[
+  {
+    "id": "2026-10-21-polywise-verified-324e1c5",
+    "toolSlug": "polywise",
+    "occurredAt": null,
+    "observedAt": "2026-10-21T10:01:38Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/324e1c52662d708046784f834c1d94bb7991b01a",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-16",
+    "newValue": "2026-10-21",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-10-21-kalshi-pricing_changed-4037c73",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-10-21T20:43:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/4037c731bc2fa80a59c15c91ca48380b39510336",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing information updated"
+  },
+  {
+    "id": "2026-10-21-polymarket-pricing_changed-4037c73",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-10-21T20:43:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/4037c731bc2fa80a59c15c91ca48380b39510336",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing information updated"
+  },
+  {
+    "id": "2026-10-21-robinhood-added-05766f9",
+    "toolSlug": "robinhood",
+    "occurredAt": "2026-10-21",
+    "observedAt": "2026-10-21T21:13:32Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/05766f9de4938b23463ecc23e0eec9086d450d17",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Robinhood",
+    "summary": "Added to the directory"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "2026-06-26-bravado-added-1cd5855",
+    "toolSlug": "bravado",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Bravado",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-cobot-added-1cd5855",
+    "toolSlug": "cobot",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Cobot",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-foregate-added-1cd5855",
+    "toolSlug": "foregate",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "ForeGate",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-foresee-added-1cd5855",
+    "toolSlug": "foresee",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Foresee",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-futarchy-added-1cd5855",
+    "toolSlug": "futarchy",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Futarchy",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-mirai-added-1cd5855",
+    "toolSlug": "mirai",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Mirai",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-noasight-added-1cd5855",
+    "toolSlug": "noasight",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "NoaSight",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-rain-protocol-added-1cd5855",
+    "toolSlug": "rain-protocol",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Rain Protocol",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-suimarket-added-1cd5855",
+    "toolSlug": "suimarket",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "SuiMarket",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-06-26-yinyang-added-1cd5855",
+    "toolSlug": "yinyang",
+    "occurredAt": "2026-06-25",
+    "observedAt": "2026-06-26T14:00:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1cd5855ca26148026ac92a1b83652c00b94f3ad8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "YinYang",
+    "summary": "Added to the directory"
+  }
+]

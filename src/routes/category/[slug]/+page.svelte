@@ -1,136 +1,145 @@
 <script lang="ts">
-    import type { PageData } from "./$types";
-    import ToolCard from "$lib/components/ToolCard.svelte";
-    import { BEST_OF_EDITION } from "$lib/data/best-of";
+  import type { PageData } from "./$types";
+  import ToolCard from "$lib/components/ToolCard.svelte";
+  import { CATEGORIES, categoryToSlug, isToolActive, type Tool } from "$lib/data/schema";
 
-    export let data: PageData;
-    $: ({ categoryName, filteredTools, categorySlug, description } = data);
+  export let data: PageData;
+
+  $: tools = data.filteredTools as unknown as Tool[];
+  $: activeCount = tools.filter(isToolActive).length;
+  $: canonicalUrl = `https://predictiontools.directory/category/${data.categorySlug}`;
+  $: pageTitle = `${data.categoryName} — Prediction Market Tools | predictiontools.directory`;
+
+  let selectedVenue = "All";
+
+  $: venueCounts = (() => {
+    const map = new Map<string, number>();
+    for (const t of tools) {
+      for (const m of t.supportedMarkets ?? []) {
+        map.set(m, (map.get(m) ?? 0) + 1);
+      }
+    }
+    return [...map.entries()].sort((a, b) => b[1] - a[1]).slice(0, 6);
+  })();
+
+  $: visibleTools =
+    selectedVenue === "All"
+      ? tools
+      : tools.filter((t) => (t.supportedMarkets ?? []).includes(selectedVenue));
+
+  $: freeCount = tools.filter((t) => t.pricing === "Free" || t.pricing === "Freemium").length;
 </script>
 
 <svelte:head>
-    <title>{categoryName} Tools | Prediction Market Directory</title>
-    <meta
-        name="description"
-        content={description}
-    />
-    <link
-        rel="canonical"
-        href="https://predictiontools.directory/category/{categorySlug}"
-    />
+  <title>{pageTitle}</title>
+  <meta name="description" content={data.description} />
+  <link rel="canonical" href={canonicalUrl} />
 
-    <!-- Open Graph -->
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="{categoryName} Tools | Prediction Market Directory" />
-    <meta property="og:description" content={description} />
-    <meta property="og:url" content="https://predictiontools.directory/category/{categorySlug}" />
-    <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
-    <meta property="og:site_name" content="predictiontools.directory" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={data.description} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:site_name" content="predictiontools.directory" />
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@predictiontools" />
-    <meta name="twitter:title" content="{categoryName} Tools | Prediction Market Directory" />
-    <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@predictiontools" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={data.description} />
+  <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
 
-    <!-- JSON-LD -->
-    {@html `<script type="application/ld+json">${JSON.stringify({
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": categoryName + " Tools",
-        "description": description,
-        "url": "https://predictiontools.directory/category/" + categorySlug,
-        "numberOfItems": filteredTools.length,
-        "itemListElement": filteredTools.map((t, i) => ({
-            "@type": "ListItem",
-            "position": i + 1,
-            "name": t.name,
-            "url": "https://predictiontools.directory/tool/" + t.slug
-        }))
-    })}</script>`}
+  {@html `<script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": data.categoryName,
+    "description": data.description,
+    "url": canonicalUrl
+  })}</script>`}
 </svelte:head>
 
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-    <div class="mb-12">
-        <a
-            href="/"
-            class="inline-flex items-center text-dim-gray hover:text-white mb-6 transition-colors font-mono text-sm"
-        >
-            <svg
-                class="h-4 w-4 mr-2"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-            >
-                <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M10 19l-7-7m0 0l7-7m-7 7h18"
-                />
-            </svg>
-            BACK TO DIRECTORY
-        </a>
+<div class="ng-wrap py-8 sm:py-12">
+  <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-mono text-[12px] text-muted">
+    <a href="/" class="hover:text-fg transition-colors">Directory</a>
+    <span>/</span>
+    <span class="text-fg">{data.categoryName}</span>
+  </nav>
 
-        <h1
-            class="text-4xl md:text-5xl font-black uppercase text-white font-sans tracking-tight mb-4"
-        >
-            <span class="text-neon-green">#</span>{categoryName.endsWith("s")
-                ? categoryName
-                : categoryName + "s"}
-        </h1>
-        <p class="text-xl text-gray-400 font-mono mb-4">
-            {filteredTools.length}
-            {filteredTools.length === 1 ? "tool" : "tools"} in this category
-        </p>
-        <div class="prose prose-invert max-w-3xl">
-            <p class="text-gray-300 text-lg">
-                {description}
-            </p>
-        </div>
-        <p class="text-sm font-mono text-gray-500 mt-4">
-            <span class="text-neon-green mr-2">?</span>
-            New to the category?
-            <a
-                href="/learn/prediction-markets"
-                class="text-neon-green underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
-            >
-                What are prediction markets?</a
-            >
-            — a sourced explainer on how they work and how they are regulated.
-        </p>
+  <header class="mt-6 border-b border-line pb-8">
+    <div class="flex flex-wrap items-center gap-3">
+      <span class="eyebrow">Category</span>
+      <span class="font-mono text-[12px] text-muted tnum">
+        {tools.length} tools ({activeCount} active)
+      </span>
     </div>
+    <h1 class="mt-3 font-sans text-[34px] sm:text-[48px] font-semibold leading-[1.02] tracking-[-0.04em] text-fg">
+      {data.categoryName}
+    </h1>
+    <p class="mt-3 max-w-3xl text-[16px] leading-relaxed text-fg-2">
+      {data.description}
+    </p>
 
-    {#if categorySlug === "platforms"}
-    <div class="border border-neon-green/30 bg-terminal-dark p-5 mb-8">
-        <p class="text-sm font-mono text-gray-300 leading-relaxed">
-            <span class="text-neon-green mr-2">⊞</span>
-            <a
-                href="/best/prediction-market-platforms"
-                class="text-neon-green underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
-            >
-                Best prediction market platforms — {BEST_OF_EDITION}
-            </a>
-            <span class="text-gray-500">
-                — fees on the same trade, who can trade where, liquidity signals and API access, each with a source and a date checked.
-            </span>
-        </p>
-    </div>
-    {/if}
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {#each filteredTools as tool (tool.id)}
-            <ToolCard {tool} />
+    {#if venueCounts.length > 0}
+      <div class="mt-6 flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          aria-pressed={selectedVenue === "All"}
+          on:click={() => (selectedVenue = "All")}
+          class="ng-pill tnum"
+        >
+          All venues <span class="font-mono text-[11px] opacity-70">{tools.length}</span>
+        </button>
+        {#each venueCounts as [venue, count]}
+          <button
+            type="button"
+            aria-pressed={selectedVenue === venue}
+            on:click={() => (selectedVenue = venue)}
+            class="ng-pill tnum"
+          >
+            {venue} <span class="font-mono text-[11px] opacity-70">{count}</span>
+          </button>
         {/each}
-    </div>
-
-    {#if filteredTools.length === 0}
-        <div
-            class="text-center py-20 border border-dashed border-terminal-slate rounded-lg"
-        >
-            <p class="text-gray-500 font-mono text-lg">
-                No tools found in this category.
-            </p>
-        </div>
+      </div>
     {/if}
+  </header>
+
+  <div class="mt-8 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+    {#each visibleTools as tool (tool.slug)}
+      <ToolCard {tool} />
+    {/each}
+  </div>
+
+  <!-- Other categories -->
+  <section class="mt-14 border-t border-line pt-10">
+    <span class="eyebrow">Other Categories</span>
+    <div class="mt-4 flex flex-wrap gap-2">
+      {#each CATEGORIES.filter((c) => c !== data.categoryName) as cat}
+        <a href="/category/{categoryToSlug(cat)}" class="ng-pill">
+          {cat} →
+        </a>
+      {/each}
+    </div>
+  </section>
+
+  <!-- Compact below-the-fold FAQ -->
+  <section class="mt-12 border-t border-line pt-10">
+    <span class="eyebrow">FAQ</span>
+    <div class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
+      <div class="ng-card p-5">
+        <h2 class="font-sans text-[15px] font-semibold text-fg">
+          How many {data.categoryName.toLowerCase()} are listed here?
+        </h2>
+        <p class="mt-2 text-[14px] leading-relaxed text-fg-2">
+          The directory tracks {tools.length} {data.categoryName.toLowerCase()} ({activeCount} marked active). {freeCount} of them offer a free or freemium tier.
+        </p>
+      </div>
+      <div class="ng-card p-5">
+        <h2 class="font-sans text-[15px] font-semibold text-fg">
+          How do I add a missing tool to {data.categoryName}?
+        </h2>
+        <p class="mt-2 text-[14px] leading-relaxed text-fg-2">
+          Anyone can <a href="/submit" class="text-signal-deep hover:underline">submit a tool</a> via GitHub PR or issue. Every listing is checked by hand before publishing.
+        </p>
+      </div>
+    </div>
+  </section>
 </div>

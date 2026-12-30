@@ -19,18 +19,18 @@ const CHANGEFREQ = new Set(['always', 'hourly', 'daily', 'weekly', 'monthly', 'y
 // Editorial pages are hand-maintained lists in the route, not derived from tools.json, so they
 // are the URLs that can silently fall out of the sitemap. Everything else is generated.
 const MUST_INCLUDE = [
-  '/best/prediction-market-platforms',
-  '/best/custom-index-creation-tools',
-  '/learn/prediction-markets',
+  '/compare/prediction-market-platforms',
+  '/compare/custom-index-creation-tools',
+  '/research/prediction-markets',
   '/compare/predictengine-alternatives',
   '/compare/predictefy-alternatives',
-  '/best/polymarket-tools',
-  '/best/kalshi-tools',
-  '/best/manifold-tools',
-  '/best/polymarket-copy-trading-bots',
-  '/best/prediction-market-arbitrage-tools',
-  '/best/whale-insider-trackers',
-  '/best/polymarket-api-data-tools'
+  '/compare/polymarket-tools',
+  '/compare/kalshi-tools',
+  '/compare/manifold-tools',
+  '/compare/polymarket-copy-trading-bots',
+  '/compare/prediction-market-arbitrage-tools',
+  '/compare/whale-insider-trackers',
+  '/compare/polymarket-api-data-tools'
 ];
 
 const errors = [];

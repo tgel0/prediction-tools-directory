@@ -1,0 +1,93 @@
+[
+  {
+    "id": "2026-12-09-chance-verified-3e39870",
+    "toolSlug": "chance",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-09-opinion-trade-verified-3e39870",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-09-polynoob-verified-3e39870",
+    "toolSlug": "polynoob",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-09-prediedge-verified-3e39870",
+    "toolSlug": "prediedge",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-09-robin-verified-3e39870",
+    "toolSlug": "robin",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-09-tonyblairxbt-verified-3e39870",
+    "toolSlug": "tonyblairxbt",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-12-09-turbinefi-verified-3e39870",
+    "toolSlug": "turbinefi",
+    "occurredAt": null,
+    "observedAt": "2026-12-09T10:01:45Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3e398709281ae64613e0682fd12d13c1b5cd192c",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-12-04",
+    "newValue": "2026-12-09",
+    "summary": "Listing verified"
+  }
+]

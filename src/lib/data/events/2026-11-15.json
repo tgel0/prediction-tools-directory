@@ -1,0 +1,57 @@
+[
+  {
+    "id": "2026-11-15-0xinsider-added-93ee1cc",
+    "toolSlug": "0xinsider",
+    "occurredAt": "2026-11-15",
+    "observedAt": "2026-11-15T21:28:14Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/93ee1ccb54579bfa59a963669dd3434b22ae46a1",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "0xInsider",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-15-kuest-added-93ee1cc",
+    "toolSlug": "kuest",
+    "occurredAt": "2026-11-15",
+    "observedAt": "2026-11-15T21:28:14Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/93ee1ccb54579bfa59a963669dd3434b22ae46a1",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Kuest",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-15-myriad-added-93ee1cc",
+    "toolSlug": "myriad",
+    "occurredAt": "2026-11-15",
+    "observedAt": "2026-11-15T21:28:14Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/93ee1ccb54579bfa59a963669dd3434b22ae46a1",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Myriad",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-15-orcalayer-added-93ee1cc",
+    "toolSlug": "orcalayer",
+    "occurredAt": "2026-11-15",
+    "observedAt": "2026-11-15T21:28:14Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/93ee1ccb54579bfa59a963669dd3434b22ae46a1",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "OrcaLayer",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-15-spreadcore-added-93ee1cc",
+    "toolSlug": "spreadcore",
+    "occurredAt": "2026-11-15",
+    "observedAt": "2026-11-15T21:28:14Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/93ee1ccb54579bfa59a963669dd3434b22ae46a1",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "SpreadCore",
+    "summary": "Added to the directory"
+  }
+]

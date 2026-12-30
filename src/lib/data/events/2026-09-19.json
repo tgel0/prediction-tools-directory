@@ -1,0 +1,15 @@
+[
+  {
+    "id": "2026-09-19-polytale-verified-c86d129",
+    "toolSlug": "polytale",
+    "occurredAt": null,
+    "observedAt": "2026-09-19T10:00:37Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c86d1294ca329e24195918e48469ff40f0851ec0",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-09-14",
+    "newValue": "2026-09-19",
+    "summary": "Listing verified"
+  }
+]

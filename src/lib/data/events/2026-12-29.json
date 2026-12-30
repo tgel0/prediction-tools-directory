@@ -1,0 +1,13 @@
+[
+  {
+    "id": "2026-12-29-willthishappen-added-8b99a19",
+    "toolSlug": "willthishappen",
+    "occurredAt": "2026-12-29",
+    "observedAt": "2026-12-29T21:22:10Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8b99a19da047a46ad876d8f1ccff101a650744a8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "WillThisHappen",
+    "summary": "Added to the directory"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "2026-10-26-predictionmarket-tools-added-a8a30fc",
+    "toolSlug": "predictionmarket-tools",
+    "occurredAt": "2026-10-25",
+    "observedAt": "2026-10-25T20:54:56-04:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a8a30fcca3c990d4fdd485ea7d0fd43fa43e05ff",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PredictionMarket.tools",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-26-strikeping-field_changed-links-33366ce",
+    "toolSlug": "strikeping",
+    "occurredAt": null,
+    "observedAt": "2026-10-26T20:36:25Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/33366cee8963b5a0dc10e012b859bc0cc951de2e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "links",
+    "summary": "Links updated",
+    "oldValue": [
+      {
+        "label": "KXBTC15M shadow record",
+        "url": "https://strikeping.com/demo/kalshi-btc"
+      }
+    ],
+    "newValue": [
+      {
+        "label": "KXBTC15M shadow record",
+        "url": "https://strikeping.com/demo/kalshi-btc"
+      },
+      {
+        "label": "Spot-alert record",
+        "url": "https://strikeping.com/record"
+      }
+    ]
+  }
+]

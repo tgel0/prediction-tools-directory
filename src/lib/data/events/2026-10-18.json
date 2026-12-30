@@ -1,0 +1,41 @@
+[
+  {
+    "id": "2026-10-18-fireplace-verified-c59e431",
+    "toolSlug": "fireplace",
+    "occurredAt": null,
+    "observedAt": "2026-10-18T10:01:03Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c59e4319e944f970538cdfd368b2109e13d18881",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-13",
+    "newValue": "2026-10-18",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-10-18-kalshinomics-verified-c59e431",
+    "toolSlug": "kalshinomics",
+    "occurredAt": null,
+    "observedAt": "2026-10-18T10:01:03Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c59e4319e944f970538cdfd368b2109e13d18881",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-13",
+    "newValue": "2026-10-18",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-10-18-pigeon-trade-verified-c59e431",
+    "toolSlug": "pigeon-trade",
+    "occurredAt": null,
+    "observedAt": "2026-10-18T10:01:03Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c59e4319e944f970538cdfd368b2109e13d18881",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-13",
+    "newValue": "2026-10-18",
+    "summary": "Listing verified"
+  }
+]

@@ -1,0 +1,22 @@
+# Preview deploys for pull requests. Mirrors firebase-hosting-merge.yml
+# (ubuntu-latest, npm ci && npm run ci, same service account and project),
+# but omits channelId so Firebase Hosting creates a PR preview channel
+# and comments the preview URL on the pull request.
+name: Deploy to Firebase Hosting on pull request
+on: pull_request
+permissions:
+  contents: read
+  checks: write
+  pull-requests: write
+jobs:
+  build_and_preview:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm ci && npm run ci
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_PRED_TOOLS_DIR }}
+          projectId: pred-tools-dir

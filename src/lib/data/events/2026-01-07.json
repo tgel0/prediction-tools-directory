@@ -1,0 +1,72 @@
+[
+  {
+    "id": "2026-01-07-kalshi-field_changed-description-3ccace0",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-01-07T12:24:33+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ccace0b838643d1cd20108dcd2790e4eec363df",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription",
+    "summary": "Description added",
+    "newValue": "First federally regulated event contract exchange in the US."
+  },
+  {
+    "id": "2026-01-07-kalshi-field_changed-xUrl-3ccace0",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-01-07T12:24:33+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ccace0b838643d1cd20108dcd2790e4eec363df",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link added",
+    "newValue": "https://x.com/Kalshi"
+  },
+  {
+    "id": "2026-01-07-opinion-trade-added-3ccace0",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-01-07T12:24:33+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ccace0b838643d1cd20108dcd2790e4eec363df",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Opinion.trade",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-07-polymarket-field_changed-description-3ccace0",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-01-07T12:24:33+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ccace0b838643d1cd20108dcd2790e4eec363df",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription",
+    "summary": "Description added",
+    "newValue": "Decentralized prediction market on Polygon for real-world events."
+  },
+  {
+    "id": "2026-01-07-polymarket-field_changed-xUrl-3ccace0",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-01-07T12:24:33+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ccace0b838643d1cd20108dcd2790e4eec363df",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link added",
+    "newValue": "https://x.com/Polymarket"
+  },
+  {
+    "id": "2026-01-07-predict-fun-added-3ccace0",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-01-07T12:24:33+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ccace0b838643d1cd20108dcd2790e4eec363df",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Predict.fun",
+    "summary": "Added to the directory"
+  }
+]

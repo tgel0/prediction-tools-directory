@@ -1,15 +1,24 @@
 import { error } from '@sveltejs/kit';
 import { comparePairs, generatedComparePair } from '$lib/data/compare';
+import { landingPage, landingPages } from '$lib/data/landing-pages';
 import type { PageLoad, EntryGenerator } from './$types';
 
-// Only the pairs the generic template renders. Hand-written pages live in their own
+// Pair pages the generic template renders, plus the collection pages that moved
+// from /compare/<slug> to /compare/<slug>. Hand-written pages live in their own
 // route directory and are excluded here, so no path prerenders twice.
-export const entries: EntryGenerator = () =>
-	comparePairs()
+export const entries: EntryGenerator = () => [
+	...comparePairs()
 		.filter((pair) => !pair.bespoke)
-		.map((pair) => ({ slug: pair.slug }));
+		.map((pair) => ({ slug: pair.slug })),
+	...landingPages().map((page) => ({ slug: page.slug }))
+];
 
 export const load: PageLoad = ({ params }) => {
+	const landing = landingPage(params.slug);
+	if (landing) {
+		return { landing, pair: undefined, relatedPairs: [] };
+	}
+
 	const pair = generatedComparePair(params.slug);
 
 	if (!pair) {
@@ -25,5 +34,5 @@ export const load: PageLoad = ({ params }) => {
 			)
 	);
 
-	return { pair, relatedPairs };
+	return { landing: undefined, pair, relatedPairs };
 };

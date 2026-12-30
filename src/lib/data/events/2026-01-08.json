@@ -1,0 +1,96 @@
+[
+  {
+    "id": "2026-01-08-limitless-added-8ecc82d",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Limitless",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-08-opinion-trade-field_changed-xUrl-8ecc82d",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/opinionlabxyz",
+    "newValue": "https://x.com/opinionlabsxyz"
+  },
+  {
+    "id": "2026-01-08-opinion-trade-renamed-8ecc82d",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "renamed",
+    "field": "name",
+    "oldValue": "Opinion.trade",
+    "newValue": "Opinion",
+    "summary": "Renamed from Opinion.trade to Opinion"
+  },
+  {
+    "id": "2026-01-08-pizzint-watch-added-8ecc82d",
+    "toolSlug": "pizzint-watch",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PizzINT.watch",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-08-predict-fun-renamed-8ecc82d",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "renamed",
+    "field": "name",
+    "oldValue": "Predict.fun",
+    "newValue": "Predict",
+    "summary": "Renamed from Predict.fun to Predict"
+  },
+  {
+    "id": "2026-01-08-prediction-hunt-added-8ecc82d",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Prediction Hunt",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-08-probable-added-8ecc82d",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Probable",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-08-probex-added-8ecc82d",
+    "toolSlug": "probex",
+    "occurredAt": null,
+    "observedAt": "2026-01-08T17:14:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/8ecc82d56e5dbacae126ed22ec73e3c2f3641bf5",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "ProbEx",
+    "summary": "Added to the directory"
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "2026-12-19-polyrouter-status_changed-status-1db95b7",
+    "toolSlug": "polyrouter",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T12:03:22+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/1db95b7aef989e211480e576f2ffbbb6bc2d5e31",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "inactive",
+    "summary": "Status changed from active to inactive"
+  },
+  {
+    "id": "2026-12-19-polyquant-field_changed-description-e4345e1",
+    "toolSlug": "polyquant",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4345e181e45d04d8bf7a5c72d6d8da6ee5f30f4",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-12-19-polyquant-pricing_changed-e4345e1",
+    "toolSlug": "polyquant",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4345e181e45d04d8bf7a5c72d6d8da6ee5f30f4",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing+pricingDetails",
+    "summary": "Pricing recorded as Freemium",
+    "newValue": "Freemium"
+  },
+  {
+    "id": "2026-12-19-rivo-field_changed-apiAccess-e4345e1",
+    "toolSlug": "rivo",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4345e181e45d04d8bf7a5c72d6d8da6ee5f30f4",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "apiAccess",
+    "summary": "API access information updated",
+    "oldValue": "Documented REST API (v2), SSE streams, webhooks and a remote MCP server at https://api.rivo.markets/mcp/v2. Source: https://rivo.markets/docs, checked 2026-12-18.",
+    "newValue": "Documented REST API (v2), SSE streams and a remote MCP server at https://api.rivo.markets/mcp/v2. Source: https://rivo.markets/docs, checked 2026-12-18."
+  },
+  {
+    "id": "2026-12-19-rivo-field_changed-description-e4345e1",
+    "toolSlug": "rivo",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4345e181e45d04d8bf7a5c72d6d8da6ee5f30f4",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "Rivo is a data platform and bot execution platform for prediction markets. It ingests every market and every trade on Kalshi, Polymarket, Polymarket US, Gemini and Hyperliquid, keeps a settled record for every trader it can identify, and serves that data through a REST API, SSE streams, webhooks and a remote MCP server. On the same data, users build copy-trading, market and data bots, backtest them, and run them on paper or live through their own venue accounts with per-trade and daily limits.",
+    "newValue": "Rivo is a data platform and bot execution platform for prediction markets. It ingests every market and every trade on Kalshi, Polymarket, Polymarket US, Gemini and Hyperliquid, keeps a settled record for every trader it can identify, and serves that data through a REST API, SSE streams and a remote MCP server. On the same data, users build copy-trading, market and data bots, backtest them, and run them on paper or live through their own venue accounts with per-trade and daily limits."
+  },
+  {
+    "id": "2026-12-19-rivo-field_changed-features-e4345e1",
+    "toolSlug": "rivo",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4345e181e45d04d8bf7a5c72d6d8da6ee5f30f4",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Every Trade on 5 Venues",
+      "Trader Records",
+      "REST API",
+      "SSE Streams",
+      "Webhooks",
+      "MCP Server",
+      "Copy-Trading Bots",
+      "Market and Data Bots",
+      "Backtesting",
+      "Paper and Live Execution"
+    ],
+    "newValue": [
+      "Every Trade on 5 Venues",
+      "Trader Records",
+      "REST API",
+      "SSE Streams",
+      "MCP Server",
+      "Copy-Trading Bots",
+      "Market and Data Bots",
+      "Backtesting",
+      "Paper and Live Execution"
+    ]
+  },
+  {
+    "id": "2026-12-19-rivo-pricing_changed-e4345e1",
+    "toolSlug": "rivo",
+    "occurredAt": null,
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4345e181e45d04d8bf7a5c72d6d8da6ee5f30f4",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing information updated"
+  }
+]

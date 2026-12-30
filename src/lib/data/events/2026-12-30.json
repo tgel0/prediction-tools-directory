@@ -1,0 +1,84 @@
+[
+  {
+    "id": "2026-12-30-willthishappen-field_changed-description-b1e833b",
+    "toolSlug": "willthishappen",
+    "occurredAt": null,
+    "observedAt": "2026-12-30T09:44:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b1e833b9c1884c42d3fa444eed55c45a36247b5e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-12-30-willthishappen-field_changed-features-b1e833b",
+    "toolSlug": "willthishappen",
+    "occurredAt": null,
+    "observedAt": "2026-12-30T09:44:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b1e833b9c1884c42d3fa444eed55c45a36247b5e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Live Probabilities",
+      "480 Questions Across 10 Topics",
+      "Public API",
+      "Move Alerts",
+      "Historical Data and CSV Export"
+    ],
+    "newValue": [
+      "Live Probabilities",
+      "Questions Across 10 Topics",
+      "Public API",
+      "Move Alerts",
+      "Historical Data and CSV Export"
+    ]
+  },
+  {
+    "id": "2026-12-30-willthishappen-field_changed-websiteName-b1e833b",
+    "toolSlug": "willthishappen",
+    "occurredAt": null,
+    "observedAt": "2026-12-30T09:44:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b1e833b9c1884c42d3fa444eed55c45a36247b5e",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "websiteName",
+    "summary": "Website name added",
+    "newValue": "WillThisHappen"
+  },
+  {
+    "id": "2026-12-30-prediction-recap-trade-calculator-added-dac8ecf",
+    "toolSlug": "prediction-recap-trade-calculator",
+    "occurredAt": "2026-12-30",
+    "observedAt": "2026-12-30T09:46:01+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/dac8ecfa3321d5bdf36efea636505aa0e973041a",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Prediction Recap Trade Calculator",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-30-scenariomark-added-e5a1956",
+    "toolSlug": "scenariomark",
+    "occurredAt": "2026-12-30",
+    "observedAt": "2026-12-30T09:47:40+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e5a19560e0584fe2d91948fdac8e7c996985f969",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "ScenarioMark",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-30-hashdive-acquired-acquiredBy-cc5652b",
+    "toolSlug": "hashdive",
+    "occurredAt": null,
+    "observedAt": "2026-12-30T14:32:57+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/cc5652bd3fcb61f634372dbd64f0ca840866bfa6",
+    "verification": "automated",
+    "type": "acquired",
+    "field": "acquiredBy",
+    "newValue": "unusual-predictions",
+    "summary": "Successor product recorded: unusual-predictions"
+  }
+]
