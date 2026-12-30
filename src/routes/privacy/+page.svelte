@@ -30,7 +30,7 @@
       <section>
         <h2 class="font-sans text-[18px] font-semibold text-fg">2. Data Collection</h2>
         <p class="mt-2">
-          We prioritize user privacy. We do not collect personal data such as names, email addresses, or phone numbers unless you voluntarily provide them (for example, when contacting us via email).
+          We prioritize user privacy. We do not collect personal data such as names or phone numbers. We collect an email address only if you subscribe to our newsletter or contact us by email.
         </p>
         <p class="mt-2">
           We use <strong class="font-semibold text-fg">Plausible Analytics</strong>, a privacy-friendly analytics service that does not use cookies and does not track personal data. All site measurement is carried out anonymously.
@@ -38,14 +38,31 @@
       </section>
 
       <section>
-        <h2 class="font-sans text-[18px] font-semibold text-fg">3. Third-Party Links</h2>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">3. Newsletter</h2>
+        <p class="mt-2">
+          If you subscribe to our newsletter, we collect your email address and the topics you choose (weekly dispatch, monthly report, and research articles). We use this information only to send you the emails you signed up for.
+        </p>
+        <p class="mt-2">
+          We use <strong class="font-semibold text-fg">Resend</strong> to store subscriber records and to send newsletter emails. Resend processes this data on our behalf.
+        </p>
+        <p class="mt-2">
+          Newsletter subscriptions use double opt-in. After you submit the signup form, we send a confirmation email. Your address is added to the mailing list only after you click the confirmation link in that email.
+        </p>
+        <p class="mt-2">
+          You can unsubscribe at any time using the unsubscribe link included in every newsletter email, or by emailing
+          <a href="mailto:support@predictiontools.directory" class="text-signal-deep hover:underline">support@predictiontools.directory</a>.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">4. Third-Party Links</h2>
         <p class="mt-2">
           Our directory contains links to third-party websites (prediction tools, platforms, and repositories). We are not responsible for the privacy practices or content of these external sites.
         </p>
       </section>
 
       <section>
-        <h2 class="font-sans text-[18px] font-semibold text-fg">4. Contact</h2>
+        <h2 class="font-sans text-[18px] font-semibold text-fg">5. Contact</h2>
         <p class="mt-2">
           If you have any questions about this Privacy Policy, please contact us at
           <a href="mailto:support@predictiontools.directory" class="text-signal-deep hover:underline">

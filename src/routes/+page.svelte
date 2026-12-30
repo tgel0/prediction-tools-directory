@@ -308,38 +308,61 @@
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
-  // Newsletter form
+  // Newsletter form (double opt-in via the Firebase Function behind /api/subscribe)
   let newsletterEmail = "";
-  let newsletterStatus: "idle" | "submitted" | "error" = "idle";
+  let newsletterWebsite = ""; // honeypot: hidden from people, filled by bots
+  let newsletterTopics = { weekly: true, monthly: false, research: false };
+  let newsletterStatus: "idle" | "sending" | "submitted" | "error" = "idle";
   let newsletterMessage = "";
-  const NEWSLETTER_ENDPOINT = "";
+  const NEWSLETTER_ENDPOINT = "/api/subscribe";
+  const NEWSLETTER_UNAVAILABLE =
+    "Newsletter signup isn't available yet. Please try again later, or email support@predictiontools.directory.";
 
   async function handleNewsletterSubmit() {
     const email = newsletterEmail.trim();
-    if (!email || !email.includes("@")) {
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       newsletterStatus = "error";
       newsletterMessage = "Please enter a valid email address.";
       return;
     }
-    if (NEWSLETTER_ENDPOINT) {
-      try {
-        const res = await fetch(NEWSLETTER_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email })
-        });
-        if (!res.ok) throw new Error("Signup failed");
+    const topics = (Object.keys(newsletterTopics) as (keyof typeof newsletterTopics)[]).filter(
+      (k) => newsletterTopics[k]
+    );
+    if (topics.length === 0) {
+      newsletterStatus = "error";
+      newsletterMessage = "Please choose at least one topic.";
+      return;
+    }
+    newsletterStatus = "sending";
+    newsletterMessage = "";
+    try {
+      const res = await fetch(NEWSLETTER_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, topics, website: newsletterWebsite })
+      });
+      const isJson = (res.headers.get("content-type") || "").includes("application/json");
+      if (res.ok && isJson) {
         newsletterStatus = "submitted";
-        newsletterMessage = "You're on the weekly digest list.";
+        newsletterMessage = "Almost done: check your inbox and click the confirmation link.";
         newsletterEmail = "";
-      } catch {
-        newsletterStatus = "error";
-        newsletterMessage = "Could not subscribe right now — try RSS or email support@predictiontools.directory.";
+        return;
       }
-    } else {
-      newsletterStatus = "submitted";
-      newsletterMessage =
-        "Weekly email digest launches shortly. Subscribe via RSS (/rss.xml) or email support@predictiontools.directory to join early.";
+      newsletterStatus = "error";
+      if (res.status === 400 && isJson) {
+        const data = await res.json().catch(() => ({}));
+        newsletterMessage =
+          data?.error === "invalid_topics"
+            ? "Please choose at least one topic."
+            : "Please enter a valid email address.";
+      } else if (res.status === 429) {
+        newsletterMessage = "Too many attempts. Please try again in a few minutes.";
+      } else {
+        newsletterMessage = NEWSLETTER_UNAVAILABLE;
+      }
+    } catch {
+      newsletterStatus = "error";
+      newsletterMessage = NEWSLETTER_UNAVAILABLE;
     }
   }
 
@@ -787,40 +810,65 @@
 </section>
 
 <!-- Newsletter Signup -->
-<section class="ng-wrap pt-12 sm:pt-16">
+<section id="newsletter" class="ng-wrap pt-12 sm:pt-16">
   <div class="rounded-2xl border border-line bg-bg-sunken p-6 sm:p-8 lg:p-10">
-    <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start">
       <div class="lg:col-span-7">
-        <span class="eyebrow">Weekly Dispatch</span>
+        <span class="eyebrow">Newsletter</span>
         <h2 class="mt-2 font-sans text-[24px] sm:text-[28px] font-semibold tracking-[-0.03em] text-fg">
-          New prediction market tools, once a week.
+          Prediction market tools, data, and research by email.
         </h2>
         <p class="mt-2 max-w-xl text-[14.5px] leading-relaxed text-fg-2">
-          A short Friday roundup of newly verified terminals, bots, data tools, and ecosystem highlights from across Polymarket, Kalshi, and beyond.
+          A weekly dispatch of newly listed tools, a monthly report on the prediction market ecosystem, and research articles on venues, data, and tooling across Polymarket, Kalshi, and beyond.
         </p>
       </div>
       <div class="lg:col-span-5">
-        <form on:submit|preventDefault={handleNewsletterSubmit} class="flex flex-col gap-2.5 sm:flex-row">
-          <input
-            type="email"
-            bind:value={newsletterEmail}
-            placeholder="you@domain.com"
-            aria-label="Email address for weekly digest"
-            class="h-10 min-w-0 flex-1 rounded-full border border-line-strong bg-card px-4 text-[14px] text-fg placeholder:text-muted focus:border-fg focus:outline-none"
-          />
-          <button type="submit" class="ng-btn ng-btn-primary !h-10 flex-none">
-            Subscribe
-          </button>
+        <form on:submit|preventDefault={handleNewsletterSubmit} class="flex flex-col gap-3" novalidate>
+          <div class="flex flex-col gap-2.5 sm:flex-row">
+            <input
+              type="email"
+              bind:value={newsletterEmail}
+              placeholder="you@domain.com"
+              autocomplete="email"
+              aria-label="Email address for the newsletter"
+              class="h-10 min-w-0 flex-1 rounded-full border border-line-strong bg-card px-4 text-[14px] text-fg placeholder:text-muted focus:border-fg focus:outline-none"
+            />
+            <button type="submit" class="ng-btn ng-btn-primary !h-10 flex-none" disabled={newsletterStatus === "sending"}>
+              {newsletterStatus === "sending" ? "Sending…" : "Subscribe"}
+            </button>
+          </div>
+          <div class="sr-only" aria-hidden="true">
+            <label>
+              Website
+              <input type="text" name="website" tabindex="-1" autocomplete="off" bind:value={newsletterWebsite} />
+            </label>
+          </div>
+          <fieldset class="flex flex-wrap gap-x-4 gap-y-2">
+            <legend class="sr-only">Newsletter topics</legend>
+            <label class="inline-flex cursor-pointer items-center gap-2 text-[13px] text-fg-2">
+              <input type="checkbox" bind:checked={newsletterTopics.weekly} class="h-4 w-4 rounded border-line-strong accent-fg" />
+              Weekly dispatch
+            </label>
+            <label class="inline-flex cursor-pointer items-center gap-2 text-[13px] text-fg-2">
+              <input type="checkbox" bind:checked={newsletterTopics.monthly} class="h-4 w-4 rounded border-line-strong accent-fg" />
+              Monthly report
+            </label>
+            <label class="inline-flex cursor-pointer items-center gap-2 text-[13px] text-fg-2">
+              <input type="checkbox" bind:checked={newsletterTopics.research} class="h-4 w-4 rounded border-line-strong accent-fg" />
+              Research articles
+            </label>
+          </fieldset>
         </form>
         {#if newsletterMessage}
-          <p class="mt-2.5 font-mono text-[12px] {newsletterStatus === 'error' ? 'text-no' : 'text-fg-2'}">
+          <p class="mt-2.5 font-mono text-[12px] {newsletterStatus === 'error' ? 'text-no' : 'text-fg-2'}" role="status" aria-live="polite">
             {newsletterMessage}
           </p>
-        {:else}
-          <p class="mt-2 font-mono text-[11.5px] text-muted">
-            Prefer RSS? Subscribe directly at <a href="/rss.xml" class="underline hover:text-fg">/rss.xml</a>.
-          </p>
         {/if}
+        <p class="mt-2 font-mono text-[11.5px] text-muted">
+          We'll email you to confirm. Unsubscribe anytime.
+          <a href="/privacy" class="underline hover:text-fg">Privacy</a>
+          · Prefer RSS? <a href="/rss.xml" class="underline hover:text-fg">/rss.xml</a>
+        </p>
       </div>
     </div>
   </div>
