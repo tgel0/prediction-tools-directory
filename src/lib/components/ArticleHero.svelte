@@ -10,8 +10,8 @@
 
   $: article = articleByHref(href);
   $: related = relatedArticles(href, 3);
-  $: sectionHref = article?.section === "learn" ? "/learn" : "/compare";
-  $: sectionLabel = article?.section === "learn" ? "Learn" : "Compare";
+  $: sectionHref = article?.section === "research" ? "/research" : "/compare";
+  $: sectionLabel = article?.section === "research" ? "Research" : "Compare";
 </script>
 
 {#if article && part === "cover"}

@@ -355,7 +355,7 @@ html:not([data-theme="dark"]) .legacy-surface .text-gray-500 {
 
 /* ==========================================================================
    Articles — Neutral ground reading surface for the legacy editorial pages
-   (/compare/*, /learn/*, /compare/prediction-market-platforms,
+   (/compare/*, /research/*, /compare/prediction-market-platforms,
    /compare/custom-index-creation-tools). Ink on paper, sentence case, sans body,
    mono only for metadata; Signal is kept for links and the cover split.
    ========================================================================== */
@@ -607,6 +607,27 @@ html:not([data-theme="dark"]) .legacy-surface .text-gray-500 {
 .foot-grid nav a.foot-all {
   color: var(--fg);
   font-weight: 520;
+}
+.foot-grid nav .foot-soon {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--muted);
+  padding: 5px 0;
+  letter-spacing: -0.01em;
+  cursor: default;
+}
+.foot-soon-badge {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 5px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
 }
 .giant {
   font-family: var(--sans);

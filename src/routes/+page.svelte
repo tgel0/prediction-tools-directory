@@ -24,12 +24,12 @@
   const SHOW_SPONSOR_SLOT = false;
 
   const compareArticles = articlesIn("compare");
-  const learnArticles = articlesIn("learn");
+  const researchArticles = articlesIn("research");
   const homeArticles = [
     "/compare/polymarket-vs-kalshi",
     "/compare/prediction-market-aggregators",
     "/compare/prediction-market-platforms",
-    "/learn/prediction-markets"
+    "/research/prediction-markets"
   ]
     .map((href) => articleByHref(href))
     .filter((a): a is Article => Boolean(a));
@@ -405,10 +405,7 @@
         Every tool for trading <em>the future.</em>
       </h1>
       <p class="mt-5 max-w-2xl text-[16px] sm:text-[18px] leading-relaxed text-fg-2">
-        An open-source directory of prediction market tools — trading terminals, analytics dashboards, AI bots,
-        <a href="/compare/prediction-market-aggregators" class="underline decoration-line-strong underline-offset-4 hover:text-signal-deep hover:decoration-signal-deep">
-          prediction market aggregators
-        </a>, and APIs for Polymarket, Kalshi, and beyond, checked by hand.
+        An independent open-source directory of prediction market tools. Discover, compare, and explore the ecosystem.
       </p>
 
       <!-- Hero instant search — aligned directly with the hero stack -->
@@ -859,11 +856,11 @@
   </div>
 </section>
 
-<!-- Compare & Learn (article cards with the brand-book covers), at the bottom of the page -->
+<!-- Compare & Research (article cards with the brand-book covers), at the bottom of the page -->
 <section id="guides" class="ng-wrap pt-12 sm:pt-16">
   <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
     <div>
-      <span class="eyebrow">Compare &amp; Learn</span>
+      <span class="eyebrow">Compare &amp; Research</span>
       <h2 class="h-section mt-2 text-fg">Decide faster. <em>Trade smarter.</em></h2>
     </div>
     <div class="flex flex-col gap-3 sm:items-end">
@@ -872,7 +869,7 @@
       </p>
       <div class="flex flex-wrap gap-2">
         <a href="/compare" class="ng-pill">Compare <span class="font-mono text-[11px] opacity-70 tnum">{compareArticles.length}</span></a>
-        <a href="/learn" class="ng-pill">Learn <span class="font-mono text-[11px] opacity-70 tnum">{learnArticles.length}</span></a>
+        <a href="/research" class="ng-pill">Research <span class="font-mono text-[11px] opacity-70 tnum">{researchArticles.length}</span></a>
       </div>
     </div>
   </div>

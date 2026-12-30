@@ -9,11 +9,11 @@
 
   let theme: "light" | "dark" = "light";
 
-  // Compare holds every comparison and roundup page, except the aggregators
-  // roundup, which has its own nav link.
-  $: isCompare =
-    (activeRoute === "/compare" || activeRoute.startsWith("/compare/")) &&
-    activeRoute !== "/compare/prediction-market-aggregators";
+  // Compare holds every comparison and roundup page, including the aggregators roundup.
+  $: isCompare = activeRoute === "/compare" || activeRoute.startsWith("/compare/");
+  // Directory covers the homepage index and the category pages.
+  $: isDirectory = activeRoute === "/" || activeRoute.startsWith("/category");
+  $: isResearch = activeRoute === "/research" || activeRoute.startsWith("/research/");
 
   onMount(() => {
     const current = document.documentElement.dataset.theme;
@@ -48,17 +48,23 @@
     <!-- Primary nav (desktop) -->
     <nav aria-label="Primary" class="hidden lg:flex items-center gap-6 text-[14px] font-medium">
       <a
-        href="/#categories"
-        class="transition-colors {activeRoute.startsWith('/category') ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+        href="/#directory"
+        class="transition-colors {isDirectory ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
       >
-        Categories
+        Directory
       </a>
+      <!-- Markets: venue ecosystem pages, not built yet. Shown but not clickable, so no thin page ships. -->
+      <span class="nav-soon inline-flex items-center gap-1.5 text-muted" aria-disabled="true" title="Venue ecosystem pages, coming soon">
+        Markets
+        <span class="soon-badge">Soon</span>
+        <span class="sr-only">(coming soon)</span>
+      </span>
       <a
-        href="/compare/prediction-market-aggregators"
-        aria-label="prediction market aggregators"
-        class="transition-colors {activeRoute === '/compare/prediction-market-aggregators' ? 'text-signal-deep' : 'text-fg-2 hover:text-fg'}"
+        href="/research"
+        class="transition-colors {isResearch ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
+        aria-current={isResearch ? 'page' : undefined}
       >
-        Aggregators
+        Research
       </a>
       <a
         href="/compare"
@@ -66,13 +72,6 @@
         aria-current={isCompare ? 'page' : undefined}
       >
         Compare
-      </a>
-      <a
-        href="/learn"
-        class="transition-colors {activeRoute.startsWith('/learn') ? 'text-fg' : 'text-fg-2 hover:text-fg'}"
-        aria-current={activeRoute.startsWith('/learn') ? 'page' : undefined}
-      >
-        Learn
       </a>
     </nav>
 
@@ -129,19 +128,20 @@
 <nav aria-label="Mobile" class="border-b border-line bg-bg lg:hidden">
   <div class="mobile-nav ng-wrap">
     <a
-      href="/#categories"
-      class:active={activeRoute.startsWith('/category')}
-      aria-current={activeRoute.startsWith('/category') ? 'page' : undefined}
+      href="/#directory"
+      class:active={isDirectory}
     >
-      Categories
+      Directory
     </a>
+    <span class="soon" aria-disabled="true" title="Venue ecosystem pages, coming soon">
+      Markets<span class="soon-badge">Soon</span><span class="sr-only">(coming soon)</span>
+    </span>
     <a
-      href="/compare/prediction-market-aggregators"
-      aria-label="prediction market aggregators"
-      class:active={activeRoute === '/compare/prediction-market-aggregators'}
-      aria-current={activeRoute === '/compare/prediction-market-aggregators' ? 'page' : undefined}
+      href="/research"
+      class:active={isResearch}
+      aria-current={isResearch ? 'page' : undefined}
     >
-      Aggregators
+      Research
     </a>
     <a
       href="/compare"
@@ -149,13 +149,6 @@
       aria-current={isCompare ? 'page' : undefined}
     >
       Compare
-    </a>
-    <a
-      href="/learn"
-      class:active={activeRoute.startsWith('/learn')}
-      aria-current={activeRoute.startsWith('/learn') ? 'page' : undefined}
-    >
-      Learn
     </a>
   </div>
 </nav>
@@ -201,6 +194,36 @@
     letter-spacing: -0.01em;
   }
 
+  .soon-badge {
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 3px 5px;
+    border-radius: 999px;
+    border: 1px solid var(--line-strong);
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .nav-soon {
+    cursor: default;
+    user-select: none;
+  }
+
+  .mobile-nav .soon {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex: none;
+    white-space: nowrap;
+    color: var(--muted);
+    cursor: default;
+    user-select: none;
+  }
+
   .mobile-nav a {
     position: relative;
     display: inline-flex;
@@ -239,6 +262,13 @@
       gap: 6px;
       font-size: 12px;
       letter-spacing: -0.02em;
+    }
+    .mobile-nav .soon {
+      gap: 3px;
+    }
+    .soon-badge {
+      font-size: 8.5px;
+      padding: 2px 4px;
     }
   }
 </style>

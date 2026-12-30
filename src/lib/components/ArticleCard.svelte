@@ -65,6 +65,22 @@
   .featured h3 {
     font-size: clamp(22px, 2.2vw, 28px);
   }
+  /* Featured lead card on /compare: cover beside the text on wide screens. */
+  @media (min-width: 768px) {
+    .featured {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      align-items: stretch;
+    }
+    .featured .cover-frame {
+      border-bottom: 0;
+      border-right: 1px solid var(--line);
+    }
+    .featured .body {
+      justify-content: center;
+      padding: 28px 32px;
+    }
+  }
   p {
     margin: 0;
     font-size: 14px;

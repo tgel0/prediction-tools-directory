@@ -2,11 +2,11 @@
   import ArticleCard from "$lib/components/ArticleCard.svelte";
   import { articlesIn } from "$lib/data/articles";
 
-  const items = articlesIn("learn");
+  const items = articlesIn("research");
   const compareCount = articlesIn("compare").length;
 
-  const url = "https://predictiontools.directory/learn";
-  const title = "Learn how prediction markets work | predictiontools.directory";
+  const url = "https://predictiontools.directory/research";
+  const title = "Research: how prediction markets work | predictiontools.directory";
   const description =
     "Explainers on how prediction markets work, how event contracts are priced and settled, and how they are regulated, with every claim sourced and dated.";
 </script>
@@ -26,7 +26,7 @@
   {@html `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Learn",
+    name: "Research",
     url,
     description,
     mainEntity: {
@@ -45,12 +45,12 @@
   <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-mono text-[12px] text-muted">
     <a href="/" class="hover:text-fg transition-colors">Directory</a>
     <span>/</span>
-    <span class="text-fg">Learn</span>
+    <span class="text-fg">Research</span>
   </nav>
 
   <header class="mt-8 grid gap-6 border-b border-line pb-10 lg:grid-cols-12 lg:items-end">
     <div class="lg:col-span-8">
-      <span class="eyebrow">Learn · {items.length} {items.length === 1 ? "article" : "articles"}</span>
+      <span class="eyebrow">Research · {items.length} {items.length === 1 ? "article" : "articles"}</span>
       <h1 class="h-display mt-4 text-fg">How it works, <em>with sources.</em></h1>
     </div>
     <p class="lg:col-span-4 text-[16px] leading-relaxed text-fg-2">
@@ -60,7 +60,7 @@
     </p>
   </header>
 
-  <section class="mt-10" aria-label="Learn articles">
+  <section class="mt-10" aria-label="Research articles">
     <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
       {#each items as article (article.href)}
         <ArticleCard {article} featured />

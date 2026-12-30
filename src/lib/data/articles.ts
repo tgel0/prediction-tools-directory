@@ -13,7 +13,7 @@ export const venueToolCount = (venue: string): number =>
 
 export const platformCount = (): number => tools.filter((tool) => tool.category === 'Platforms').length;
 
-export type ArticleSection = 'compare' | 'learn';
+export type ArticleSection = 'compare' | 'research';
 
 export type ArticleCover =
 	| {
@@ -358,15 +358,15 @@ const collectionArticles = (): Article[] =>
 		};
 	});
 
-const learnArticles = (): Article[] => [
+const researchArticles = (): Article[] => [
 	{
-		href: '/learn/prediction-markets',
-		section: 'learn',
-		kicker: 'Learn · Explainer',
+		href: '/research/prediction-markets',
+		section: 'research',
+		kicker: 'Research · Explainer',
 		title: 'Are Kalshi and Polymarket legal? How prediction markets work',
 			footerLabel: 'Are Kalshi and Polymarket legal?',
 		dek: 'The federal status, the state court fights, and how binary event contracts price probability and settle.',
-		cta: 'Start learning',
+		cta: 'Read the research',
 		cover: { kind: 'curve', label: 'Price in ¢ · implied probability', value: '0–100¢' }
 	}
 ];
@@ -377,7 +377,7 @@ export const articles = (): Article[] => [
 	...alternativesArticles(),
 	...editorialCompare(),
 	...collectionArticles(),
-	...learnArticles()
+	...researchArticles()
 ];
 
 export const articlesIn = (section: ArticleSection): Article[] =>

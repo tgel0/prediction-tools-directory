@@ -25,7 +25,7 @@ export async function GET() {
         '/',
         '/submit',
         '/compare',
-        '/learn',
+        '/research',
         '/brand',
         '/privacy',
         '/terms'
@@ -56,7 +56,7 @@ export async function GET() {
     // Reference pages that explain the market rather than list tools. They change when the law
     // does, which is more often than a monthly edition but less often than the directory.
     const referencePages = [
-        '/learn/prediction-markets'
+        '/research/prediction-markets'
     ];
 
     const categories = [...new Set(tools.map(tool => tool.category))];

@@ -3,7 +3,10 @@
   import { articlesIn } from "$lib/data/articles";
 
   const items = articlesIn("compare");
-  const learnCount = articlesIn("learn").length;
+  const researchCount = articlesIn("research").length;
+  const AGGREGATORS = "/compare/prediction-market-aggregators";
+  const aggregators = items.find((a) => a.href === AGGREGATORS);
+  const rest = items.filter((a) => a.href !== AGGREGATORS);
 
   const url = "https://predictiontools.directory/compare";
   const title = "Compare prediction markets and tools | predictiontools.directory";
@@ -60,9 +63,16 @@
     </p>
   </header>
 
-  <section class="mt-10" aria-label="Comparison articles">
+  <!-- The prediction market aggregators roundup, folded in from the old Aggregators nav item, leads the page. -->
+  {#if aggregators}
+    <section class="mt-10" aria-label="Featured: prediction market aggregators">
+      <ArticleCard article={aggregators} featured />
+    </section>
+  {/if}
+
+  <section class="mt-5" aria-label="Comparison articles">
     <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-      {#each items as article (article.href)}
+      {#each rest as article (article.href)}
         <ArticleCard {article} />
       {/each}
     </div>
@@ -71,12 +81,12 @@
   <section class="mt-16 rounded-2xl border border-line bg-bg-sunken p-6 sm:p-8">
     <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
       <div>
-        <span class="eyebrow">Learn</span>
+        <span class="eyebrow">Research</span>
         <p class="mt-2 text-[16px] text-fg">
           New to prediction markets? Start with the explainers.
         </p>
       </div>
-      <a href="/learn" class="ng-btn">Browse Learn ({learnCount}) →</a>
+      <a href="/research" class="ng-btn">Browse Research ({researchCount}) →</a>
     </div>
   </section>
 </div>

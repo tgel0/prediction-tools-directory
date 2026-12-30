@@ -21,7 +21,7 @@ const CHANGEFREQ = new Set(['always', 'hourly', 'daily', 'weekly', 'monthly', 'y
 const MUST_INCLUDE = [
   '/compare/prediction-market-platforms',
   '/compare/custom-index-creation-tools',
-  '/learn/prediction-markets',
+  '/research/prediction-markets',
   '/compare/predictengine-alternatives',
   '/compare/predictefy-alternatives',
   '/compare/polymarket-tools',

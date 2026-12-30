@@ -55,7 +55,7 @@ function buildLlmsTxt(): string {
 
     lines.push('## Guides and comparisons', '');
     lines.push('- [Compare](' + SITE + '/compare): index of every comparison, alternatives page and best-of roundup.');
-    lines.push('- [Learn](' + SITE + '/learn): index of the explainers.');
+    lines.push('- [Research](' + SITE + '/research): index of the research explainers.');
     lines.push(
         '- [Best prediction market platforms (' + BEST_OF_EDITION + ')](' + SITE + '/compare/prediction-market-platforms): sourced comparison of the leading venues.'
     );
@@ -63,7 +63,7 @@ function buildLlmsTxt(): string {
         '- [Best custom index creation tools (' + CUSTOM_INDEX_EDITION + ')](' + SITE + '/compare/custom-index-creation-tools): sourced guide to prediction market index builders.'
     );
     lines.push(
-        '- [What are prediction markets?](' + SITE + '/learn/prediction-markets): sourced explainer on how prediction markets work and how they are regulated.'
+        '- [What are prediction markets?](' + SITE + '/research/prediction-markets): sourced explainer on how prediction markets work and how they are regulated.'
     );
     for (const pair of comparePairs()) {
         lines.push('- [' + pair.a.name + ' vs ' + pair.b.name + '](' + SITE + '/compare/' + pair.slug + '): side-by-side comparison.');

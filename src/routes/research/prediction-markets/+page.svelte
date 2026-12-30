@@ -314,7 +314,7 @@
     name="description"
     content="A dated, sourced answer to whether Kalshi and Polymarket are legal: the federal designations, the state court orders, the circuit split and the pending Supreme Court petitions. Facts checked 2026-10-21. Not legal advice."
   />
-  <link rel="canonical" href="https://predictiontools.directory/learn/prediction-markets" />
+  <link rel="canonical" href="https://predictiontools.directory/research/prediction-markets" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
@@ -326,7 +326,7 @@
     property="og:description"
     content="Both run CFTC-regulated US exchanges. Both are in court against state regulators. Here is what is settled, what is not, and which documents say so."
   />
-  <meta property="og:url" content="https://predictiontools.directory/learn/prediction-markets" />
+  <meta property="og:url" content="https://predictiontools.directory/research/prediction-markets" />
   <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
@@ -345,7 +345,7 @@
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Are Kalshi and Polymarket legal? A sourced explainer',
-    url: 'https://predictiontools.directory/learn/prediction-markets',
+    url: 'https://predictiontools.directory/research/prediction-markets',
     description:
       'A dated, sourced answer on the legal status of Kalshi and Polymarket in the US: federal designations, state court orders, the circuit split and pending Supreme Court petitions.',
     dateModified: LAST_UPDATED,
@@ -385,7 +385,7 @@
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
-        <a href="/learn" class="text-gray-500 uppercase hover:text-white transition-colors">Learn</a>
+        <a href="/research" class="text-gray-500 uppercase hover:text-white transition-colors">Research</a>
       </li>
       <li class="flex items-center space-x-2">
         <span>/</span>
@@ -394,7 +394,7 @@
     </ol>
   </nav>
 
-  <ArticleHero href="/learn/prediction-markets" />
+  <ArticleHero href="/research/prediction-markets" />
 
   <!-- Hero -->
   <header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -1435,5 +1435,5 @@
   </footer>
   <BackToTop />
 
-  <ArticleHero href="/learn/prediction-markets" part="related" />
+  <ArticleHero href="/research/prediction-markets" part="related" />
 </div>

@@ -19,12 +19,12 @@
   const compareLinks = FOOTER_COMPARE.map((href) => allCompare.find((a) => a.href === href))
     .filter((a): a is (typeof allCompare)[number] => Boolean(a))
     .map((a) => ({ href: a.href, label: a.footerLabel ?? a.title }));
-  const learnLinks = articlesIn("learn").map((a) => ({ href: a.href, label: a.footerLabel ?? a.title }));
+  const researchLinks = articlesIn("research").map((a) => ({ href: a.href, label: a.footerLabel ?? a.title }));
 
   let searchOpen = false;
   $: isLegacySurface =
     $page.url.pathname.startsWith("/compare/") ||
-    $page.url.pathname.startsWith("/learn/");
+    $page.url.pathname.startsWith("/research/");
 </script>
 
 <div class="min-h-screen flex flex-col bg-bg text-fg selection:bg-signal-wash selection:text-fg">
@@ -52,6 +52,7 @@
           {#each CATEGORIES as cat}
             <a href="/category/{categoryToSlug(cat)}">{cat}</a>
           {/each}
+          <span class="foot-soon" aria-disabled="true">Markets <span class="foot-soon-badge">Soon</span></span>
         </nav>
 
         <nav aria-labelledby="foot-compare">
@@ -62,12 +63,12 @@
           <a href="/compare" class="foot-all">All comparisons →</a>
         </nav>
 
-        <nav aria-labelledby="foot-learn">
-          <h2 id="foot-learn">Learn</h2>
-          {#each learnLinks as link}
+        <nav aria-labelledby="foot-research">
+          <h2 id="foot-research">Research</h2>
+          {#each researchLinks as link}
             <a href={link.href}>{link.label}</a>
           {/each}
-          <a href="/learn" class="foot-all">All explainers →</a>
+          <a href="/research" class="foot-all">All research →</a>
           <a href="/llms.txt">llms.txt</a>
         </nav>
 

@@ -114,6 +114,26 @@
         "type": 301
       },
       {
+        "source": "/learn",
+        "destination": "/research",
+        "type": 301
+      },
+      {
+        "source": "/learn/",
+        "destination": "/research",
+        "type": 301
+      },
+      {
+        "source": "/learn/prediction-markets",
+        "destination": "/research/prediction-markets",
+        "type": 301
+      },
+      {
+        "source": "/learn/prediction-markets/",
+        "destination": "/research/prediction-markets",
+        "type": 301
+      },
+      {
         "source": "/best/",
         "destination": "/compare",
         "type": 301

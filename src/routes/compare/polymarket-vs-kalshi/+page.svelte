@@ -1037,7 +1037,7 @@
       The paperwork behind that — the CFTC designations, the state suits and the appeals — is set out
       with sources in
       <a
-        href="/learn/prediction-markets"
+        href="/research/prediction-markets"
         class="text-neon-green underline decoration-dotted underline-offset-2 hover:text-white transition-colors"
         >prediction market regulation explained</a
       >, and if you are choosing between more than these two venues, the
