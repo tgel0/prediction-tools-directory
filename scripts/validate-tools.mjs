@@ -165,6 +165,10 @@ for (const [index, tool] of tools.entries()) {
 		}
 	}
 
+	if (typeof tool.listingTier !== 'undefined' && tool.listingTier !== 'limited') {
+		errors.push(`${label}: "listingTier" must be "limited" when provided`);
+	}
+
 	if (typeof tool.isPromoted !== 'undefined' && typeof tool.isPromoted !== 'boolean') {
 		errors.push(`${label}: "isPromoted" must be a boolean when provided`);
 	}

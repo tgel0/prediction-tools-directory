@@ -5,6 +5,7 @@
   import ToolCard from "$lib/components/ToolCard.svelte";
   import ToolMark from "$lib/components/ToolMark.svelte";
   import { CATEGORIES, categoryToSlug, getXHandle, type Tool } from "$lib/data/schema";
+  import { sortCategoryListings } from "$lib/data/listing-order";
   import ArticleCard from "$lib/components/ArticleCard.svelte";
   import { articleByHref, articlesIn, type Article } from "$lib/data/articles";
 
@@ -152,7 +153,12 @@
       return (b.addedDate ?? "").localeCompare(a.addedDate ?? "");
     });
 
-  $: visibleDirectory = showAllDirectory ? filteredDirectory : filteredDirectory.slice(0, 12);
+  // When a single category is selected, use the same order as the category page,
+  // which moves thin or low-signal listings to the bottom.
+  $: directoryTools =
+    selectedCategory !== "All" ? sortCategoryListings(filteredDirectory) : filteredDirectory;
+
+  $: visibleDirectory = showAllDirectory ? directoryTools : directoryTools.slice(0, 12);
 
   function selectVenueFilter(venue: string) {
     selectedVenue = venue;

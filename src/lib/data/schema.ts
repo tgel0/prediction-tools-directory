@@ -66,6 +66,13 @@ export type Tool = {
 	 * card that introduced each pair; never add a slug here without volume evidence.
 	 */
 	compareWith?: string[];
+
+	/**
+	 * Optional manual override for category listing order.
+	 * "limited" keeps the tool listed but moves it to the bottom of its
+	 * category list (above inactive tools). See listing-order.ts.
+	 */
+	listingTier?: string;
 };
 
 // "&" is dropped rather than kept, so slugs stay URL-safe: "AI Agents & Bots" -> "ai-agents-bots".

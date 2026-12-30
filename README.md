@@ -62,9 +62,26 @@ Alternatively, you can [Open an Issue](https://github.com/tgel0/prediction-tools
   "notGoodFor": ["Short reason it is the wrong fit"],
   "platform": ["Web", "iOS", "Android", "Telegram", "Discord", "Twitter"],
   "features": ["Feature One", "Feature Two"],
-  "isPromoted": false
+  "isPromoted": false,
+  "listingTier": "limited"
 }
 ```
+
+### Category listing order
+
+Category pages, and the homepage directory when it is filtered to one category, order listings so that
+thin or low-signal tools stay listed but appear at the bottom of their category:
+
+1. Promoted tools (`isPromoted: true`) first.
+2. Active tools, highest listing score first.
+3. Active tools with `"listingTier": "limited"`, a manual override that moves a tool to the bottom of its category.
+4. Inactive tools last (`status` other than `active`, or `isActive: false`).
+
+The listing score uses only data the directory already stores: +2 if the tool has its own X account
+(`xUrl`), +2 if it has a Polymarket Builder signal in `signals.json`, +1 per supported market (up to 3)
+and +1 per listed feature (up to 4). Tools with the same score keep their order in `tools.json`, so the
+ordering is deterministic. The score and tier are not shown on the site. The logic lives in
+`src/lib/data/listing-order.ts`.
 
 `compareWith` lists the tool slugs this record has a researched comparison page against. Two rules:
 declarations must be mutual (both records list each other, enforced by `npm run validate:data`), and a
