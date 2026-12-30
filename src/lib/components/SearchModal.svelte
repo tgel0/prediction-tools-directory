@@ -2,7 +2,8 @@
   import { goto } from "$app/navigation";
   import { onMount, tick } from "svelte";
   import toolsData from "$lib/data/tools.json";
-  import { getXHandle, type Tool } from "$lib/data/schema";
+  import { getXHandle, isToolActive, type Tool } from "$lib/data/schema";
+  import { searchTools } from "$lib/data/search";
 
   export let open = false;
 
@@ -13,29 +14,9 @@
 
   $: normalized = query.trim().toLowerCase();
   $: results = normalized
-    ? allTools
-        .filter((t) => {
-          const handle = getXHandle(t.xUrl) ?? "";
-          const haystack = [
-            t.name,
-            t.shortDescription,
-            t.category,
-            ...(t.supportedMarkets ?? []),
-            ...(t.tags ?? []),
-            handle
-          ]
-            .join(" ")
-            .toLowerCase();
-          return haystack.includes(normalized);
-        })
-        .sort((a, b) => {
-          const aName = a.name.toLowerCase().startsWith(normalized) ? 0 : 1;
-          const bName = b.name.toLowerCase().startsWith(normalized) ? 0 : 1;
-          if (aName !== bName) return aName - bName;
-          return (b.addedDate ?? "").localeCompare(a.addedDate ?? "");
-        })
-        .slice(0, 12)
+    ? searchTools(allTools, query, 12)
     : [...allTools]
+        .filter(isToolActive)
         .sort((a, b) => (b.addedDate ?? "").localeCompare(a.addedDate ?? ""))
         .slice(0, 8);
 
