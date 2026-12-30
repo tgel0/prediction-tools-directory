@@ -8479,5 +8479,53 @@
       "Fees per pair",
       "Adjustable number of pairs"
     ]
+  },
+  {
+    "id": "scenariomark",
+    "name": "ScenarioMark",
+    "slug": "scenariomark",
+    "shortDescription": "Free, open-source checker that scores your own Manifold forecasts against market resolutions.",
+    "description": "Check your own Manifold forecasts against resolutions: drops post-close updates and compares first vs. last estimates by Brier score. Runs locally, no account.",
+    "category": "Data & Analytics",
+    "url": "https://eric2003yuan-sys.github.io/scenariomark/markets.html",
+    "xUrl": "https://eric2003yuan-sys.github.io/scenariomark/markets.html",
+    "websiteName": "ScenarioMark",
+    "tags": [
+      "Manifold",
+      "Forecast Evaluation",
+      "Brier Score",
+      "Open Source"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "pricingDetails": "Free and open source under the MIT license.",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "supportedMarkets": [
+      "Manifold"
+    ],
+    "platform": [
+      "Web",
+      "Python CLI"
+    ],
+    "features": [
+      "Joins a dated forecast log to saved Manifold market data",
+      "Drops updates at or after close or resolution",
+      "First vs. last estimate comparison by Brier score",
+      "Optional 24-hour or seven-day lead time",
+      "Runs locally with no account or upload"
+    ],
+    "links": [
+      {
+        "label": "GitHub repository",
+        "url": "https://github.com/eric2003yuan-sys/scenariomark"
+      },
+      {
+        "label": "Format and checks",
+        "url": "https://github.com/eric2003yuan-sys/scenariomark/blob/v0.5.0/docs/markets.md"
+      }
+    ]
   }
 ]
