@@ -8447,5 +8447,37 @@
       "Historical Data and CSV Export"
     ],
     "apiAccess": "Yes. The public API needs no key and allows 100 requests per day per IP address, with attribution."
+  },
+  {
+    "id": "prediction-recap-trade-calculator",
+    "name": "Prediction Recap Trade Calculator",
+    "slug": "prediction-recap-trade-calculator",
+    "shortDescription": "Free calculator for two-leg positions across two prediction markets, showing each settlement outcome after fees.",
+    "description": "The Prediction Recap Trade Calculator works out a two-leg cross-market position, such as buying No on market A and Yes on market B. You enter both prices, the fees per pair and the number of pairs, and it shows the net result for all four settlement combinations, including cases where the two markets settle differently. It is a free web tool from Prediction Recap, a publication about prediction market settlements.",
+    "category": "Data & Analytics",
+    "url": "https://predictionrecap.com/calculator/",
+    "xUrl": "https://predictionrecap.com/calculator/",
+    "websiteName": "Prediction Recap",
+    "tags": [
+      "Calculator",
+      "Settlement",
+      "Fees",
+      "Cross-Market"
+    ],
+    "isPromoted": false,
+    "pricing": "Free",
+    "access": "Public",
+    "status": "active",
+    "addedDate": "2026-12-30",
+    "lastVerified": "2026-12-30",
+    "platform": [
+      "Web"
+    ],
+    "features": [
+      "Two-leg cross-market positions",
+      "All four settlement outcomes side by side",
+      "Fees per pair",
+      "Adjustable number of pairs"
+    ]
   }
 ]
