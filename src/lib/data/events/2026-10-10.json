@@ -1,0 +1,251 @@
+[
+  {
+    "id": "2026-10-10-matchr-verified-db2ae61",
+    "toolSlug": "matchr",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T10:01:20Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/db2ae617ee251138b5960092a34939614e26d85a",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-04",
+    "newValue": "2026-10-10",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-10-10-bot-for-kalshi-added-c8de39e",
+    "toolSlug": "bot-for-kalshi",
+    "occurredAt": "2026-10-07",
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Bot for Kalshi",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-10-foregate-field_changed-features-c8de39e",
+    "toolSlug": "foregate",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Sports Predictions",
+      "Real-world Events",
+      "Prize Pools",
+      "OKX Partnership",
+      "USDT Rewards"
+    ],
+    "newValue": [
+      "Sports Predictions",
+      "Real-world Events",
+      "Prize Pools"
+    ]
+  },
+  {
+    "id": "2026-10-10-foresee-field_changed-features-c8de39e",
+    "toolSlug": "foresee",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Social Predictions",
+      "Referral Rewards",
+      "Jupiter Integration",
+      "News & Crypto Markets",
+      "Token Incentives"
+    ],
+    "newValue": [
+      "Social Predictions",
+      "Jupiter Integration",
+      "News & Crypto Markets"
+    ]
+  },
+  {
+    "id": "2026-10-10-outcome-field_changed-features-c8de39e",
+    "toolSlug": "outcome",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "HIP-4 Native Outcomes",
+      "Leveraged Event Markets",
+      "Unified Margin With Perps",
+      "Low-Fee Taker Model",
+      "Liquidity Reward Programs"
+    ],
+    "newValue": [
+      "HIP-4 Native Outcomes",
+      "Leveraged Event Markets",
+      "Unified Margin With Perps",
+      "Low-Fee Taker Model"
+    ]
+  },
+  {
+    "id": "2026-10-10-polkamarkt-added-c8de39e",
+    "toolSlug": "polkamarkt",
+    "occurredAt": "2026-10-05",
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polkamarkt",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-10-polymarket-field_changed-features-c8de39e",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Binary Markets",
+      "Order Book",
+      "Limit Orders",
+      "AMM Pools",
+      "Permissionless Market Creation",
+      "Fiat On-ramp",
+      "Referral Program"
+    ],
+    "newValue": [
+      "Binary Markets",
+      "Order Book",
+      "Limit Orders",
+      "AMM Pools",
+      "Permissionless Market Creation",
+      "Fiat On-ramp"
+    ]
+  },
+  {
+    "id": "2026-10-10-polytale-status_changed-status-c8de39e",
+    "toolSlug": "polytale",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-10-10-polytrace-field_changed-features-c8de39e",
+    "toolSlug": "polytrace",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Tracked $1K+ fill activity",
+      "Outcome-level whale signals",
+      "Proxy-wallet performance evidence",
+      "Weekly whale-flow reports",
+      "Chrome extension"
+    ],
+    "newValue": [
+      "Whale Fill Tracking",
+      "Outcome-level whale signals",
+      "Proxy-wallet performance evidence",
+      "Weekly whale-flow reports",
+      "Chrome extension"
+    ]
+  },
+  {
+    "id": "2026-10-10-predict-fun-field_changed-features-c8de39e",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Yield-bearing Positions",
+      "Blast Points",
+      "Market Trading",
+      "Airdrop Potential"
+    ],
+    "newValue": [
+      "Yield-bearing Positions",
+      "Market Trading"
+    ]
+  },
+  {
+    "id": "2026-10-10-predicting-top-status_changed-status-c8de39e",
+    "toolSlug": "predicting-top",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-10-10-suimarket-field_changed-features-c8de39e",
+    "toolSlug": "suimarket",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Price Prediction Contests",
+      "Weekly Prize Pools",
+      "USDC Rewards",
+      "Crypto & Sports Markets"
+    ],
+    "newValue": [
+      "Crypto & Sports Markets"
+    ]
+  },
+  {
+    "id": "2026-10-10-sx-bet-field_changed-features-c8de39e",
+    "toolSlug": "sx-bet",
+    "occurredAt": null,
+    "observedAt": "2026-10-10T17:05:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8de39efad0cdb2d45ff5e0477c5fbb85eb13c50",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Peer-to-peer Sports Betting",
+      "Deep Liquidity",
+      "Non-custodial",
+      "Bet Mining Rewards",
+      "Low Fees"
+    ],
+    "newValue": [
+      "Peer-to-peer Sports Betting",
+      "Deep Liquidity",
+      "Non-custodial",
+      "Low Fees"
+    ]
+  }
+]

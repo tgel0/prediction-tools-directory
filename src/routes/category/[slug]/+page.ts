@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import tools from '$lib/data/tools.json';
 import categories from '$lib/data/categories.json';
 import { categoryToSlug, slugToCategory } from '$lib/data/schema';
+import { sortCategoryListings } from '$lib/data/listing-order';
 import type { PageLoad, EntryGenerator } from './$types';
 
 export const load: PageLoad = ({ params }) => {
@@ -12,12 +13,9 @@ export const load: PageLoad = ({ params }) => {
         throw error(404, 'Category not found');
     }
 
-    const filteredTools = tools.filter((tool) => tool.category === categoryName)
-        .sort((a, b) => {
-            if (a.isActive === false && b.isActive !== false) return 1;
-            if (a.isActive !== false && b.isActive === false) return -1;
-            return 0;
-        });
+    const filteredTools = sortCategoryListings(
+        tools.filter((tool) => tool.category === categoryName)
+    );
 
     const description = categories[categoryName] || `Discover the top-rated tools and resources in the ${categoryName} category specifically curated for the prediction market ecosystem.`;
 

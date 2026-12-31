@@ -1,0 +1,120 @@
+[
+  {
+    "id": "2026-12-24-probcall-field_changed-description-71afcd4",
+    "toolSlug": "probcall",
+    "occurredAt": null,
+    "observedAt": "2026-12-24T10:44:10+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/71afcd4ab468a097974458773d152b999b2f950c",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "ProbCall posts free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets through a Telegram channel and a free TradingView indicator. Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on a public record at probcall.com/record. Informational only, not financial advice.",
+    "newValue": "ProbCall posts free CALL or SKIP alerts for Polymarket's BTC 5-minute Up/Down markets through a Telegram channel and a free TradingView indicator. Each CALL is followed by WIN, LOSS or NO FILL, and every call is logged on a public record at probcall.com/record. It also offers a paid local desktop Trading Bot for Windows, macOS, and Linux. Informational only, not financial advice."
+  },
+  {
+    "id": "2026-12-24-probcall-field_changed-features-71afcd4",
+    "toolSlug": "probcall",
+    "occurredAt": null,
+    "observedAt": "2026-12-24T10:44:10+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/71afcd4ab468a097974458773d152b999b2f950c",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Telegram CALL or SKIP alerts",
+      "TradingView indicator",
+      "WIN, LOSS or NO FILL follow-up per CALL",
+      "Public record of every call"
+    ],
+    "newValue": [
+      "Telegram CALL or SKIP alerts",
+      "TradingView indicator",
+      "WIN, LOSS or NO FILL follow-up per CALL",
+      "Public record of every call",
+      "Optional paid desktop Trading Bot"
+    ]
+  },
+  {
+    "id": "2026-12-24-probcall-field_changed-platform-71afcd4",
+    "toolSlug": "probcall",
+    "occurredAt": null,
+    "observedAt": "2026-12-24T10:44:10+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/71afcd4ab468a097974458773d152b999b2f950c",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "platform",
+    "summary": "Platforms updated",
+    "oldValue": [
+      "Web",
+      "Telegram"
+    ],
+    "newValue": [
+      "Web",
+      "Telegram",
+      "Desktop"
+    ]
+  },
+  {
+    "id": "2026-12-24-probcall-field_changed-xHandle-71afcd4",
+    "toolSlug": "probcall",
+    "occurredAt": null,
+    "observedAt": "2026-12-24T10:44:10+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/71afcd4ab468a097974458773d152b999b2f950c",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xHandle",
+    "summary": "X handle updated",
+    "oldValue": "@ProbCall",
+    "newValue": "@Probcall"
+  },
+  {
+    "id": "2026-12-24-probcall-field_changed-xUrl-71afcd4",
+    "toolSlug": "probcall",
+    "occurredAt": null,
+    "observedAt": "2026-12-24T10:44:10+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/71afcd4ab468a097974458773d152b999b2f950c",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "xUrl",
+    "summary": "X profile link updated",
+    "oldValue": "https://x.com/ProbCall",
+    "newValue": "https://x.com/Probcall"
+  },
+  {
+    "id": "2026-12-24-probcall-pricing_changed-71afcd4",
+    "toolSlug": "probcall",
+    "occurredAt": null,
+    "observedAt": "2026-12-24T10:44:10+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/71afcd4ab468a097974458773d152b999b2f950c",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricing+pricingDetails",
+    "summary": "Pricing changed from Free to Freemium",
+    "oldValue": "Free",
+    "newValue": "Freemium"
+  },
+  {
+    "id": "2026-12-24-polyprop-calculators-added-ef5e940",
+    "toolSlug": "polyprop-calculators",
+    "occurredAt": "2026-12-24",
+    "observedAt": "2026-12-24T10:46:57+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/ef5e940cf52d6af7223e06ceafab392527938337",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyProp Calculators",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-24-edgeforager-added-50a5df3",
+    "toolSlug": "edgeforager",
+    "occurredAt": "2026-12-24",
+    "observedAt": "2026-12-24T18:10:34+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/50a5df3d4ef68d3c3259e83f3ed9be486d726602",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "EdgeForager",
+    "summary": "Added to the directory"
+  }
+]

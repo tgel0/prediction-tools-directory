@@ -1,0 +1,112 @@
+[
+  {
+    "id": "2026-01-28-bitquant-removed-5bddae0",
+    "toolSlug": "bitquant",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T14:02:05Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5bddae0effb185e44f421cfabdb02ece0adcaffc",
+    "verification": "automated",
+    "type": "removed",
+    "oldValue": "BitQuant",
+    "summary": "Removed from the directory"
+  },
+  {
+    "id": "2026-01-28-mantis-removed-5bddae0",
+    "toolSlug": "mantis",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T14:02:05Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5bddae0effb185e44f421cfabdb02ece0adcaffc",
+    "verification": "automated",
+    "type": "removed",
+    "oldValue": "MANTIS",
+    "summary": "Removed from the directory"
+  },
+  {
+    "id": "2026-01-28-precog-removed-5bddae0",
+    "toolSlug": "precog",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T14:02:05Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5bddae0effb185e44f421cfabdb02ece0adcaffc",
+    "verification": "automated",
+    "type": "removed",
+    "oldValue": "Precog",
+    "summary": "Removed from the directory"
+  },
+  {
+    "id": "2026-01-28-azuro-added-17c1bb5",
+    "toolSlug": "azuro",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T16:21:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Azuro",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-hedgehog-added-17c1bb5",
+    "toolSlug": "hedgehog",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T16:21:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Hedgehog",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-manifold-added-17c1bb5",
+    "toolSlug": "manifold",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T16:21:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Manifold",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-thales-added-17c1bb5",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T16:21:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Thales",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-zeitgeist-added-17c1bb5",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T16:21:08Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Zeitgeist",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-azuro-removed-2e9257e",
+    "toolSlug": "azuro",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T19:05:55Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2e9257e098550511787b522d24dac9fdce9eba01",
+    "verification": "automated",
+    "type": "removed",
+    "oldValue": "Azuro",
+    "summary": "Removed from the directory"
+  },
+  {
+    "id": "2026-01-28-thales-removed-2e9257e",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T19:05:55Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2e9257e098550511787b522d24dac9fdce9eba01",
+    "verification": "automated",
+    "type": "removed",
+    "oldValue": "Thales",
+    "summary": "Removed from the directory"
+  }
+]

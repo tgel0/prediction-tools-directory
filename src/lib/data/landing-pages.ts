@@ -1,7 +1,7 @@
 import toolsData from './tools.json';
-import { CATEGORIES, type Tool } from './schema';
+import { CATEGORIES, type Tool , isToolActive } from './schema';
 
-// Data-driven landing pages under /best/: one page per market (filtered from each
+// Data-driven landing pages under /compare/: one page per market (filtered from each
 // tool's supportedMarkets) and per use case (curated slug lists). Every
 // count, category breakdown and FAQ answer is computed from tools.json at build
 // time, so the pages cannot drift from the directory.
@@ -29,6 +29,7 @@ type UseCasePageConfig = {
 	slug: string;
 	title: string;
 	metaTitle: string;
+	metaDescription?: string;
 	/** One factual sentence describing the use case, shown before the generated count. */
 	lead: string;
 	toolSlugs: string[];
@@ -57,7 +58,7 @@ export type LandingPage = {
 	related: { href: string; label: string }[];
 };
 
-const isActive = (tool: Tool) => tool.status === 'active';
+const isActive = (tool: Tool) => isToolActive(tool);
 
 const plural = (n: number, one: string, many = one + 's') => n + ' ' + (n === 1 ? one : many);
 
@@ -170,7 +171,8 @@ const configs: LandingPageConfig[] = [
 		kind: 'use-case',
 		slug: 'prediction-market-aggregators',
 		title: 'Prediction Market Aggregators',
-		metaTitle: 'Prediction Market Aggregators: Compare Odds Across Venues',
+		metaTitle: 'Best Prediction Market Aggregators (2026) — Compare Kalshi & Polymarket Odds',
+		metaDescription: 'Compare the best prediction market aggregators in 2026 across Kalshi, Polymarket, and other venues. Browse cross-venue odds dashboards, terminals, and unified APIs.',
 		lead: 'Prediction market aggregators pull the same events from several venues, such as Polymarket and Kalshi, into one place, so you can compare odds, combine prices or trade across venues from a single interface or API.',
 		toolSlugs: [
 			'prediction-hunt',
@@ -334,7 +336,7 @@ function buildMarketPage(config: MarketPageConfig): LandingPage {
 	return {
 		config,
 		slug: config.slug,
-		url: SITE + '/best/' + config.slug,
+		url: SITE + '/compare/' + config.slug,
 		title: config.title,
 		metaTitle: config.metaTitle,
 		metaDescription:
@@ -420,10 +422,11 @@ function buildUseCasePage(config: UseCasePageConfig): LandingPage {
 	return {
 		config,
 		slug: config.slug,
-		url: SITE + '/best/' + config.slug,
+		url: SITE + '/compare/' + config.slug,
 		title: config.title,
 		metaTitle: config.metaTitle,
 		metaDescription:
+			config.metaDescription ??
 			active.length +
 			' ' +
 			config.title.replace(' & ', ' and ') +
@@ -452,7 +455,7 @@ export const landingPages = (): LandingPage[] => {
 	for (const page of pages) {
 		page.related = pages
 			.filter((other) => other.slug !== page.slug)
-			.map((other) => ({ href: '/best/' + other.slug, label: other.title }));
+			.map((other) => ({ href: '/compare/' + other.slug, label: other.title }));
 	}
 	return pages;
 };
@@ -460,8 +463,8 @@ export const landingPages = (): LandingPage[] => {
 export const landingPage = (slug: string): LandingPage | undefined =>
 	landingPages().find((page) => page.slug === slug);
 
-/** The /best/ pages whose tool cards include this tool (active members only), for links from tool pages. */
+/** The /compare/ pages whose tool cards include this tool (active members only), for links from tool pages. */
 export const landingLinksFor = (toolSlug: string): { href: string; label: string }[] =>
 	landingPages()
 		.filter((page) => page.tools.some((tool) => tool.slug === toolSlug))
-		.map((page) => ({ href: '/best/' + page.slug, label: page.title }));
+		.map((page) => ({ href: '/compare/' + page.slug, label: page.title }));

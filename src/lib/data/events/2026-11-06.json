@@ -1,0 +1,182 @@
+[
+  {
+    "id": "2026-11-06-limitless-field_changed-apiAccess-f5dd2c9",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "apiAccess",
+    "summary": "API access information added",
+    "newValue": "Yes. REST API and an official MCP server: an MCP client can read markets, order books and price history and propose orders, which are approved in the browser."
+  },
+  {
+    "id": "2026-11-06-limitless-field_changed-features-f5dd2c9",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Binary Contracts",
+      "Daily Payouts",
+      "Instant Settlement",
+      "No Liquidation Risk",
+      "No Hidden Fees",
+      "Custom Market Packs"
+    ],
+    "newValue": [
+      "Binary Contracts",
+      "Daily Payouts",
+      "Instant Settlement",
+      "No Liquidation Risk",
+      "No Hidden Fees",
+      "Custom Market Packs",
+      "MCP Server"
+    ]
+  },
+  {
+    "id": "2026-11-06-limitless-field_changed-platform-f5dd2c9",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "platform",
+    "summary": "Platforms updated",
+    "oldValue": [
+      "Web"
+    ],
+    "newValue": [
+      "Web",
+      "API",
+      "MCP"
+    ]
+  },
+  {
+    "id": "2026-11-06-melbo-added-f5dd2c9",
+    "toolSlug": "melbo",
+    "occurredAt": "2026-11-03",
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Melbo",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-11-06-okbet-field_changed-description-f5dd2c9",
+    "toolSlug": "okbet",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "The multiplatform prediction market platform with social and copy-trading features built into groups.",
+    "newValue": "The multiplatform prediction market platform with social and copy-trading features built into groups. NOTE: The host has returned 503 \"Service Suspended\" since November 2026, and the account has not posted since 26 February 2026."
+  },
+  {
+    "id": "2026-11-06-okbet-status_changed-status-f5dd2c9",
+    "toolSlug": "okbet",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-11-06-okbet-verified-f5dd2c9",
+    "toolSlug": "okbet",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-11-01",
+    "newValue": "2026-11-03",
+    "summary": "Listing verified"
+  },
+  {
+    "id": "2026-11-06-polydata-field_changed-description-f5dd2c9",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity.",
+    "newValue": "A comprehensive analytics platform for Polymarket that tracks volume, open interest, trader leaderboards, and wallet activity. It provides deep insights into the Polymarket ecosystem and builder activity. NOTE: The domain registration expired in November 2026 — polydata.cc now serves the registrar's renewal page and the HTTPS handshake fails."
+  },
+  {
+    "id": "2026-11-06-polydata-status_changed-status-f5dd2c9",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-11-06-predictfolio-field_changed-features-f5dd2c9",
+    "toolSlug": "predictfolio",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Top Trader Discovery",
+      "Real-time PnL",
+      "Performance Benchmarking",
+      "Editorial Coverage",
+      "Dashboards"
+    ],
+    "newValue": [
+      "Top Trader Discovery",
+      "Real-time PnL",
+      "Performance Benchmarking",
+      "Editorial Coverage",
+      "Dashboards",
+      "Pascal.trade Wallets",
+      "Yearly Activity Export (PDF/CSV)"
+    ]
+  },
+  {
+    "id": "2026-11-06-predictfolio-field_changed-supportedMarkets-f5dd2c9",
+    "toolSlug": "predictfolio",
+    "occurredAt": null,
+    "observedAt": "2026-11-06T21:12:13Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f5dd2c9b709c0e3f5eafb14a411ab11e0f4029e8",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "supportedMarkets",
+    "summary": "Supported markets updated",
+    "oldValue": [
+      "Polymarket"
+    ],
+    "newValue": [
+      "Polymarket",
+      "Pascal.trade"
+    ]
+  }
+]

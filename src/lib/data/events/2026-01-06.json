@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2026-01-06-kalshi-field_changed-description-3622431",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-01-06T17:05:36+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/36224319d4a307ea869380ea6e17897b5c5a06a7",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "The first federally regulated prediction market in the US. Trade on event contracts defined by the CFTC.",
+    "newValue": "The first federally regulated exchange in the United States dedicated specifically to trading on the outcome of real-world events. Regulated by the CFTC, Kalshi allows users to purchase 'event contracts' on everything from economic indicators to entertainment results."
+  },
+  {
+    "id": "2026-01-06-polymarket-field_changed-description-3622431",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-01-06T17:05:36+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/36224319d4a307ea869380ea6e17897b5c5a06a7",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "The world's largest decentralized prediction market. Trade on politics, crypto, sports, and more based on real-world events.",
+    "newValue": "A decentralized prediction market platform that enables individuals to speculate on the outcomes of future real-world events. Built on the Polygon blockchain, it offers transparent, peer-to-peer trading across politics, sports, and economics."
+  }
+]

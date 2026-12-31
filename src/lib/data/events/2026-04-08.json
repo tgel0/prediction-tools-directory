@@ -1,0 +1,47 @@
+[
+  {
+    "id": "2026-04-08-matchr-field_changed-description-ed54231",
+    "toolSlug": "matchr",
+    "occurredAt": null,
+    "observedAt": "2026-04-08T10:27:37Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/ed5423106019de31f5ea5a2be775b27fd7cd2034",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "shortDescription+description",
+    "summary": "Description updated"
+  },
+  {
+    "id": "2026-04-08-matchr-field_changed-tags-ed54231",
+    "toolSlug": "matchr",
+    "occurredAt": null,
+    "observedAt": "2026-04-08T10:27:37Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/ed5423106019de31f5ea5a2be775b27fd7cd2034",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Arbitrage",
+      "Routing",
+      "Best Price"
+    ],
+    "newValue": [
+      "Arbitrage",
+      "Routing",
+      "Best Price",
+      "Shut Down"
+    ]
+  },
+  {
+    "id": "2026-04-08-matchr-status_changed-status-ed54231",
+    "toolSlug": "matchr",
+    "occurredAt": null,
+    "observedAt": "2026-04-08T10:27:37Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/ed5423106019de31f5ea5a2be775b27fd7cd2034",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "newValue": "inactive",
+    "summary": "Marked as inactive"
+  }
+]

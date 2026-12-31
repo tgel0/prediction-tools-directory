@@ -25,8 +25,7 @@ const requiredStringFields = [
 	'shortDescription',
 	'description',
 	'category',
-	'url',
-	'xUrl'
+	'url'
 ];
 
 const errors = [];
@@ -88,6 +87,26 @@ for (const [index, tool] of tools.entries()) {
 
 	if (tool.category !== "" && !VALID_CATEGORIES.has(tool.category)) {
 		errors.push(`${label}: invalid category "${tool.category}"`);
+	}
+
+	if (tool.xHandle !== undefined) {
+		errors.push(`${label}: "xHandle" is deprecated; use "xUrl" only`);
+	}
+
+	if (tool.xUrl !== undefined) {
+		if (typeof tool.xUrl !== 'string' || tool.xUrl.trim().length === 0) {
+			errors.push(`${label}: "xUrl" must be a non-empty string when provided`);
+		} else {
+			try {
+				const parsedX = new URL(tool.xUrl);
+				const host = parsedX.hostname.replace(/^www\./, '').toLowerCase();
+				if (host !== 'x.com' && host !== 'twitter.com') {
+					errors.push(`${label}: "xUrl" must be an x.com or twitter.com URL (omit xUrl if the tool has no X account)`);
+				}
+			} catch {
+				errors.push(`${label}: "xUrl" must be a valid URL`);
+			}
+		}
 	}
 
 	for (const urlField of ['url', 'xUrl']) {
@@ -168,6 +187,9 @@ for (const [index, tool] of tools.entries()) {
 		errors.push(`${label}: invalid access "${tool.access}" — must be one of: ${[...VALID_ACCESS].join(', ')}`);
 	}
 
+	if (tool.acquiredBy !== undefined && (typeof tool.acquiredBy !== 'string' || !tool.acquiredBy.trim())) {
+		errors.push(`${label}: "acquiredBy" must be a non-empty string when provided`);
+	}
 	if (tool.status !== undefined && !VALID_STATUS.has(tool.status)) {
 		errors.push(`${label}: invalid status "${tool.status}" — must be one of: ${[...VALID_STATUS].join(', ')}`);
 	}

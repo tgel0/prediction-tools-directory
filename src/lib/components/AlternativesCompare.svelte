@@ -1,4 +1,7 @@
 <script lang="ts">
+	import ArticleHero from '$lib/components/ArticleHero.svelte';
+  import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
+  import BackToTop from '$lib/components/BackToTop.svelte';
 	import { toolBySlug, type AlternativesPage } from '$lib/data/alternatives';
 	import { categoryToSlug, type Tool } from '$lib/data/schema';
 
@@ -123,20 +126,22 @@
 	<nav class="flex mb-8 font-mono text-xs sm:text-sm tracking-tight" aria-label="Breadcrumb">
 		<ol class="flex items-center space-x-2 text-dim-gray">
 			<li>
-				<a href="/" class="hover:text-white transition-colors uppercase">HOME</a>
+				<a href="/" class="hover:text-white transition-colors">Home</a>
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<a href="/category/{categoryToSlug(subject.category)}" class="hover:text-white uppercase"
-					>COMPARE</a
+				<a href="/compare" class="hover:text-white uppercase"
+					>Compare</a
 				>
 			</li>
 			<li class="flex items-center space-x-2">
 				<span>/</span>
-				<span class="text-white uppercase">{subject.name} ALTERNATIVES</span>
+				<span class="text-white uppercase">{subject.name} alternatives</span>
 			</li>
 		</ol>
 	</nav>
+
+	<ArticleHero href="/compare/{page.slug}" />
 
 	<!-- Hero -->
 	<header class="space-y-5 py-6 mb-8 border-b border-terminal-slate pb-8">
@@ -180,6 +185,30 @@
 			<span>{page.sources.length} sources, listed at the bottom</span>
 		</div>
 	</header>
+
+  <ArticleGuideNav
+    verifiedDate={page.checked}
+    verifiedNote="{page.alternatives.length} alternatives compared"
+    summary={[
+      {
+        label: "Subject",
+        value: subject.name,
+        detail: `${subject.category} · ${subject.pricing ?? "Pricing unlisted"}`
+      },
+      {
+        label: "Alternatives",
+        value: `${page.alternatives.length} tools compared`,
+        detail: "Compared on pricing, venue coverage, and fit"
+      }
+    ]}
+    sections={[
+      { id: "table", label: "Side-by-side table", jump: true },
+      { id: "why", label: "When to pick each one" },
+      { id: "verdict", label: "The decision", jump: true },
+      { id: "subject", label: "Subject record" },
+      { id: "sources", label: "Sources" }
+    ]}
+  />
 
 	<!-- The comparison table -->
 	<section class="mb-12" aria-labelledby="table">
@@ -402,4 +431,7 @@
 			TELL US
 		</a>
 	</div>
+	<BackToTop />
+
+  <ArticleHero href={"/compare/" + page.slug} part="related" />
 </div>

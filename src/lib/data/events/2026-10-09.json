@@ -1,0 +1,15 @@
+[
+  {
+    "id": "2026-10-09-parsec-verified-e4aa3e1",
+    "toolSlug": "parsec",
+    "occurredAt": null,
+    "observedAt": "2026-10-09T10:01:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e4aa3e174a89869f4420c643519bb573d13bbbbb",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-03",
+    "newValue": "2026-10-09",
+    "summary": "Listing verified"
+  }
+]

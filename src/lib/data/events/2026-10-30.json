@@ -1,0 +1,26 @@
+[
+  {
+    "id": "2026-10-30-bot-for-kalshi-field_changed-description-9bae06c",
+    "toolSlug": "bot-for-kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-10-30T09:10:06Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/9bae06c53187599ea9d7961b375248854a1d49f1",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "description",
+    "summary": "Description updated",
+    "oldValue": "Bot for Kalshi turns plain-English Kalshi trading rules into inspectable workflows. Users review Paper activity before choosing live execution through their own Kalshi account. The hosted product is independent of Kalshi and requires a verified Kalshi account and API key, including for Paper trading.",
+    "newValue": "Bot for Kalshi turns plain-English Kalshi trading rules into inspectable workflows. Users review Paper activity before choosing live execution through their own Kalshi account. Paper trading runs on public market data and needs no Kalshi API key; a verified Kalshi account and API key are required only for live trading. The hosted product is independent of Kalshi."
+  },
+  {
+    "id": "2026-10-30-lucyd-added-58d28ac",
+    "toolSlug": "lucyd",
+    "occurredAt": "2026-10-27",
+    "observedAt": "2026-10-30T10:29:25Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/58d28acb0d8e077a14eeb58560af47f5c1d3008f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Lucyd",
+    "summary": "Added to the directory"
+  }
+]

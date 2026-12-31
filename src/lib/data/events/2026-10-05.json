@@ -1,0 +1,15 @@
+[
+  {
+    "id": "2026-10-05-rain-protocol-verified-603ae29",
+    "toolSlug": "rain-protocol",
+    "occurredAt": null,
+    "observedAt": "2026-10-05T10:00:43Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/603ae2908d6307a5c88fcdec39957def758d641a",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-09-30",
+    "newValue": "2026-10-05",
+    "summary": "Listing verified"
+  }
+]

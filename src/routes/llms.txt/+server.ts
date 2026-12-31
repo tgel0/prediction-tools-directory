@@ -1,6 +1,6 @@
 import tools from '$lib/data/tools.json';
 import categories from '$lib/data/categories.json';
-import { CATEGORIES, categoryToSlug, type Tool } from '$lib/data/schema';
+import { CATEGORIES, categoryToSlug, type Tool , isToolActive } from '$lib/data/schema';
 import { comparePairs } from '$lib/data/compare';
 import { alternativesPages } from '$lib/data/alternatives';
 import { BEST_OF_EDITION, CUSTOM_INDEX_EDITION } from '$lib/data/best-of';
@@ -17,7 +17,7 @@ const allTools = tools as unknown as Tool[];
 const categoryDescriptions: Record<string, string> = categories;
 
 // Only status "active" listings are offered to AI crawlers as usable tools.
-const isActive = (tool: Tool) => tool.status === 'active';
+const isActive = (tool: Tool) => isToolActive(tool);
 
 const oneLine = (text: string) => text.replace(/\s+/g, ' ').trim();
 
@@ -54,14 +54,16 @@ function buildLlmsTxt(): string {
     lines.push('');
 
     lines.push('## Guides and comparisons', '');
+    lines.push('- [Compare](' + SITE + '/compare): index of every comparison, alternatives page and best-of roundup.');
+    lines.push('- [Research](' + SITE + '/research): index of the research explainers.');
     lines.push(
-        '- [Best prediction market platforms (' + BEST_OF_EDITION + ')](' + SITE + '/best/prediction-market-platforms): sourced comparison of the leading venues.'
+        '- [Best prediction market platforms (' + BEST_OF_EDITION + ')](' + SITE + '/compare/prediction-market-platforms): sourced comparison of the leading venues.'
     );
     lines.push(
-        '- [Best custom index creation tools (' + CUSTOM_INDEX_EDITION + ')](' + SITE + '/best/custom-index-creation-tools): sourced guide to prediction market index builders.'
+        '- [Best custom index creation tools (' + CUSTOM_INDEX_EDITION + ')](' + SITE + '/compare/custom-index-creation-tools): sourced guide to prediction market index builders.'
     );
     lines.push(
-        '- [What are prediction markets?](' + SITE + '/learn/prediction-markets): sourced explainer on how prediction markets work and how they are regulated.'
+        '- [What are prediction markets?](' + SITE + '/research/prediction-markets): sourced explainer on how prediction markets work and how they are regulated.'
     );
     for (const pair of comparePairs()) {
         lines.push('- [' + pair.a.name + ' vs ' + pair.b.name + '](' + SITE + '/compare/' + pair.slug + '): side-by-side comparison.');
@@ -100,6 +102,9 @@ function buildLlmsTxt(): string {
 
     lines.push('## Optional', '');
     lines.push('- [Sitemap](' + SITE + '/sitemap.xml): every page on the site.');
+    lines.push(
+        '- [Directory history](' + SITE + '/data/events.json): dated events for each tool (added, status, pricing, access, verification and other listing changes), with the source and whether each was detected automatically or checked by hand.'
+    );
     lines.push(
         '- [Source code](https://github.com/tgel0/prediction-tools-directory): the open-source repository and tools.json dataset.'
     );

@@ -1,4 +1,22 @@
 {
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "newsletter",
+      "runtime": "nodejs22",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "*.log",
+        "lib/test",
+        "test"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" ci",
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ],
   "hosting": {
     "public": "build",
     "cleanUrls": true,
@@ -8,6 +26,136 @@
       "**/node_modules/**"
     ],
     "redirects": [
+      {
+        "source": "/best/prediction-market-aggregators",
+        "destination": "/compare/prediction-market-aggregators",
+        "type": 301
+      },
+      {
+        "source": "/best/prediction-market-aggregators/",
+        "destination": "/compare/prediction-market-aggregators",
+        "type": 301
+      },
+      {
+        "source": "/best/polymarket-tools",
+        "destination": "/compare/polymarket-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/polymarket-tools/",
+        "destination": "/compare/polymarket-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/kalshi-tools",
+        "destination": "/compare/kalshi-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/kalshi-tools/",
+        "destination": "/compare/kalshi-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/manifold-tools",
+        "destination": "/compare/manifold-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/manifold-tools/",
+        "destination": "/compare/manifold-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/polymarket-copy-trading-bots",
+        "destination": "/compare/polymarket-copy-trading-bots",
+        "type": 301
+      },
+      {
+        "source": "/best/polymarket-copy-trading-bots/",
+        "destination": "/compare/polymarket-copy-trading-bots",
+        "type": 301
+      },
+      {
+        "source": "/best/prediction-market-arbitrage-tools",
+        "destination": "/compare/prediction-market-arbitrage-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/prediction-market-arbitrage-tools/",
+        "destination": "/compare/prediction-market-arbitrage-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/whale-insider-trackers",
+        "destination": "/compare/whale-insider-trackers",
+        "type": 301
+      },
+      {
+        "source": "/best/whale-insider-trackers/",
+        "destination": "/compare/whale-insider-trackers",
+        "type": 301
+      },
+      {
+        "source": "/best/polymarket-api-data-tools",
+        "destination": "/compare/polymarket-api-data-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/polymarket-api-data-tools/",
+        "destination": "/compare/polymarket-api-data-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/prediction-market-platforms",
+        "destination": "/compare/prediction-market-platforms",
+        "type": 301
+      },
+      {
+        "source": "/best/prediction-market-platforms/",
+        "destination": "/compare/prediction-market-platforms",
+        "type": 301
+      },
+      {
+        "source": "/best/custom-index-creation-tools",
+        "destination": "/compare/custom-index-creation-tools",
+        "type": 301
+      },
+      {
+        "source": "/best/custom-index-creation-tools/",
+        "destination": "/compare/custom-index-creation-tools",
+        "type": 301
+      },
+      {
+        "source": "/best",
+        "destination": "/compare",
+        "type": 301
+      },
+      {
+        "source": "/learn",
+        "destination": "/research",
+        "type": 301
+      },
+      {
+        "source": "/learn/",
+        "destination": "/research",
+        "type": 301
+      },
+      {
+        "source": "/learn/prediction-markets",
+        "destination": "/research/prediction-markets",
+        "type": 301
+      },
+      {
+        "source": "/learn/prediction-markets/",
+        "destination": "/research/prediction-markets",
+        "type": 301
+      },
+      {
+        "source": "/best/",
+        "destination": "/compare",
+        "type": 301
+      },
       {
         "source": "/category/analytics",
         "destination": "/category/data-analytics",
@@ -157,6 +305,22 @@
         "source": "/category/infrastructure-%26-apis/",
         "destination": "/category/infrastructure-apis",
         "type": 301
+      }
+    ],
+    "rewrites": [
+      {
+        "source": "/api/subscribe",
+        "function": {
+          "functionId": "newsletter",
+          "region": "europe-west1"
+        }
+      },
+      {
+        "source": "/api/confirm",
+        "function": {
+          "functionId": "newsletter",
+          "region": "europe-west1"
+        }
       }
     ]
   }

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2026-01-19-copytrade-added-2e2b9e0",
+    "toolSlug": "copytrade",
+    "occurredAt": null,
+    "observedAt": "2026-01-19T17:05:51+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2e2b9e01002a571ddf6f033ee1e8ceeb84e1f60d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "CopyTrade",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-19-fireplace-added-2e2b9e0",
+    "toolSlug": "fireplace",
+    "occurredAt": null,
+    "observedAt": "2026-01-19T17:05:51+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2e2b9e01002a571ddf6f033ee1e8ceeb84e1f60d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Fireplace",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-19-pigeon-trade-added-2e2b9e0",
+    "toolSlug": "pigeon-trade",
+    "occurredAt": null,
+    "observedAt": "2026-01-19T17:05:51+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/2e2b9e01002a571ddf6f033ee1e8ceeb84e1f60d",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Pigeon",
+    "summary": "Added to the directory"
+  }
+]

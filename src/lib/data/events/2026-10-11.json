@@ -1,0 +1,15 @@
+[
+  {
+    "id": "2026-10-11-yinyang-verified-56f87de",
+    "toolSlug": "yinyang",
+    "occurredAt": null,
+    "observedAt": "2026-10-11T10:01:21Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/56f87de95e55befbd737b9e490f87998ece0c29f",
+    "verification": "automated",
+    "type": "verified",
+    "field": "lastVerified",
+    "oldValue": "2026-10-05",
+    "newValue": "2026-10-11",
+    "summary": "Listing verified"
+  }
+]

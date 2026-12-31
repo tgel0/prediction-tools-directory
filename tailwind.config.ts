@@ -6,21 +6,40 @@ export default {
   theme: {
     extend: {
       colors: {
-        'terminal-black': '#0C0C0C',
-        'terminal-dark': '#121212',
-        'terminal-slate': '#1E293B',
-        'neon-green': '#00FF41',
-        'neon-blue': '#00F0FF',
-        'gold': '#FFD700',
-        'dim-gray': '#4B5563',
+        // Neutral ground semantic tokens
+        bg: "var(--bg)",
+        "bg-sunken": "var(--bg-sunken)",
+        card: "var(--card)",
+        line: "var(--line)",
+        "line-strong": "var(--line-strong)",
+        fg: "var(--fg)",
+        "fg-2": "var(--fg-2)",
+        muted: "var(--muted)",
+        faint: "var(--faint)",
+        signal: "var(--signal)",
+        "signal-deep": "var(--signal-deep)",
+        "signal-wash": "var(--signal-wash)",
+        yes: "var(--yes)",
+        no: "var(--no)",
+        "inverse-bg": "var(--inverse-bg)",
+        "inverse-fg": "var(--inverse-fg)",
+
+        // Legacy token aliases mapped to Neutral ground so secondary pages inherit light/dark cleanly
+        "terminal-black": "var(--bg)",
+        "terminal-dark": "var(--card)",
+        "terminal-slate": "var(--line)",
+        "neon-green": "var(--signal-deep)",
+        "neon-blue": "var(--signal-deep)",
+        gold: "var(--signal)",
+        "dim-gray": "var(--muted)"
       },
       fontFamily: {
-        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', "Liberation Mono", "Courier New", 'monospace'],
-        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['"Geist"', "ui-sans-serif", "system-ui", "-apple-system", '"Segoe UI"', "sans-serif"],
+        mono: ['"Geist Mono"', "ui-monospace", '"SFMono-Regular"', "Menlo", "monospace"],
+        serif: ['"Instrument Serif"', '"Iowan Old Style"', "Georgia", "serif"]
       }
     }
   },
 
   plugins: []
 } as Config;
-

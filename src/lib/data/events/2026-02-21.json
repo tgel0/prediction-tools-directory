@@ -1,0 +1,79 @@
+[
+  {
+    "id": "2026-02-21-markium-added-a75f30d",
+    "toolSlug": "markium",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Markium",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-21-polynoob-added-a75f30d",
+    "toolSlug": "polynoob",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyNoob",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-21-polysimplr-added-a75f30d",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polysimplr",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-21-polyterminal-x-added-a75f30d",
+    "toolSlug": "polyterminal-x",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyTerminalX",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-21-prediedge-added-a75f30d",
+    "toolSlug": "prediedge",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Prediedge",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-21-robin-added-a75f30d",
+    "toolSlug": "robin",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Robin",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-02-21-tonyblairxbt-added-a75f30d",
+    "toolSlug": "tonyblairxbt",
+    "occurredAt": null,
+    "observedAt": "2026-02-21T09:01:22Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a75f30dcc09052225174fc1a493957fc3620bf0b",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "TonyBlairXBT",
+    "summary": "Added to the directory"
+  }
+]

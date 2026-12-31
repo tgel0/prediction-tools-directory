@@ -1,0 +1,79 @@
+[
+  {
+    "id": "2026-12-27-poly-sim-added-744d2dd",
+    "toolSlug": "poly-sim",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T16:38:56+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/744d2ddd9c72bd29586b17c6d700c299d56d57f5",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Poly-Sim",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-27-almanac-added-07f2073",
+    "toolSlug": "almanac",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T21:26:15+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/07f20734ec4c8c9c553524ae710a593c1ff7695f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Almanac",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-27-bagel-added-07f2073",
+    "toolSlug": "bagel",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T21:26:15+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/07f20734ec4c8c9c553524ae710a593c1ff7695f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Bagel",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-27-flipx-added-07f2073",
+    "toolSlug": "flipx",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T21:26:15+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/07f20734ec4c8c9c553524ae710a593c1ff7695f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "FlipX",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-27-polycop-added-07f2073",
+    "toolSlug": "polycop",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T21:26:15+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/07f20734ec4c8c9c553524ae710a593c1ff7695f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyCop",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-27-pots-added-07f2073",
+    "toolSlug": "pots",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T21:26:15+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/07f20734ec4c8c9c553524ae710a593c1ff7695f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "POTS",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-12-27-tailgate-added-07f2073",
+    "toolSlug": "tailgate",
+    "occurredAt": "2026-12-27",
+    "observedAt": "2026-12-27T21:26:15+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/07f20734ec4c8c9c553524ae710a593c1ff7695f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Tailgate",
+    "summary": "Added to the directory"
+  }
+]

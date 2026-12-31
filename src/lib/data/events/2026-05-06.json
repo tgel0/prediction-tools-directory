@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "2026-05-06-adjacent-news-field_changed-tags-5312af6",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "News",
+      "API",
+      "Context"
+    ],
+    "newValue": [
+      "News",
+      "API",
+      "Context",
+      "Forward-looking"
+    ]
+  },
+  {
+    "id": "2026-05-06-adjacent-news-pricing_changed-5312af6",
+    "toolSlug": "adjacent-news",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-arbbets-field_changed-tags-5312af6",
+    "toolSlug": "arbbets",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Arbitrage",
+      "Scanner",
+      "Positive EV"
+    ],
+    "newValue": [
+      "Arbitrage",
+      "Scanner",
+      "Positive EV",
+      "API"
+    ]
+  },
+  {
+    "id": "2026-05-06-arbbets-pricing_changed-5312af6",
+    "toolSlug": "arbbets",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-augur-field_changed-tags-5312af6",
+    "toolSlug": "augur",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Ethereum",
+      "Decentralized",
+      "Protocol"
+    ],
+    "newValue": [
+      "Ethereum",
+      "Decentralized",
+      "Protocol",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "2026-05-06-augur-pricing_changed-5312af6",
+    "toolSlug": "augur",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-azuro-field_changed-tags-5312af6",
+    "toolSlug": "azuro",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Infrastructure",
+      "Liquidity",
+      "DAO"
+    ],
+    "newValue": [
+      "Infrastructure",
+      "Liquidity",
+      "DAO",
+      "vAMM"
+    ]
+  },
+  {
+    "id": "2026-05-06-azuro-pricing_changed-5312af6",
+    "toolSlug": "azuro",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-betmoar-field_changed-tags-5312af6",
+    "toolSlug": "betmoar",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Trading Terminal",
+      "UMA Oracle",
+      "Trader Tracking"
+    ],
+    "newValue": [
+      "Trading Terminal",
+      "UMA Oracle",
+      "Trader Tracking",
+      "Discord Bot",
+      "News"
+    ]
+  },
+  {
+    "id": "2026-05-06-betmoar-pricing_changed-5312af6",
+    "toolSlug": "betmoar",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-betonwars-field_changed-tags-5312af6",
+    "toolSlug": "betonwars",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "OSINT",
+      "Geopolitics",
+      "War Predictions"
+    ],
+    "newValue": [
+      "OSINT",
+      "Geopolitics",
+      "War Predictions",
+      "Multi-source"
+    ]
+  },
+  {
+    "id": "2026-05-06-betonwars-pricing_changed-5312af6",
+    "toolSlug": "betonwars",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-brosonpm-field_changed-tags-5312af6",
+    "toolSlug": "brosonpm",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Stats",
+      "Win Rate",
+      "Whale Tracking"
+    ],
+    "newValue": [
+      "Stats",
+      "Win Rate",
+      "Whale Tracking",
+      "Trades"
+    ]
+  },
+  {
+    "id": "2026-05-06-brosonpm-pricing_changed-5312af6",
+    "toolSlug": "brosonpm",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-chance-field_changed-tags-5312af6",
+    "toolSlug": "chance",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Aggregator",
+      "Unified",
+      "Trading Terminal"
+    ],
+    "newValue": [
+      "Aggregator",
+      "Unified",
+      "Trading Terminal",
+      "Discovery"
+    ]
+  },
+  {
+    "id": "2026-05-06-chance-pricing_changed-5312af6",
+    "toolSlug": "chance",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-copytrade-field_changed-tags-5312af6",
+    "toolSlug": "copytrade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Copy Trading",
+      "Leaderboard",
+      "Automation"
+    ],
+    "newValue": [
+      "Copy Trading",
+      "Leaderboard",
+      "Automation",
+      "PnL"
+    ]
+  },
+  {
+    "id": "2026-05-06-copytrade-pricing_changed-5312af6",
+    "toolSlug": "copytrade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-fireplace-field_changed-tags-5312af6",
+    "toolSlug": "fireplace",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Aggregator",
+      "Social",
+      "News"
+    ],
+    "newValue": [
+      "Aggregator",
+      "Social",
+      "News",
+      "Community"
+    ]
+  },
+  {
+    "id": "2026-05-06-fireplace-pricing_changed-5312af6",
+    "toolSlug": "fireplace",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-forcazt-field_changed-tags-5312af6",
+    "toolSlug": "forcazt",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Aggregation",
+      "Routing",
+      "Cross-platform"
+    ],
+    "newValue": [
+      "Aggregation",
+      "Routing",
+      "Cross-platform",
+      "Analytics"
+    ]
+  },
+  {
+    "id": "2026-05-06-forcazt-pricing_changed-5312af6",
+    "toolSlug": "forcazt",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-forecast-trader-field_changed-tags-5312af6",
+    "toolSlug": "forecast-trader",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Regulated",
+      "US",
+      "TradFi"
+    ],
+    "newValue": [
+      "Regulated",
+      "US",
+      "TradFi",
+      "IBKR",
+      "Brokerage"
+    ]
+  },
+  {
+    "id": "2026-05-06-forecast-trader-pricing_changed-5312af6",
+    "toolSlug": "forecast-trader",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-goldsky-field_changed-tags-5312af6",
+    "toolSlug": "goldsky",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "API",
+      "Data",
+      "Infrastructure"
+    ],
+    "newValue": [
+      "API",
+      "Data",
+      "Infrastructure",
+      "Indexing"
+    ]
+  },
+  {
+    "id": "2026-05-06-goldsky-pricing_changed-5312af6",
+    "toolSlug": "goldsky",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-hashdive-field_changed-tags-5312af6",
+    "toolSlug": "hashdive",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Wallet Tracking",
+      "PnL",
+      "Research"
+    ],
+    "newValue": [
+      "Wallet Tracking",
+      "PnL",
+      "Research",
+      "Analytics"
+    ]
+  },
+  {
+    "id": "2026-05-06-hashdive-pricing_changed-5312af6",
+    "toolSlug": "hashdive",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-hedgehog-field_changed-tags-5312af6",
+    "toolSlug": "hedgehog",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Solana",
+      "Crypto",
+      "Fast Execution"
+    ],
+    "newValue": [
+      "Solana",
+      "Crypto",
+      "Fast Execution",
+      "Permissionless"
+    ]
+  },
+  {
+    "id": "2026-05-06-hedgehog-pricing_changed-5312af6",
+    "toolSlug": "hedgehog",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-kalshi-field_changed-tags-5312af6",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Regulated",
+      "US",
+      "Fiat"
+    ],
+    "newValue": [
+      "Regulated",
+      "US",
+      "Fiat",
+      "CFTC",
+      "Event Contracts"
+    ]
+  },
+  {
+    "id": "2026-05-06-kalshi-pricing_changed-5312af6",
+    "toolSlug": "kalshi",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-kalshinomics-field_changed-tags-5312af6",
+    "toolSlug": "kalshinomics",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "Filters",
+      "Curated Markets"
+    ],
+    "newValue": [
+      "Analytics",
+      "Filters",
+      "Curated Markets",
+      "Kalshi"
+    ]
+  },
+  {
+    "id": "2026-05-06-kalshinomics-pricing_changed-5312af6",
+    "toolSlug": "kalshinomics",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-kiyotaka-field_changed-tags-5312af6",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "AI",
+      "Analytics",
+      "Prediction Market"
+    ],
+    "newValue": [
+      "AI",
+      "Analytics",
+      "Prediction Market",
+      "Advance Trading"
+    ]
+  },
+  {
+    "id": "2026-05-06-kiyotaka-pricing_changed-5312af6",
+    "toolSlug": "kiyotaka",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-limitless-field_changed-tags-5312af6",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Crypto",
+      "Decentralized",
+      "Daily Payouts"
+    ],
+    "newValue": [
+      "Crypto",
+      "Decentralized",
+      "Daily Payouts",
+      "Base"
+    ]
+  },
+  {
+    "id": "2026-05-06-limitless-pricing_changed-5312af6",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-manifold-field_changed-tags-5312af6",
+    "toolSlug": "manifold",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Play Money",
+      "User Generated",
+      "Social"
+    ],
+    "newValue": [
+      "Play Money",
+      "User Generated",
+      "Social",
+      "Charity"
+    ]
+  },
+  {
+    "id": "2026-05-06-manifold-pricing_changed-5312af6",
+    "toolSlug": "manifold",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-markium-field_changed-tags-5312af6",
+    "toolSlug": "markium",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "Trading",
+      "Leaderboard"
+    ],
+    "newValue": [
+      "Analytics",
+      "Trading",
+      "Leaderboard",
+      "Watchlist"
+    ]
+  },
+  {
+    "id": "2026-05-06-markium-pricing_changed-5312af6",
+    "toolSlug": "markium",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-matchr-pricing_changed-5312af6",
+    "toolSlug": "matchr",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-matchr-status_changed-status-5312af6",
+    "toolSlug": "matchr",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "inactive",
+    "newValue": "shut-down",
+    "summary": "Status changed from inactive to shut down"
+  },
+  {
+    "id": "2026-05-06-nevua-markets-field_changed-tags-5312af6",
+    "toolSlug": "nevua-markets",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Alerts",
+      "Watchlist",
+      "Real-time"
+    ],
+    "newValue": [
+      "Alerts",
+      "Watchlist",
+      "Real-time",
+      "Multi-platform"
+    ]
+  },
+  {
+    "id": "2026-05-06-nevua-markets-pricing_changed-5312af6",
+    "toolSlug": "nevua-markets",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-oddpool-field_changed-tags-5312af6",
+    "toolSlug": "oddpool",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "Arbitrage",
+      "Aggregator"
+    ],
+    "newValue": [
+      "Analytics",
+      "Arbitrage",
+      "Aggregator",
+      "Whale"
+    ]
+  },
+  {
+    "id": "2026-05-06-oddpool-pricing_changed-5312af6",
+    "toolSlug": "oddpool",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-okbet-field_changed-tags-5312af6",
+    "toolSlug": "okbet",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Telegram",
+      "Social",
+      "Analytics"
+    ],
+    "newValue": [
+      "Telegram",
+      "Social",
+      "Analytics",
+      "Multi-platform"
+    ]
+  },
+  {
+    "id": "2026-05-06-okbet-pricing_changed-5312af6",
+    "toolSlug": "okbet",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-opinion-trade-field_changed-tags-5312af6",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Crypto",
+      "BNB Chain",
+      "DeFi"
+    ],
+    "newValue": [
+      "Crypto",
+      "BNB Chain",
+      "DeFi",
+      "AI Oracle"
+    ]
+  },
+  {
+    "id": "2026-05-06-opinion-trade-pricing_changed-5312af6",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-parsec-pricing_changed-5312af6",
+    "toolSlug": "parsec",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-parsec-status_changed-status-5312af6",
+    "toolSlug": "parsec",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "inactive",
+    "newValue": "shut-down",
+    "summary": "Status changed from inactive to shut down"
+  },
+  {
+    "id": "2026-05-06-pigeon-trade-field_changed-tags-5312af6",
+    "toolSlug": "pigeon-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "AI Quant",
+      "Auto-Trading",
+      "Strategies"
+    ],
+    "newValue": [
+      "AI Quant",
+      "Auto-Trading",
+      "Strategies",
+      "Portfolio"
+    ]
+  },
+  {
+    "id": "2026-05-06-pigeon-trade-pricing_changed-5312af6",
+    "toolSlug": "pigeon-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-pizzint-watch-field_changed-tags-5312af6",
+    "toolSlug": "pizzint-watch",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "OSINT",
+      "Alternative Data",
+      "Geopolitics"
+    ],
+    "newValue": [
+      "OSINT",
+      "Alternative Data",
+      "Geopolitics",
+      "Pizza Index"
+    ]
+  },
+  {
+    "id": "2026-05-06-pizzint-watch-pricing_changed-5312af6",
+    "toolSlug": "pizzint-watch",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-pmx-trade-field_changed-tags-5312af6",
+    "toolSlug": "pmx-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Telegram",
+      "Bot",
+      "Copy Trading"
+    ],
+    "newValue": [
+      "Telegram",
+      "Bot",
+      "Copy Trading",
+      "Mobile"
+    ]
+  },
+  {
+    "id": "2026-05-06-pmx-trade-pricing_changed-5312af6",
+    "toolSlug": "pmx-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polyalert-field_changed-tags-5312af6",
+    "toolSlug": "polyalert",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Alerts",
+      "Portfolio",
+      "Whale Tracking"
+    ],
+    "newValue": [
+      "Alerts",
+      "Portfolio",
+      "Whale Tracking",
+      "Paper Trading"
+    ]
+  },
+  {
+    "id": "2026-05-06-polyalert-pricing_changed-5312af6",
+    "toolSlug": "polyalert",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polycool-field_changed-tags-5312af6",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Wallet Tracking",
+      "Insiders",
+      "Copy Trading"
+    ],
+    "newValue": [
+      "Wallet Tracking",
+      "Insiders",
+      "Copy Trading",
+      "Mobile"
+    ]
+  },
+  {
+    "id": "2026-05-06-polycool-pricing_changed-5312af6",
+    "toolSlug": "polycool",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polydata-field_changed-tags-5312af6",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "Polymarket",
+      "Leaderboard"
+    ],
+    "newValue": [
+      "Analytics",
+      "Polymarket",
+      "Leaderboard",
+      "Volume"
+    ]
+  },
+  {
+    "id": "2026-05-06-polydata-pricing_changed-5312af6",
+    "toolSlug": "polydata",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polyfactual-field_changed-tags-5312af6",
+    "toolSlug": "polyfactual",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "AI Research",
+      "Market Intelligence",
+      "Risk Analysis"
+    ],
+    "newValue": [
+      "AI Research",
+      "Market Intelligence",
+      "Risk Analysis",
+      "Premium"
+    ]
+  },
+  {
+    "id": "2026-05-06-polyfactual-pricing_changed-5312af6",
+    "toolSlug": "polyfactual",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polym-trade-field_changed-tags-5312af6",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Trading Terminal",
+      "Mobile First",
+      "Advanced UI"
+    ],
+    "newValue": [
+      "Trading Terminal",
+      "Mobile First",
+      "Advanced UI",
+      "AI Insights"
+    ]
+  },
+  {
+    "id": "2026-05-06-polym-trade-pricing_changed-5312af6",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polymarket-field_changed-tags-5312af6",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Crypto",
+      "Decentralized",
+      "Polygon"
+    ],
+    "newValue": [
+      "Crypto",
+      "Decentralized",
+      "Polygon",
+      "Binary Markets",
+      "Real-world Events",
+      "AMM"
+    ]
+  },
+  {
+    "id": "2026-05-06-polymarket-pricing_changed-5312af6",
+    "toolSlug": "polymarket",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polynoob-field_changed-tags-5312af6",
+    "toolSlug": "polynoob",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Education",
+      "Guide",
+      "Beginner"
+    ],
+    "newValue": [
+      "Education",
+      "Guide",
+      "Beginner",
+      "Glossary"
+    ]
+  },
+  {
+    "id": "2026-05-06-polynoob-pricing_changed-5312af6",
+    "toolSlug": "polynoob",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polyrouter-field_changed-tags-5312af6",
+    "toolSlug": "polyrouter",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "API",
+      "Aggregator",
+      "Dev Tools"
+    ],
+    "newValue": [
+      "API",
+      "Aggregator",
+      "Dev Tools",
+      "Standardization"
+    ]
+  },
+  {
+    "id": "2026-05-06-polyrouter-pricing_changed-5312af6",
+    "toolSlug": "polyrouter",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polyscalping-field_changed-tags-5312af6",
+    "toolSlug": "polyscalping",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Scalping",
+      "Arbitrage",
+      "Alerts"
+    ],
+    "newValue": [
+      "Scalping",
+      "Arbitrage",
+      "Alerts",
+      "Spreads"
+    ]
+  },
+  {
+    "id": "2026-05-06-polyscalping-pricing_changed-5312af6",
+    "toolSlug": "polyscalping",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polysights-field_changed-tags-5312af6",
+    "toolSlug": "polysights",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "AI",
+      "Data Visualization"
+    ],
+    "newValue": [
+      "Analytics",
+      "AI",
+      "Data Visualization",
+      "Strategy"
+    ]
+  },
+  {
+    "id": "2026-05-06-polysights-pricing_changed-5312af6",
+    "toolSlug": "polysights",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polysimplr-field_changed-tags-5312af6",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Interface",
+      "AI",
+      "Chat"
+    ],
+    "newValue": [
+      "Interface",
+      "AI",
+      "Chat",
+      "Simplified"
+    ]
+  },
+  {
+    "id": "2026-05-06-polysimplr-pricing_changed-5312af6",
+    "toolSlug": "polysimplr",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polytale-field_changed-tags-5312af6",
+    "toolSlug": "polytale",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "AI",
+      "Twitter Agent",
+      "Research"
+    ],
+    "newValue": [
+      "AI",
+      "Twitter Agent",
+      "Research",
+      "Analysis"
+    ]
+  },
+  {
+    "id": "2026-05-06-polytale-pricing_changed-5312af6",
+    "toolSlug": "polytale",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-polyterminal-x-field_changed-tags-5312af6",
+    "toolSlug": "polyterminal-x",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Trading Terminal",
+      "Professional",
+      "Speed"
+    ],
+    "newValue": [
+      "Trading Terminal",
+      "Professional",
+      "Speed",
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-05-06-polyterminal-x-pricing_changed-5312af6",
+    "toolSlug": "polyterminal-x",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-predict-fun-field_changed-tags-5312af6",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Crypto",
+      "Blast L2",
+      "Yield"
+    ],
+    "newValue": [
+      "Crypto",
+      "Blast L2",
+      "Yield",
+      "Airdrop"
+    ]
+  },
+  {
+    "id": "2026-05-06-predict-fun-pricing_changed-5312af6",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-predictfolio-field_changed-tags-5312af6",
+    "toolSlug": "predictfolio",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Portfolio",
+      "Benchmarking",
+      "Tracking"
+    ],
+    "newValue": [
+      "Portfolio",
+      "Benchmarking",
+      "Tracking",
+      "Editorial"
+    ]
+  },
+  {
+    "id": "2026-05-06-predictfolio-pricing_changed-5312af6",
+    "toolSlug": "predictfolio",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-predicting-top-field_changed-tags-5312af6",
+    "toolSlug": "predicting-top",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Leaderboard",
+      "Cross-platform",
+      "Performance"
+    ],
+    "newValue": [
+      "Leaderboard",
+      "Cross-platform",
+      "Performance",
+      "PnL"
+    ]
+  },
+  {
+    "id": "2026-05-06-predicting-top-pricing_changed-5312af6",
+    "toolSlug": "predicting-top",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-prediction-hunt-field_changed-tags-5312af6",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Arbitrage",
+      "Aggregator",
+      "Multi-platform"
+    ],
+    "newValue": [
+      "Arbitrage",
+      "Aggregator",
+      "Multi-platform",
+      "Odds"
+    ]
+  },
+  {
+    "id": "2026-05-06-prediction-hunt-pricing_changed-5312af6",
+    "toolSlug": "prediction-hunt",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-predictshark-field_changed-tags-5312af6",
+    "toolSlug": "predictshark",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Analytics",
+      "Polymarket",
+      "Live Feed"
+    ],
+    "newValue": [
+      "Analytics",
+      "Polymarket",
+      "Live Feed",
+      "Trends"
+    ]
+  },
+  {
+    "id": "2026-05-06-predictshark-pricing_changed-5312af6",
+    "toolSlug": "predictshark",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-prediedge-field_changed-tags-5312af6",
+    "toolSlug": "prediedge",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Whale Tracking",
+      "Analytics",
+      "Signals"
+    ],
+    "newValue": [
+      "Whale Tracking",
+      "Analytics",
+      "Signals",
+      "Intelligence"
+    ]
+  },
+  {
+    "id": "2026-05-06-prediedge-pricing_changed-5312af6",
+    "toolSlug": "prediedge",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-probable-acquired-5312af6",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "acquired",
+    "field": "status",
+    "oldValue": "inactive",
+    "newValue": "acquired",
+    "summary": "Marked as acquired (successor: predict-fun)"
+  },
+  {
+    "id": "2026-05-06-probable-field_changed-tags-5312af6",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Crypto",
+      "BNB Chain",
+      "Zero Fees",
+      "Acquired"
+    ],
+    "newValue": [
+      "Crypto",
+      "BNB Chain",
+      "Zero Fees",
+      "Acquired",
+      "CLOB"
+    ]
+  },
+  {
+    "id": "2026-05-06-probable-pricing_changed-5312af6",
+    "toolSlug": "probable",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-probex-field_changed-tags-5312af6",
+    "toolSlug": "probex",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "AI",
+      "News",
+      "Analytics"
+    ],
+    "newValue": [
+      "AI",
+      "News",
+      "Analytics",
+      "Dashboard"
+    ]
+  },
+  {
+    "id": "2026-05-06-probex-pricing_changed-5312af6",
+    "toolSlug": "probex",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-robin-field_changed-tags-5312af6",
+    "toolSlug": "robin",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "DeFi",
+      "Yield",
+      "Automation"
+    ],
+    "newValue": [
+      "DeFi",
+      "Yield",
+      "Automation",
+      "Polymarket"
+    ]
+  },
+  {
+    "id": "2026-05-06-robin-pricing_changed-5312af6",
+    "toolSlug": "robin",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-sportstensor-field_changed-tags-5312af6",
+    "toolSlug": "sportstensor",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "AI",
+      "Bittensor",
+      "Sports",
+      "Decentralized"
+    ],
+    "newValue": [
+      "AI",
+      "Bittensor",
+      "Sports",
+      "Decentralized",
+      "Meta-model"
+    ]
+  },
+  {
+    "id": "2026-05-06-sportstensor-pricing_changed-5312af6",
+    "toolSlug": "sportstensor",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-stand-trade-field_changed-tags-5312af6",
+    "toolSlug": "stand-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Market Scanner",
+      "Opportunity Finder",
+      "Alpha Gen"
+    ],
+    "newValue": [
+      "Market Scanner",
+      "Opportunity Finder",
+      "Alpha Gen",
+      "Cross-platform"
+    ]
+  },
+  {
+    "id": "2026-05-06-stand-trade-pricing_changed-5312af6",
+    "toolSlug": "stand-trade",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-sx-bet-field_changed-tags-5312af6",
+    "toolSlug": "sx-bet",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Sports",
+      "Crypto",
+      "Exchange"
+    ],
+    "newValue": [
+      "Sports",
+      "Crypto",
+      "Exchange",
+      "Bet Mining"
+    ]
+  },
+  {
+    "id": "2026-05-06-sx-bet-pricing_changed-5312af6",
+    "toolSlug": "sx-bet",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-synthesis-field_changed-tags-5312af6",
+    "toolSlug": "synthesis",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Trading Terminal",
+      "Liquidity Analysis",
+      "Execution"
+    ],
+    "newValue": [
+      "Trading Terminal",
+      "Liquidity Analysis",
+      "Execution",
+      "Cross-platform"
+    ]
+  },
+  {
+    "id": "2026-05-06-synthesis-pricing_changed-5312af6",
+    "toolSlug": "synthesis",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-thales-field_changed-tags-5312af6",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "DeFi",
+      "Parimutuel",
+      "Optimism"
+    ],
+    "newValue": [
+      "DeFi",
+      "Parimutuel",
+      "Optimism",
+      "Chainlink"
+    ]
+  },
+  {
+    "id": "2026-05-06-thales-pricing_changed-5312af6",
+    "toolSlug": "thales",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-thetradefox-field_changed-tags-5312af6",
+    "toolSlug": "thetradefox",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Aggregator",
+      "Prime Brokerage",
+      "Leverage"
+    ],
+    "newValue": [
+      "Aggregator",
+      "Prime Brokerage",
+      "Leverage",
+      "Institutional"
+    ]
+  },
+  {
+    "id": "2026-05-06-thetradefox-pricing_changed-5312af6",
+    "toolSlug": "thetradefox",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-tonyblairxbt-field_changed-tags-5312af6",
+    "toolSlug": "tonyblairxbt",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Technical Analysis",
+      "Education",
+      "Commentary"
+    ],
+    "newValue": [
+      "Technical Analysis",
+      "Education",
+      "Commentary",
+      "Twitter"
+    ]
+  },
+  {
+    "id": "2026-05-06-tonyblairxbt-pricing_changed-5312af6",
+    "toolSlug": "tonyblairxbt",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  },
+  {
+    "id": "2026-05-06-zeitgeist-field_changed-tags-5312af6",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Polkadot",
+      "Decentralized",
+      "Futarchy"
+    ],
+    "newValue": [
+      "Polkadot",
+      "Decentralized",
+      "Futarchy",
+      "Parachain"
+    ]
+  },
+  {
+    "id": "2026-05-06-zeitgeist-pricing_changed-5312af6",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-05-06T16:51:40Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/5312af68ece6516d630dd52b1c9313388b8c7e07",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing details added"
+  }
+]

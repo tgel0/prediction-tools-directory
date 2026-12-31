@@ -1,0 +1,24 @@
+[
+  {
+    "id": "2026-10-16-glypse-added-311518f",
+    "toolSlug": "glypse",
+    "occurredAt": "2026-10-14",
+    "observedAt": "2026-10-16T14:00:57Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/311518fb8f7069d0a6ffa637ba7823bde52b6e2f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Glypse",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-16-oracle-markets-added-311518f",
+    "toolSlug": "oracle-markets",
+    "occurredAt": "2026-10-11",
+    "observedAt": "2026-10-16T14:00:57Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/311518fb8f7069d0a6ffa637ba7823bde52b6e2f",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Oracle Markets",
+    "summary": "Added to the directory"
+  }
+]

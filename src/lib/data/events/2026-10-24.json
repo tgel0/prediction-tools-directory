@@ -1,0 +1,290 @@
+[
+  {
+    "id": "2026-10-24-foregate-field_changed-features-e11a3d4",
+    "toolSlug": "foregate",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Sports Predictions",
+      "Real-world Events",
+      "Prize Pools"
+    ],
+    "newValue": [
+      "Sports Predictions",
+      "Real-world Events",
+      "Prize Pools",
+      "5-Minute Crypto Markets"
+    ]
+  },
+  {
+    "id": "2026-10-24-kalshinomics-status_changed-status-e11a3d4",
+    "toolSlug": "kalshinomics",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-10-24-limitless-field_changed-features-e11a3d4",
+    "toolSlug": "limitless",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Binary Contracts",
+      "Daily Payouts",
+      "Instant Settlement",
+      "No Liquidation Risk",
+      "No Hidden Fees"
+    ],
+    "newValue": [
+      "Binary Contracts",
+      "Daily Payouts",
+      "Instant Settlement",
+      "No Liquidation Risk",
+      "No Hidden Fees",
+      "Custom Market Packs"
+    ]
+  },
+  {
+    "id": "2026-10-24-macro-markets-added-e11a3d4",
+    "toolSlug": "macro-markets",
+    "occurredAt": "2026-10-23",
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Macro Markets",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-mktgap-added-e11a3d4",
+    "toolSlug": "mktgap",
+    "occurredAt": "2026-10-23",
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "MKTGAP",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-opinion-trade-pricing_changed-e11a3d4",
+    "toolSlug": "opinion-trade",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing information updated"
+  },
+  {
+    "id": "2026-10-24-outcome-field_changed-tags-e11a3d4",
+    "toolSlug": "outcome",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "tags",
+    "summary": "Tags updated",
+    "oldValue": [
+      "Hyperliquid",
+      "Prediction Markets",
+      "Crypto",
+      "Leveraged Outcomes",
+      "DeFi",
+      "On-Chain"
+    ],
+    "newValue": [
+      "Hyperliquid",
+      "Prediction Markets",
+      "Crypto",
+      "Leveraged Outcomes",
+      "DeFi",
+      "On-Chain",
+      "Sports"
+    ]
+  },
+  {
+    "id": "2026-10-24-polym-trade-field_changed-features-e11a3d4",
+    "toolSlug": "polym-trade",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Mobile-first Trading",
+      "Real-time Data",
+      "AI-powered Insights",
+      "Trend Analysis"
+    ],
+    "newValue": [
+      "Mobile-first Trading",
+      "Real-time Data",
+      "AI-powered Insights",
+      "Trend Analysis",
+      "Limit Orders (GTC/GTD/FAK/FOK)"
+    ]
+  },
+  {
+    "id": "2026-10-24-predict-fun-field_changed-features-e11a3d4",
+    "toolSlug": "predict-fun",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "features",
+    "summary": "Features updated",
+    "oldValue": [
+      "Yield-bearing Positions",
+      "Market Trading"
+    ],
+    "newValue": [
+      "Yield-bearing Positions",
+      "Market Trading",
+      "15-Minute Up/Down Markets"
+    ]
+  },
+  {
+    "id": "2026-10-24-predxy-added-e11a3d4",
+    "toolSlug": "predxy",
+    "occurredAt": "2026-10-23",
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Predxy",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-rain-protocol-status_changed-status-e11a3d4",
+    "toolSlug": "rain-protocol",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-10-24-strikeping-added-e11a3d4",
+    "toolSlug": "strikeping",
+    "occurredAt": "2026-10-23",
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "StrikePing",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-sx-bet-pricing_changed-e11a3d4",
+    "toolSlug": "sx-bet",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T08:12:39Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/e11a3d40bcfe1faa5939b18b2008d2e250aaaefb",
+    "verification": "automated",
+    "type": "pricing_changed",
+    "field": "pricingDetails",
+    "summary": "Pricing information updated"
+  },
+  {
+    "id": "2026-10-24-fireplace-status_changed-status-3fe7e87",
+    "toolSlug": "fireplace",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T09:51:15Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3fe7e87179b9dad31b4d70aabd2d2ddad0c22d09",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-10-24-pigeon-trade-status_changed-status-3fe7e87",
+    "toolSlug": "pigeon-trade",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T09:51:15Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3fe7e87179b9dad31b4d70aabd2d2ddad0c22d09",
+    "verification": "automated",
+    "type": "status_changed",
+    "field": "status",
+    "oldValue": "active",
+    "newValue": "shut-down",
+    "summary": "Status changed from active to shut down"
+  },
+  {
+    "id": "2026-10-24-polyedge-added-f9747ee",
+    "toolSlug": "polyedge",
+    "occurredAt": "2026-10-20",
+    "observedAt": "2026-10-24T10:09:18Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f9747ee8b06afbfecc1fd622ffa1e4519b412e78",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyEdge",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-polyorderbooks-added-f9747ee",
+    "toolSlug": "polyorderbooks",
+    "occurredAt": "2026-08-13",
+    "observedAt": "2026-10-24T10:09:18Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f9747ee8b06afbfecc1fd622ffa1e4519b412e78",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyOrderbooks",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-thinblimp-added-cfebf27",
+    "toolSlug": "thinblimp",
+    "occurredAt": "2026-10-23",
+    "observedAt": "2026-10-24T10:22:53Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/cfebf27dd2bcf000a9bb06eaeaa35dc2cf2db733",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "ThinBlimp",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-10-24-strikeping-field_changed-links-dc6ee28",
+    "toolSlug": "strikeping",
+    "occurredAt": null,
+    "observedAt": "2026-10-24T17:38:46Z",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/dc6ee28d94e74c41b719ca7486021cdd1b67a298",
+    "verification": "automated",
+    "type": "field_changed",
+    "field": "links",
+    "summary": "Links added",
+    "newValue": [
+      {
+        "label": "KXBTC15M shadow record",
+        "url": "https://strikeping.com/demo/kalshi-btc"
+      }
+    ]
+  }
+]
