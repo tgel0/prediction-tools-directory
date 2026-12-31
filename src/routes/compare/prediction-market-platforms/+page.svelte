@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from '$lib/social';
   import ArticleHero from '$lib/components/ArticleHero.svelte';
   import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
   import BackToTop from '$lib/components/BackToTop.svelte';
@@ -353,7 +354,9 @@
     content="Fees, market types, eligibility, liquidity and API access for the main platforms, each with a source and a date checked."
   />
   <meta property="og:url" content="https://predictiontools.directory/compare/prediction-market-platforms" />
-  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
   <!-- Twitter Card -->
@@ -364,7 +367,7 @@
     name="twitter:description"
     content="Same trade, four venues, with the arithmetic shown. Fees, access, liquidity and API access, checked {LAST_UPDATED}."
   />
-  <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 
   <!-- JSON-LD -->
   {@html `<script type="application/ld+json">${JSON.stringify({

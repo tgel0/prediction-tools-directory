@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { SOCIAL_IMAGE } from '$lib/social';
 	import ArticleHero from '$lib/components/ArticleHero.svelte';
   import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
   import BackToTop from '$lib/components/BackToTop.svelte';
@@ -104,7 +105,9 @@
 		content="Pricing notes, access, markets, platforms and eligibility for both, each with the date its record was last checked."
 	/>
 	<meta property="og:url" content="{SITE}/compare/{pair.slug}" />
-	<meta property="og:image" content="{SITE}/og-image.png" />
+	<meta property="og:image" content={SOCIAL_IMAGE} />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
 	<meta property="og:site_name" content="predictiontools.directory" />
 
 	<!-- Twitter Card -->
@@ -115,7 +118,7 @@
 		name="twitter:description"
 		content="The two directory records side by side, with the date each was last verified."
 	/>
-	<meta name="twitter:image" content="{SITE}/og-image.png" />
+	<meta name="twitter:image" content={SOCIAL_IMAGE} />
 
 	<!-- JSON-LD -->
 	{@html `<script type="application/ld+json">${JSON.stringify({

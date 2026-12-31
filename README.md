@@ -1,9 +1,11 @@
 # Prediction Tools Directory
 
-The definitive open-source index of tools, platforms, and analytics for the prediction market ecosystem.
+An independent open-source directory of prediction market tools. Discover, compare, and explore the ecosystem.
 
 ![License](https://img.shields.io/github/license/tgel0/prediction-tools-directory)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/PRs-welcome-FF4F1A.svg?style=flat-square)
+
+[![predictiontools.directory](https://predictiontools.directory/og-image.png?v=2)](https://predictiontools.directory)
 
 ## 🚀 About
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from "$lib/social";
   import SplitMark from "$lib/components/SplitMark.svelte";
 
   const colors = [
@@ -35,7 +36,11 @@
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content="https://predictiontools.directory/brand" />
-  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 </svelte:head>
 
 <div class="brand ng-wrap">

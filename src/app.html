@@ -4,7 +4,12 @@
 <head>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="theme-color" content="#F3F1EB" />
+	<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 	<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+	<link rel="manifest" href="/site.webmanifest" />
 	<link rel="alternate" type="application/rss+xml" title="predictiontools.directory" href="/rss.xml" />
 	<link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin />
 	<link rel="preload" href="/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin />
@@ -16,6 +21,7 @@
 				var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
 				var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
 				document.documentElement.dataset.theme = theme;
+				document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#0D0D0C' : '#F3F1EB');
 			} catch (e) {}
 			// Lets article covers hold their entrance animation until they are on screen.
 			// Without this class (no JS, or reduced motion) covers render in their final state.

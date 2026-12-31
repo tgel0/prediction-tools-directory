@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from '$lib/social';
   import type { LandingPage } from '$lib/data/landing-pages';
   import ToolCard from "$lib/components/ToolCard.svelte";
   import { categoryToSlug } from "$lib/data/schema";
@@ -16,14 +17,16 @@
   <meta property="og:title" content={landing.metaTitle} />
   <meta property="og:description" content={landing.metaDescription} />
   <meta property="og:url" content={landing.url} />
-  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@predictiontools" />
   <meta name="twitter:title" content={landing.metaTitle} />
   <meta name="twitter:description" content={landing.metaDescription} />
-  <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 
   {@html `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from "$lib/social";
   import toolsData from "$lib/data/tools.json";
   import GitHubIcon from "$lib/components/GitHubIcon.svelte";
 </script>
@@ -10,6 +11,11 @@
     content="Submit a prediction market tool, terminal, analytics dashboard, bot, or API to predictiontools.directory via GitHub pull request or issue."
   />
   <link rel="canonical" href="https://predictiontools.directory/submit" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 </svelte:head>
 
 <div class="ng-wrap py-10 sm:py-14">

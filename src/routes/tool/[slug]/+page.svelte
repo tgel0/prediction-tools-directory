@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from "$lib/social";
   import { onMount } from "svelte";
   import type { PageData } from "./$types";
   import { categoryToSlug, getXHandle, isToolInactive, type Tool } from "$lib/data/schema";
@@ -77,14 +78,16 @@
   <meta property="og:title" content={data.seoTitle} />
   <meta property="og:description" content={data.seoDescription} />
   <meta property="og:url" content={canonicalUrl} />
-  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@predictiontools" />
   <meta name="twitter:title" content={data.seoTitle} />
   <meta name="twitter:description" content={data.seoDescription} />
-  <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 
   {@html `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",

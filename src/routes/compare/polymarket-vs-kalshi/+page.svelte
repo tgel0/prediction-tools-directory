@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from '$lib/social';
   import ArticleHero from '$lib/components/ArticleHero.svelte';
   import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
   import BackToTop from '$lib/components/BackToTop.svelte';
@@ -341,7 +342,9 @@
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
   />
   <meta property="og:url" content="https://predictiontools.directory/compare/polymarket-vs-kalshi" />
-  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
   <!-- Twitter Card -->
@@ -352,7 +355,7 @@
     name="twitter:description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
   />
-  <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 
   <!-- JSON-LD -->
   {@html `<script type="application/ld+json">${JSON.stringify({

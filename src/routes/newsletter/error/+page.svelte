@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from "$lib/social";
   import { onMount } from "svelte";
   // Read on the client: the page is prerendered, so the query string isn't known at build time.
   let reason: string | null = null;
@@ -18,6 +19,11 @@
 <svelte:head>
   <title>Confirmation link problem — predictiontools.directory</title>
   <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 </svelte:head>
 
 <div class="ng-wrap py-10 sm:py-14">

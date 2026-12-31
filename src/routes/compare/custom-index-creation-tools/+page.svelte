@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from '$lib/social';
   import ArticleHero from '$lib/components/ArticleHero.svelte';
   import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
   import BackToTop from '$lib/components/BackToTop.svelte';
@@ -264,7 +265,9 @@
     content="One index provider, one self-serve builder, one institutional feed, and the APIs to build it yourself — with the pricing, coverage and access restrictions in the same table."
   />
   <meta property="og:url" content="https://predictiontools.directory/compare/custom-index-creation-tools" />
-  <meta property="og:image" content="https://predictiontools.directory/og-image.png" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:site_name" content="predictiontools.directory" />
 
   <!-- Twitter Card -->
@@ -275,7 +278,7 @@
     name="twitter:description"
     content="Calculating an index and holding one are different products. Here is who does which, at what price, in which countries."
   />
-  <meta name="twitter:image" content="https://predictiontools.directory/og-image.png" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 
   <!-- JSON-LD -->
   {@html `<script type="application/ld+json">${JSON.stringify({

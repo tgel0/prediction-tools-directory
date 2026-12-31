@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { SOCIAL_IMAGE } from "$lib/social";
   import { PRIVACY_LAST_UPDATED } from "$lib/legal";
 </script>
 
@@ -9,6 +10,11 @@
     content="Privacy policy for predictiontools.directory. We use cookie-free Plausible Analytics and collect no personal tracking data."
   />
   <link rel="canonical" href="https://predictiontools.directory/privacy" />
+  <meta property="og:image" content={SOCIAL_IMAGE} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={SOCIAL_IMAGE} />
 </svelte:head>
 
 <div class="ng-wrap py-10 sm:py-14">
