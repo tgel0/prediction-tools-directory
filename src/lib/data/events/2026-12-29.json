@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-12-29-gribstream-added-0cc6fdd",
+    "toolSlug": "gribstream",
+    "occurredAt": "2026-12-31",
+    "observedAt": "2026-12-29T13:43:07-03:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/pull/105",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "GribStream",
+    "summary": "Added to the directory"
+  },
+  {
     "id": "2026-12-29-willthishappen-added-8b99a19",
     "toolSlug": "willthishappen",
     "occurredAt": "2026-12-29",
