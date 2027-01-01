@@ -49,7 +49,7 @@
       label: 'Polymarket US Documentation — Fee Schedule',
       url: 'https://docs.polymarket.us/fees',
       date: '2026-12-04',
-      note: 'Tiered schedule effective exchange-wide from 21:45 ET on 2026-11-25; the 70% API taker rebate runs 2026-11-21 to 2026-12-31.'
+      note: 'Tiered schedule effective exchange-wide from 21:45 ET on 2026-11-25.'
     },
     {
       id: 'kalshi-fee-pdf',
@@ -229,7 +229,7 @@
       charge: 'Taker only',
       formula: 'contracts × Θ × price × (1 − price), Θ 0.0695–0.11 by 30-day taker volume',
       notes:
-        'App and web traders pay 0.11 below $10,000 of trailing 30-day taker volume, then 0.10, 0.09 and 0.0695 at $250,000 or more. API traders pay a flat 0.0695 with a 70% taker rebate through 2026-12-31. Maker rebates run 0.0035–0.0104 by tier. Schedule effective 2026-11-25.',
+        'App and web traders pay 0.11 below $10,000 of trailing 30-day taker volume, then 0.10, 0.09 and 0.0695 at $250,000 or more. API traders pay a flat 0.0695. Maker rebates run 0.0035–0.0104 by tier. Schedule effective 2026-11-25.',
       sources: ['pm-us-fees']
     },
     {
@@ -1279,7 +1279,7 @@
       </p>
       <p class="text-gray-400">
         <span class="text-white font-bold">What would change this answer:</span> fees. Polymarket US
-        replaced its fee schedule on 2026-11-25, its 70% API taker rebate lapses on 2026-12-31, and
+        replaced its fee schedule on 2026-11-25 and
         Kalshi last repriced on 2026-07-07 — so any comparison older than a quarter is worth
         re-checking. Access changes faster still: state blocks and country blocks have both moved
         during 2026.
