@@ -1,5 +1,16 @@
 [
   {
+    "id": "2026-07-22-polywise-added-109556f",
+    "toolSlug": "polywise",
+    "occurredAt": "2026-08-01",
+    "observedAt": "2026-08-01T15:29:36+02:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/109556f3189bd6b8a7502f5637a6ffa1139311ef",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Polywise",
+    "summary": "Added to the directory"
+  },
+  {
     "id": "2026-08-01-alphascope-added-20fee9f",
     "toolSlug": "alphascope",
     "occurredAt": "2026-07-21",

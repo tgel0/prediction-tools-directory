@@ -33,6 +33,28 @@
     "summary": "Removed from the directory"
   },
   {
+    "id": "2026-01-27-oddpool-added-3ffd3a8",
+    "toolSlug": "oddpool",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T15:03:03+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ffd3a864f927282f0d942bb1a5bd7eabdf0f47a",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Oddpool",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-27-sportstensor-added-3ffd3a8",
+    "toolSlug": "sportstensor",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T15:03:03+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ffd3a864f927282f0d942bb1a5bd7eabdf0f47a",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Sportstensor",
+    "summary": "Added to the directory"
+  },
+  {
     "id": "2026-01-28-azuro-added-17c1bb5",
     "toolSlug": "azuro",
     "occurredAt": null,
@@ -44,28 +66,6 @@
     "summary": "Added to the directory"
   },
   {
-    "id": "2026-01-28-hedgehog-added-17c1bb5",
-    "toolSlug": "hedgehog",
-    "occurredAt": null,
-    "observedAt": "2026-01-28T16:21:08Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "Hedgehog",
-    "summary": "Added to the directory"
-  },
-  {
-    "id": "2026-01-28-manifold-added-17c1bb5",
-    "toolSlug": "manifold",
-    "occurredAt": null,
-    "observedAt": "2026-01-28T16:21:08Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "Manifold",
-    "summary": "Added to the directory"
-  },
-  {
     "id": "2026-01-28-thales-added-17c1bb5",
     "toolSlug": "thales",
     "occurredAt": null,
@@ -74,17 +74,6 @@
     "verification": "automated",
     "type": "added",
     "newValue": "Thales",
-    "summary": "Added to the directory"
-  },
-  {
-    "id": "2026-01-28-zeitgeist-added-17c1bb5",
-    "toolSlug": "zeitgeist",
-    "occurredAt": null,
-    "observedAt": "2026-01-28T16:21:08Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "Zeitgeist",
     "summary": "Added to the directory"
   },
   {
@@ -108,5 +97,38 @@
     "type": "removed",
     "oldValue": "Thales",
     "summary": "Removed from the directory"
+  },
+  {
+    "id": "2026-01-28-hedgehog-added-17c1bb5",
+    "toolSlug": "hedgehog",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T20:08:38+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Hedgehog",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-manifold-added-17c1bb5",
+    "toolSlug": "manifold",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T20:08:38+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Manifold",
+    "summary": "Added to the directory"
+  },
+  {
+    "id": "2026-01-28-zeitgeist-added-17c1bb5",
+    "toolSlug": "zeitgeist",
+    "occurredAt": null,
+    "observedAt": "2026-01-28T20:08:38+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/17c1bb5aec7b2f52d21969a23cd983fb436c98b7",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Zeitgeist",
+    "summary": "Added to the directory"
   }
 ]

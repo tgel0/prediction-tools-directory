@@ -13,6 +13,17 @@
     "summary": "Status changed from active to inactive"
   },
   {
+    "id": "2026-12-18-polyquant-added-4386da5",
+    "toolSlug": "polyquant",
+    "occurredAt": "2026-12-19",
+    "observedAt": "2026-12-19T15:02:35+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/4386da567a51c480677e89c1c6a25c6ba5d5cdce",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "PolyQuant",
+    "summary": "Added to the directory"
+  },
+  {
     "id": "2026-12-19-polyquant-field_changed-description-e4345e1",
     "toolSlug": "polyquant",
     "occurredAt": null,
@@ -34,6 +45,17 @@
     "field": "pricing+pricingDetails",
     "summary": "Pricing recorded as Freemium",
     "newValue": "Freemium"
+  },
+  {
+    "id": "2026-12-18-rivo-added-39a002c",
+    "toolSlug": "rivo",
+    "occurredAt": "2026-12-19",
+    "observedAt": "2026-12-19T15:03:09+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/39a002c475b7af394dfaa9ed502521778c065194",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Rivo",
+    "summary": "Added to the directory"
   },
   {
     "id": "2026-12-19-rivo-field_changed-apiAccess-e4345e1",

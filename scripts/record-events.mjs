@@ -10,8 +10,8 @@
 // CI use (the deploy workflow on main runs this on every push):
 //   node scripts/record-events.mjs --push --before <sha> [--head HEAD] [--repo owner/name]
 //   Diffs tools.json between <sha> (github.event.before) and <head>, records the net change with the
-//   commit date of the last tools.json change in the push as observedAt and the merged PR (or commit)
-//   URL as source. Safe to re-run: changes that are already recorded are skipped.
+//   committer date of the last first-parent commit on main that changed tools.json as observedAt,
+//   and the pull request, issue (or commit) URL as source. Safe to re-run: changes that are already recorded are skipped.
 //
 // New events are written to src/lib/data/events/<day>.json. Re-running is safe: events whose id
 // already exists are skipped. A new "verified" event replaces the tool's previous "verified" event,
@@ -37,6 +37,7 @@ import {
 	readToolsAt,
 	writeEventFiles
 } from './lib/tool-events.mjs';
+import { parseCommitReference, resolveReferenceSource } from './lib/event-source.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(root);
@@ -85,7 +86,7 @@ const signature = (e) => [e.toolSlug, e.type, e.field ?? '', canon(e.oldValue), 
  * Work out the changes in a push and the metadata for its events.
  * Returns { before, after, meta, rangeShas, label } or null when there is nothing to diff.
  */
-function planPush() {
+async function planPush() {
 	const head = opt('--head') ?? 'HEAD';
 	const headSha = tryGit(['rev-parse', `${head}^{commit}`]);
 	if (!headSha) {
@@ -107,30 +108,23 @@ function planPush() {
 
 	const range = before ? tryGit(['rev-list', `${before}..${headSha}`]) : tryGit(['rev-list', headSha]);
 	const rangeShas = (range ?? '').split('\n').filter(Boolean);
-	// The commit in the push that last changed tools.json gives the commit date and a stable id.
-	// Prefer the non-merge commit that made the change (the PR branch commit) over the merge commit.
-	const touched = before
-		? tryGit(['log', '-1', '--no-merges', '--format=%H', `${before}..${headSha}`, '--', TOOLS_PATH]) ||
-			tryGit(['log', '-1', '--format=%H', `${before}..${headSha}`, '--', TOOLS_PATH])
-		: tryGit(['log', '-1', '--no-merges', '--format=%H', headSha, '--', TOOLS_PATH]) ||
-			tryGit(['log', '-1', '--format=%H', headSha, '--', TOOLS_PATH]);
-	const refCommit = touched || headSha;
-	const committerIso = tryGit(['log', '-1', '--format=%cI', refCommit]);
-	const day = berlinDay(committerIso);
-
-	// Source: the merged pull request when the push came from one, otherwise the commit.
-	const repo = opt('--repo') ?? process.env.GITHUB_REPOSITORY;
-	const repoUrl = repo ? `https://github.com/${repo}` : REPO_URL;
-	let pr = null;
-	for (const sha of [headSha, refCommit]) {
-		const subject = tryGit(['log', '-1', '--format=%s', sha]) ?? '';
-		const m = subject.match(/^Merge pull request #(\d+)\b/) ?? subject.match(/\(#(\d+)\)\s*$/);
-		if (m) {
-			pr = m[1];
+	// The latest first-parent commit on main that changed tools.json: a merge commit, a squash
+	// commit or a direct commit. Contributor commits on merged branches are never used for dating.
+	const firstParent = (tryGit(['log', '--first-parent', '--format=%H %P', before ? before + '..' + headSha : headSha]) ?? '')
+		.split('\n')
+		.filter(Boolean);
+	const blob = (sha) => (sha ? tryGit(['ls-tree', sha, '--', TOOLS_PATH]) ?? '' : '');
+	let touched = null;
+	for (const line of firstParent) {
+		const [sha, parent] = line.split(' ');
+		if (blob(sha) !== blob(parent)) {
+			touched = sha;
 			break;
 		}
 	}
-	const source = opt('--source') ?? (pr ? `${repoUrl}/pull/${pr}` : `${repoUrl}/commit/${refCommit}`);
+	const refCommit = touched || headSha;
+	const committerIso = tryGit(['log', '-1', '--format=%cI', refCommit]);
+	const day = berlinDay(committerIso);
 
 	const beforeTools = before ? readToolsAt(before) ?? [] : [];
 	const afterTools = readToolsAt(headSha);
@@ -138,6 +132,25 @@ function planPush() {
 		console.error(`Could not read ${TOOLS_PATH} at ${headSha}.`);
 		process.exit(1);
 	}
+	// Source: the pull request or issue referenced by the commit on main, otherwise the commit.
+	const repo = opt('--repo') ?? process.env.GITHUB_REPOSITORY;
+	const repoUrl = repo ? 'https://github.com/' + repo : REPO_URL;
+	const apiRepo = repo ?? REPO_URL.replace('https://github.com/', '');
+	let source = opt('--source');
+	if (!source) {
+		const fallback = repoUrl + '/commit/' + refCommit;
+		source = fallback;
+		const reference = parseCommitReference(tryGit(['log', '-1', '--format=%B', refCommit]) ?? '');
+		if (reference && diffTools(beforeTools, afterTools).length) {
+			source = await resolveReferenceSource(reference, {
+				repo: apiRepo,
+				repoUrl,
+				fallback,
+				token: process.env.GITHUB_TOKEN || process.env.GH_TOKEN
+			});
+		}
+	}
+
 	return {
 		beforeTools,
 		afterTools,
@@ -188,7 +201,7 @@ function planLocal() {
 	};
 }
 
-const plan = pushMode ? planPush() : planLocal();
+const plan = pushMode ? await planPush() : planLocal();
 const { beforeTools, afterTools, meta } = plan;
 
 let groups = diffTools(beforeTools, afterTools);
@@ -198,6 +211,13 @@ if (isBulkCategorySweep(groups)) {
 }
 const bulkIntroduced = bulkIntroducedFields(groups, beforeTools);
 const generated = groups.flatMap((g) => eventsForGroup(g, meta, { bulkIntroduced }));
+// Added events take their date from the listing's addedDate, which a contributor may have set before
+// the pull request was merged. The tool page shows occurredAt, so use the day the listing landed.
+if (pushMode) {
+	for (const ev of generated) {
+		if (ev.type === 'added') ev.occurredAt = meta.day;
+	}
+}
 
 const byDay = readEventFiles();
 const stored = [...byDay.values()].flat();

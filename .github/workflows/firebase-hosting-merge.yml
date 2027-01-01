@@ -12,6 +12,8 @@ on:
       - main
 permissions:
   contents: write
+  issues: read
+  pull-requests: read
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
@@ -24,6 +26,7 @@ jobs:
       - name: Record directory events for this push
         env:
           BEFORE_SHA: ${{ github.event.before }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/record-events.mjs --push --before "$BEFORE_SHA" --head HEAD
       - run: npm run ci
       - uses: FirebaseExtended/action-hosting-deploy@v0
@@ -33,6 +36,8 @@ jobs:
           channelId: live
           projectId: pred-tools-dir
       - name: Commit recorded events back to main
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           EVENTS=src/lib/data/events

@@ -253,7 +253,7 @@
     "toolSlug": "oxbow",
     "occurredAt": "2027-01-01",
     "observedAt": "2027-01-01T10:30:28+01:00",
-    "source": "https://github.com/tgel0/prediction-tools-directory/pull/108",
+    "source": "https://github.com/tgel0/prediction-tools-directory/issues/108",
     "verification": "automated",
     "type": "added",
     "newValue": "Oxbow",

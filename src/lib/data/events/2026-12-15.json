@@ -234,6 +234,17 @@
     "summary": "Listing verified"
   },
   {
+    "id": "2026-12-15-probscout-added-b3f8f8e",
+    "toolSlug": "probscout",
+    "occurredAt": "2026-12-15",
+    "observedAt": "2026-12-15T20:07:57+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b3f8f8e8519554f61e195f6c53df3914a62fc793",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "ProbScout",
+    "summary": "Added to the directory"
+  },
+  {
     "id": "2026-12-15-probscout-field_changed-xUrl-301b773",
     "toolSlug": "probscout",
     "occurredAt": null,
@@ -245,17 +256,6 @@
     "oldValue": "https://probscout.com/",
     "newValue": "https://x.com/ProbScout",
     "summary": "X profile link added"
-  },
-  {
-    "id": "2026-12-15-probscout-added-b3f8f8e",
-    "toolSlug": "probscout",
-    "occurredAt": "2026-12-15",
-    "observedAt": "2026-12-15T20:16:32+02:00",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/b3f8f8e8519554f61e195f6c53df3914a62fc793",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "ProbScout",
-    "summary": "Added to the directory"
   },
   {
     "id": "2026-12-15-jon-becker-prediction-market-analysis-added-96211d0",

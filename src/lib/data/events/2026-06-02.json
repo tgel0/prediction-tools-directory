@@ -2,8 +2,8 @@
   {
     "id": "2026-06-01-turbinefi-added-f2dd4a4",
     "toolSlug": "turbinefi",
-    "occurredAt": "2026-06-01",
-    "observedAt": "2026-05-31T22:32:26-07:00",
+    "occurredAt": "2026-06-02",
+    "observedAt": "2026-06-02T15:16:46+02:00",
     "source": "https://github.com/tgel0/prediction-tools-directory/commit/f2dd4a44e09676cf13452f87f658734a78a2242b",
     "verification": "automated",
     "type": "added",

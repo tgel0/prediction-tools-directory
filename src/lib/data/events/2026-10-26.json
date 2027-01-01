@@ -1,16 +1,5 @@
 [
   {
-    "id": "2026-10-26-predictionmarket-tools-added-a8a30fc",
-    "toolSlug": "predictionmarket-tools",
-    "occurredAt": "2026-10-25",
-    "observedAt": "2026-10-25T20:54:56-04:00",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/a8a30fcca3c990d4fdd485ea7d0fd43fa43e05ff",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "PredictionMarket.tools",
-    "summary": "Added to the directory"
-  },
-  {
     "id": "2026-10-26-strikeping-field_changed-links-33366ce",
     "toolSlug": "strikeping",
     "occurredAt": null,

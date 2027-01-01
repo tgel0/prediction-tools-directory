@@ -22,17 +22,6 @@
     "summary": "Added to the directory"
   },
   {
-    "id": "2026-01-27-oddpool-added-3ffd3a8",
-    "toolSlug": "oddpool",
-    "occurredAt": null,
-    "observedAt": "2026-01-27T16:12:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ffd3a864f927282f0d942bb1a5bd7eabdf0f47a",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "Oddpool",
-    "summary": "Added to the directory"
-  },
-  {
     "id": "2026-01-27-precog-added-3ffd3a8",
     "toolSlug": "precog",
     "occurredAt": null,
@@ -41,17 +30,6 @@
     "verification": "automated",
     "type": "added",
     "newValue": "Precog",
-    "summary": "Added to the directory"
-  },
-  {
-    "id": "2026-01-27-sportstensor-added-3ffd3a8",
-    "toolSlug": "sportstensor",
-    "occurredAt": null,
-    "observedAt": "2026-01-27T16:12:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/3ffd3a864f927282f0d942bb1a5bd7eabdf0f47a",
-    "verification": "automated",
-    "type": "added",
-    "newValue": "Sportstensor",
     "summary": "Added to the directory"
   }
 ]
