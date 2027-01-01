@@ -321,9 +321,9 @@
         "pricing": "Free",
         "pricingDetails": "Free real-time military tension indicator.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-03-10",
-        "lastVerified": "2026-12-14",
+        "lastVerified": "2027-01-01",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -2691,7 +2691,7 @@
         "name": "Foresee",
         "slug": "foresee",
         "shortDescription": "Social prediction layer on Solana powered by Jupiter and Polymarket.",
-        "description": "A prediction market on Solana where users can trade their beliefs on news, crypto, and events. Powered by Jupiter Exchange and Polymarket, Foresee acts as a social prediction layer where every trade is a belief about the future. Features referral volume campaigns with $SKR token rewards. Built during the Solana x Colosseum Cypherpunk Hackathon.",
+        "description": "A prediction market on Solana where users can trade their beliefs on news, crypto, and events. Powered by Jupiter Exchange and Polymarket, Foresee acts as a social prediction layer where every trade is a belief about the future. Features referral volume campaigns with $SKR token rewards. Built during the Solana x Colosseum Cypherpunk Hackathon. NOTE: Foresee announced its sunset on December 5, 2026. Users could close positions until December 20, 2026, after which liquidity would be removed.",
         "category": "Platforms",
         "url": "https://foresee.lol",
         "xUrl": "https://x.com/foreseelol",
@@ -2707,9 +2707,9 @@
         "pricing": "Free",
         "pricingDetails": "Free to trade. Solana gas fees apply. $SKR token rewards for referrals.",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-06-25",
-        "lastVerified": "2026-12-10",
+        "lastVerified": "2027-01-01",
         "blockchain": [
             "Solana"
         ],
@@ -3122,7 +3122,6 @@
         "description": "Grades any public Polymarket wallet on the prices it actually paid, collapsing correlated markets into independent events and shrinking small samples toward category baselines. A free checker returns one of three verdicts on whether a record is distinguishable from luck, and every alert the service has sent is graded in public afterwards, losses included.",
         "category": "Data & Analytics",
         "url": "https://www.overround.pro",
-        "xUrl": "https://x.com/OverroundPro",
         "websiteName": "OVERROUND",
         "tags": [
             "Wallet Analysis",
@@ -3135,9 +3134,9 @@
         "pricing": "Freemium",
         "pricingDetails": "Free leaderboard preview and wallet checker; alert subscription from $19/mo.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-09-21",
-        "lastVerified": "2026-12-10",
+        "lastVerified": "2027-01-01",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -3755,9 +3754,9 @@
         "pricing": "Paid",
         "pricingDetails": "Paid: $29/month plus applicable tax for the BTC/ETH/SOL spot-alert membership (Telegram, web, optional email). The BTC contract shadow record is free to inspect. No trade execution.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-10-23",
-        "lastVerified": "2026-12-11",
+        "lastVerified": "2027-01-01",
         "supportedMarkets": [
             "Kalshi"
         ],
@@ -4867,9 +4866,9 @@
         "pricing": "Freemium",
         "pricingDetails": "Free account: three analyses in total, no card. Paid passes from $5 for 24 hours, by crypto or card, paid once with no automatic renewal.",
         "access": "Public",
-        "status": "active",
+        "status": "inactive",
         "addedDate": "2026-12-02",
-        "lastVerified": "2026-12-12",
+        "lastVerified": "2027-01-01",
         "supportedMarkets": [
             "Polymarket"
         ],
@@ -5226,10 +5225,10 @@
         "id": "virgil",
         "name": "Virgil",
         "slug": "virgil",
-        "shortDescription": "Makes Polymarket's public trade record readable, on the web and iPhone.",
-        "description": "Every Polymarket fill is already public but hard to read, and Virgil turns that record into something followable: who bought, how much and at what price, split into whales, traders, your own edge and a live pulse. It covers Polymarket and Kalshi, ships as an iPhone app alongside the web product, and keeps a free tier with a 7-day trial of Virgil PRO.",
+        "shortDescription": "Makes Polymarket's public trade record readable on iPhone.",
+        "description": "Every Polymarket fill is already public but hard to read, and Virgil turns that record into something followable: who bought, how much and at what price, split into whales, traders, your own edge and a live pulse. It covers Polymarket and Kalshi, is available as an iPhone app, and keeps a free tier with a 7-day trial of Virgil PRO.",
         "category": "News & Signals",
-        "url": "https://www.virgilterminal.com/",
+        "url": "https://apps.apple.com/us/app/virgil-prediction-markets/id6807229179",
         "xUrl": "https://x.com/virgilmarkets",
         "tags": [
             "Polymarket",
@@ -5244,13 +5243,12 @@
         "access": "Public",
         "status": "active",
         "addedDate": "2026-12-07",
-        "lastVerified": "2026-12-13",
+        "lastVerified": "2027-01-01",
         "supportedMarkets": [
             "Polymarket",
             "Kalshi"
         ],
         "platform": [
-            "Web",
             "iOS"
         ],
         "features": [
@@ -8090,7 +8088,7 @@
         "name": "PolyCop",
         "slug": "polycop",
         "shortDescription": "Non-custodial Telegram bot for Polymarket copy trading, sniper orders and AFK trading.",
-        "description": "Non-custodial Telegram bot (@PolyCop_BOT) for real-time Polymarket wallet copy trading, sniper orders, and unattended (AFK) trading.",
+        "description": "Non-custodial Telegram bot (@PolyCop_BOT) for real-time Polymarket wallet copy trading, sniper orders, and unattended (AFK) trading. NOTE: PolyCop disabled trading on December 31, 2026 and closes on January 15, 2027. Users can still withdraw their funds and export their private keys until January 15, 2027.",
         "category": "AI Agents & Bots",
         "url": "https://polycopbot.com/",
         "xUrl": "https://x.com/PolyCop_Trader",
@@ -8105,9 +8103,9 @@
         "pricing": "Paid",
         "pricingDetails": "0.5% flat fee per trade",
         "access": "Public",
-        "status": "active",
+        "status": "shut-down",
         "addedDate": "2026-12-27",
-        "lastVerified": "2026-12-27",
+        "lastVerified": "2027-01-01",
         "supportedMarkets": [
             "Polymarket"
         ],
