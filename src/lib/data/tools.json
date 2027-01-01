@@ -8613,5 +8613,61 @@
                 "url": "https://www.oxbowlabs.io/docs"
             }
         ]
+    },
+    {
+        "id": "xanguard",
+        "name": "Xanguard",
+        "slug": "xanguard",
+        "shortDescription": "Sub-second Twitter/X WebSocket stream, REST API, and webhooks for breaking prediction-market catalysts.",
+        "description": "Xanguard delivers real-time Twitter/X posts, replies, quotes, deleted-post recovery, follow and profile changes, X Community activity, and image OCR over a low-latency B2B WebSocket stream, REST API, HMAC webhooks, and Telegram bots. Live 7-day B2B WebSocket latency telemetry is published hourly at xanguard.tech/speed.json (199 ms median, 99.9% under 1 second).",
+        "category": "Infrastructure & APIs",
+        "url": "https://xanguard.tech/b2b/prediction-markets/",
+        "websiteName": "Xanguard",
+        "tags": [
+            "Twitter/X",
+            "News",
+            "WebSocket",
+            "API",
+            "Alerts",
+            "MCP"
+        ],
+        "isPromoted": false,
+        "pricing": "Paid",
+        "pricingDetails": "Plans start at $49/month for 10 tracked handles. A free 24-hour trial is available on request.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web",
+            "API",
+            "Telegram"
+        ],
+        "features": [
+            "Sub-second B2B WebSocket stream for tracked Twitter/X handles (199 ms 7-day median)",
+            "Deleted-post recovery and screenshot/image OCR text extraction",
+            "Signed HMAC webhooks, REST API, and MIT MCP server",
+            "Profile, bio, follow, and X Community change monitoring",
+            "Hourly public latency telemetry at xanguard.tech/speed.json"
+        ],
+        "apiAccess": "Yes. Documented WebSocket, REST, and HMAC webhook API at docs.xanguard.tech with an MIT MCP server (verified 2027-01-01).",
+        "links": [
+            {
+                "label": "API Documentation",
+                "url": "https://docs.xanguard.tech"
+            },
+            {
+                "label": "Live Latency Telemetry (JSON)",
+                "url": "https://xanguard.tech/speed.json"
+            },
+            {
+                "label": "MCP Server (GitHub)",
+                "url": "https://github.com/xanguard-tech/xanguard-mcp-server"
+            }
+        ]
     }
 ]
