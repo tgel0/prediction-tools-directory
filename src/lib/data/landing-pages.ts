@@ -1,4 +1,5 @@
 import toolsData from './tools.json';
+import { BUILD_YEAR } from './year';
 import { CATEGORIES, type Tool , isToolActive } from './schema';
 
 // Data-driven landing pages under /compare/: one page per market (filtered from each
@@ -171,8 +172,8 @@ const configs: LandingPageConfig[] = [
 		kind: 'use-case',
 		slug: 'prediction-market-aggregators',
 		title: 'Prediction Market Aggregators',
-		metaTitle: 'Best Prediction Market Aggregators (2026) — Compare Kalshi & Polymarket Odds',
-		metaDescription: 'Compare the best prediction market aggregators in 2026 across Kalshi, Polymarket, and other venues. Browse cross-venue odds dashboards, terminals, and unified APIs.',
+		metaTitle: `Best Prediction Market Aggregators (${BUILD_YEAR}) — Compare Kalshi & Polymarket Odds`,
+		metaDescription: `Compare the best prediction market aggregators in ${BUILD_YEAR} across Kalshi, Polymarket, and other venues. Browse cross-venue odds dashboards, terminals, and unified APIs.`,
 		lead: 'Prediction market aggregators pull the same events from several venues, such as Polymarket and Kalshi, into one place, so you can compare odds, combine prices or trade across venues from a single interface or API.',
 		toolSlugs: [
 			'prediction-hunt',

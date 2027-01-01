@@ -1,4 +1,5 @@
 import toolsData from './tools.json';
+import { BUILD_YEAR } from './year';
 import { isToolActive, type Tool } from './schema';
 import { comparePairs } from './compare';
 import { alternativesPages } from './alternatives';
@@ -162,7 +163,7 @@ const COLLECTION_COPY: Record<string, { title: string; dek: string; kicker: stri
 	'prediction-market-aggregators': {
 		title: 'Best prediction market aggregators',
 		dek: 'Compare live odds and route trades across Kalshi, Polymarket and other venues from one view.',
-		kicker: 'Collection · 2026'
+		kicker: `Collection · ${BUILD_YEAR}`
 	},
 	'polymarket-tools': {
 		title: 'Best Polymarket tools',

@@ -1,5 +1,6 @@
 <script lang="ts">
   import { SOCIAL_IMAGE } from '$lib/social';
+  import { BUILD_YEAR } from '$lib/data/year';
   import ArticleHero from '$lib/components/ArticleHero.svelte';
   import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
   import BackToTop from '$lib/components/BackToTop.svelte';
@@ -48,7 +49,7 @@
       label: 'Polymarket US Documentation — Fee Schedule',
       url: 'https://docs.polymarket.us/fees',
       date: '2026-12-04',
-      note: 'Tiered schedule effective exchange-wide from 21:45 ET on 2026-11-25; the 70% API taker rebate runs 2026-11-21 to 2026-12-31.'
+      note: 'Tiered schedule effective exchange-wide from 21:45 ET on 2026-11-25.'
     },
     {
       id: 'kalshi-fee-pdf',
@@ -228,7 +229,7 @@
       charge: 'Taker only',
       formula: 'contracts × Θ × price × (1 − price), Θ 0.0695–0.11 by 30-day taker volume',
       notes:
-        'App and web traders pay 0.11 below $10,000 of trailing 30-day taker volume, then 0.10, 0.09 and 0.0695 at $250,000 or more. API traders pay a flat 0.0695 with a 70% taker rebate through 2026-12-31. Maker rebates run 0.0035–0.0104 by tier. Schedule effective 2026-11-25.',
+        'App and web traders pay 0.11 below $10,000 of trailing 30-day taker volume, then 0.10, 0.09 and 0.0695 at $250,000 or more. API traders pay a flat 0.0695. Maker rebates run 0.0035–0.0104 by tier. Schedule effective 2026-11-25.',
       sources: ['pm-us-fees']
     },
     {
@@ -327,7 +328,7 @@
 </script>
 
 <svelte:head>
-  <title>Polymarket vs Kalshi 2026: Which Is Better? | Prediction Tools</title>
+  <title>Polymarket vs Kalshi {BUILD_YEAR}: Which Is Better? | Prediction Tools</title>
   <meta
     name="description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
@@ -336,7 +337,7 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Polymarket vs Kalshi 2026: Which Is Better? | Prediction Tools" />
+  <meta property="og:title" content="Polymarket vs Kalshi {BUILD_YEAR}: Which Is Better? | Prediction Tools" />
   <meta
     property="og:description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
@@ -350,7 +351,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@predictiontools" />
-  <meta name="twitter:title" content="Polymarket vs Kalshi 2026: Which Is Better?" />
+  <meta name="twitter:title" content="Polymarket vs Kalshi {BUILD_YEAR}: Which Is Better?" />
   <meta
     name="twitter:description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
@@ -361,7 +362,7 @@
   {@html `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'Polymarket vs Kalshi 2026: which is better?',
+    headline: `Polymarket vs Kalshi ${BUILD_YEAR}: which is better?`,
     url: 'https://predictiontools.directory/compare/polymarket-vs-kalshi',
     description:
       'In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked.',
@@ -1278,7 +1279,7 @@
       </p>
       <p class="text-gray-400">
         <span class="text-white font-bold">What would change this answer:</span> fees. Polymarket US
-        replaced its fee schedule on 2026-11-25, its 70% API taker rebate lapses on 2026-12-31, and
+        replaced its fee schedule on 2026-11-25 and
         Kalshi last repriced on 2026-07-07 — so any comparison older than a quarter is worth
         re-checking. Access changes faster still: state blocks and country blocks have both moved
         during 2026.
