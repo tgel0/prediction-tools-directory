@@ -156,19 +156,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-12-polymarketbot-verified-f023b2a",
-    "toolSlug": "polymarketbot",
-    "occurredAt": null,
-    "observedAt": "2026-12-12T10:01:32Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/f023b2a781b0d37d8523da9adfc11ab5b508367e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-07",
-    "newValue": "2026-12-12",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-12-predictefy-verified-f023b2a",
     "toolSlug": "predictefy",
     "occurredAt": null,

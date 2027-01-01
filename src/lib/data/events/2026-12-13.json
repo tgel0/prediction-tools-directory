@@ -234,19 +234,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-13-virgil-verified-bfed2ea",
-    "toolSlug": "virgil",
-    "occurredAt": null,
-    "observedAt": "2026-12-13T10:01:48Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/bfed2eaaa67983e7f3926acd06eda7f0e4d7029e",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-06",
-    "newValue": "2026-12-13",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-13-science-markets-added-e398614",
     "toolSlug": "science-markets",
     "occurredAt": "2026-12-07",

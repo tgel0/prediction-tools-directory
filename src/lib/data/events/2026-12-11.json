@@ -156,19 +156,6 @@
     "summary": "Listing verified"
   },
   {
-    "id": "2026-12-11-strikeping-verified-c8d8ebd",
-    "toolSlug": "strikeping",
-    "occurredAt": null,
-    "observedAt": "2026-12-11T10:01:42Z",
-    "source": "https://github.com/tgel0/prediction-tools-directory/commit/c8d8ebd03cd7d8ea7ac437c5c51317719eebc9d8",
-    "verification": "automated",
-    "type": "verified",
-    "field": "lastVerified",
-    "oldValue": "2026-12-06",
-    "newValue": "2026-12-11",
-    "summary": "Listing verified"
-  },
-  {
     "id": "2026-12-11-synpath-verified-c8d8ebd",
     "toolSlug": "synpath",
     "occurredAt": null,
