@@ -1,4 +1,5 @@
 import toolsData from './tools.json';
+import { BUILD_YEAR } from './year';
 import type { Tool } from './schema';
 
 const tools = toolsData as unknown as Tool[];
@@ -52,7 +53,7 @@ const pages: AlternativesPage[] = [
 	{
 		slug: 'predictengine-alternatives',
 		subjectSlug: 'predictengine',
-		title: 'PredictEngine Alternatives 2026: 4 Tools That Fit Different Jobs',
+		title: `PredictEngine Alternatives ${BUILD_YEAR}: 4 Tools That Fit Different Jobs`,
 		description:
 			'PredictEngine hosts no-code bots on Polymarket, Limitless and Predict.fun and charges 2% a trade near 50¢. Four alternatives, compared on fees and venues.',
 		headingTail: 'alternatives',
@@ -199,7 +200,7 @@ const pages: AlternativesPage[] = [
 	{
 		slug: 'predictefy-alternatives',
 		subjectSlug: 'predictefy',
-		title: 'Predictefy Alternatives 2026: Unified APIs, Order-Book Data and Executable Arbitrage',
+		title: `Predictefy Alternatives ${BUILD_YEAR}: Unified APIs, Order-Book Data and Executable Arbitrage`,
 		description:
 			'Predictefy normalises 16 venues behind one API and gates arbitrage on live depth and fees. Four alternatives, compared on venues, fees and data access.',
 		headingTail: 'alternatives',

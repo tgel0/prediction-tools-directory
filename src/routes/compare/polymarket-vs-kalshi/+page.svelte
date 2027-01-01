@@ -1,5 +1,6 @@
 <script lang="ts">
   import { SOCIAL_IMAGE } from '$lib/social';
+  import { BUILD_YEAR } from '$lib/data/year';
   import ArticleHero from '$lib/components/ArticleHero.svelte';
   import ArticleGuideNav from '$lib/components/ArticleGuideNav.svelte';
   import BackToTop from '$lib/components/BackToTop.svelte';
@@ -327,7 +328,7 @@
 </script>
 
 <svelte:head>
-  <title>Polymarket vs Kalshi 2026: Which Is Better? | Prediction Tools</title>
+  <title>Polymarket vs Kalshi {BUILD_YEAR}: Which Is Better? | Prediction Tools</title>
   <meta
     name="description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
@@ -336,7 +337,7 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Polymarket vs Kalshi 2026: Which Is Better? | Prediction Tools" />
+  <meta property="og:title" content="Polymarket vs Kalshi {BUILD_YEAR}: Which Is Better? | Prediction Tools" />
   <meta
     property="og:description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
@@ -350,7 +351,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@predictiontools" />
-  <meta name="twitter:title" content="Polymarket vs Kalshi 2026: Which Is Better?" />
+  <meta name="twitter:title" content="Polymarket vs Kalshi {BUILD_YEAR}: Which Is Better?" />
   <meta
     name="twitter:description"
     content="In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked."
@@ -361,7 +362,7 @@
   {@html `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'Polymarket vs Kalshi 2026: which is better?',
+    headline: `Polymarket vs Kalshi ${BUILD_YEAR}: which is better?`,
     url: 'https://predictiontools.directory/compare/polymarket-vs-kalshi',
     description:
       'In the US, Kalshi is cheaper below $10k a month: $1.75 vs $2.75 per 100 contracts at 50¢. Outside the US, Polymarket is cheaper but often blocked.',
