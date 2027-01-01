@@ -247,5 +247,16 @@
     "oldValue": "2026-12-13",
     "newValue": "2027-01-01",
     "summary": "Listing verified"
+  },
+  {
+    "id": "2027-01-01-oxbow-added-8a4f593",
+    "toolSlug": "oxbow",
+    "occurredAt": "2027-01-01",
+    "observedAt": "2027-01-01T10:30:28+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/pull/108",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Oxbow",
+    "summary": "Added to the directory"
   }
 ]
