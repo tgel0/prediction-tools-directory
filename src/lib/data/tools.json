@@ -8559,5 +8559,59 @@
                 "url": "https://gribstream.com/models"
             }
         ]
+    },
+    {
+        "id": "oxbow",
+        "name": "Oxbow",
+        "slug": "oxbow",
+        "shortDescription": "Shows how much money from wallets with strong track records backs each side of a prediction market.",
+        "description": "Oxbow Labs rates prediction market wallets by track record and shows, for each side of an upcoming market, how much money from well-rated wallets holds it, from how many wallets, and whether that conviction is Forming, Firming or Firm. The data comes through a hosted MCP server for AI agents, an API and a terminal app. The open beta covers soccer and esports (CS2, Dota 2 and League of Legends). It is data only and cannot place orders.",
+        "category": "Data & Analytics",
+        "url": "https://www.oxbowlabs.io",
+        "xUrl": "https://x.com/oxbowlab",
+        "websiteName": "Oxbow Labs",
+        "tags": [
+            "Polymarket",
+            "Wallet Analytics",
+            "Smart Money",
+            "Sports",
+            "Esports",
+            "MCP",
+            "API",
+            "AI Agents"
+        ],
+        "isPromoted": false,
+        "pricing": "Free",
+        "pricingDetails": "Free during the open beta with 100,000 credits per month. An API key requires an email sign-up.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2027-01-01",
+        "lastVerified": "2027-01-01",
+        "supportedMarkets": [
+            "Polymarket"
+        ],
+        "platform": [
+            "Web",
+            "API",
+            "MCP"
+        ],
+        "features": [
+            "Wallets rated by track record",
+            "Rated money and wallet counts for each market side",
+            "Forming, Firming and Firm conviction stages",
+            "Hosted MCP server for AI agents",
+            "One key for MCP, API and terminal app"
+        ],
+        "apiAccess": "REST API and a hosted MCP server authenticated with an API key. Read-only: no order placement.",
+        "links": [
+            {
+                "label": "MCP setup",
+                "url": "https://www.oxbowlabs.io/mcp"
+            },
+            {
+                "label": "Documentation",
+                "url": "https://www.oxbowlabs.io/docs"
+            }
+        ]
     }
 ]
