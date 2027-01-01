@@ -258,5 +258,16 @@
     "type": "added",
     "newValue": "Oxbow",
     "summary": "Added to the directory"
+  },
+  {
+    "id": "2027-01-01-xanguard-added-2199eb9",
+    "toolSlug": "xanguard",
+    "occurredAt": "2027-01-01",
+    "observedAt": "2027-01-01T18:23:06+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/pull/109",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "Xanguard",
+    "summary": "Added to the directory"
   }
 ]
