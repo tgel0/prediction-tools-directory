@@ -8669,5 +8669,62 @@
                 "url": "https://github.com/xanguard-tech/xanguard-mcp-server"
             }
         ]
+    },
+    {
+        "id": "terrycalls",
+        "name": "TerryCalls",
+        "slug": "terrycalls",
+        "shortDescription": "Live dashboard and scored calls for Polymarket US's 5-minute, 15-minute and hourly Up/Down markets.",
+        "description": "TerryCalls tracks the short Up/Down windows on Polymarket US across 12 markets (Bitcoin, Ethereum, Solana, XRP, Dogecoin, BNB, Hyperliquid, Zcash, gold, silver, crude oil and natural gas). For each window it shows the price to beat, the time left and the order book, plus a public call on every Bitcoin window that is scored against the official result. Polymarket US is the main data source. Kalshi is covered through a side-by-side price comparison and guides. It also publishes an open study of 20,830 Bitcoin windows and offers a JSON API and a read-only MCP server. Its web Terminal (https://terrycalls.com/terminal/) is in a testing phase.",
+        "category": "Data & Analytics",
+        "url": "https://terrycalls.com/bitcoin-up-or-down",
+        "xUrl": "https://x.com/TerryCallsBTC",
+        "tags": [
+            "Bitcoin",
+            "Crypto",
+            "Data",
+            "Research",
+            "API",
+            "MCP"
+        ],
+        "isPromoted": false,
+        "pricing": "Freemium",
+        "pricingDetails": "Site is free. Free API key (60 requests/min, 10,000/day); Unlimited API $10/month adds websocket and webhooks. MCP: 300 free answers/month, then $5 for 2,500 or $9/month for 10,000.",
+        "access": "Public",
+        "status": "active",
+        "addedDate": "2027-01-02",
+        "lastVerified": "2027-01-02",
+        "supportedMarkets": [
+            "Polymarket",
+            "Kalshi"
+        ],
+        "platform": [
+            "Web",
+            "API",
+            "MCP"
+        ],
+        "features": [
+            "Live 5m/15m/hourly windows with price to beat and order book",
+            "Scored public calls on every Bitcoin window",
+            "Open study of 20,830 Bitcoin windows",
+            "Kalshi vs Polymarket price comparison",
+            "JSON API with free keys (websocket and webhooks on paid)",
+            "Read-only MCP server"
+        ],
+        "apiAccess": "REST API with free keys, documented at terrycalls.com/developers, plus an MCP server at terrycalls.com/api/mcp.",
+        "links": [
+            {
+                "label": "API & MCP Docs",
+                "url": "https://terrycalls.com/developers"
+            },
+            {
+                "label": "Kalshi vs Polymarket",
+                "url": "https://terrycalls.com/tools/kalshi-vs-polymarket"
+            },
+            {
+                "label": "Kalshi 5-minute Bitcoin guide",
+                "url": "https://terrycalls.com/guides/kalshi-5-minute-bitcoin"
+            }
+        ]
     }
 ]
