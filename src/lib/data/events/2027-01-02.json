@@ -1,0 +1,13 @@
+[
+  {
+    "id": "2027-01-02-terrycalls-added-3b7ca53",
+    "toolSlug": "terrycalls",
+    "occurredAt": "2027-01-02",
+    "observedAt": "2027-01-02T10:06:56+01:00",
+    "source": "https://github.com/tgel0/prediction-tools-directory/issues/111",
+    "verification": "automated",
+    "type": "added",
+    "newValue": "TerryCalls",
+    "summary": "Added to the directory"
+  }
+]
