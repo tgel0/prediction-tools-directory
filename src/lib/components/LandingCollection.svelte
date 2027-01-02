@@ -6,6 +6,8 @@
   import ArticleHero from "$lib/components/ArticleHero.svelte";
 
   export let landing: LandingPage;
+
+  $: socialImage = landing.socialImage ?? { url: SOCIAL_IMAGE, width: 1200, height: 630 };
 </script>
 
 <svelte:head>
@@ -17,16 +19,16 @@
   <meta property="og:title" content={landing.metaTitle} />
   <meta property="og:description" content={landing.metaDescription} />
   <meta property="og:url" content={landing.url} />
-  <meta property="og:image" content={SOCIAL_IMAGE} />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
+  <meta property="og:image" content={socialImage.url} />
+  <meta property="og:image:width" content={String(socialImage.width)} />
+  <meta property="og:image:height" content={String(socialImage.height)} />
   <meta property="og:site_name" content="predictiontools.directory" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@predictiontools" />
   <meta name="twitter:title" content={landing.metaTitle} />
   <meta name="twitter:description" content={landing.metaDescription} />
-  <meta name="twitter:image" content={SOCIAL_IMAGE} />
+  <meta name="twitter:image" content={socialImage.url} />
 
   {@html `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",

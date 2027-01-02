@@ -13,6 +13,7 @@ const toolsBySlug = new Map(tools.map((tool) => [tool.slug, tool]));
 export const SITE = 'https://predictiontools.directory';
 
 type MarketPageConfig = {
+	socialImage?: LandingSocialImage;
 	kind: 'market';
 	slug: string;
 	/** Exact supportedMarkets value to match. */
@@ -26,6 +27,7 @@ type MarketPageConfig = {
 };
 
 type UseCasePageConfig = {
+	socialImage?: LandingSocialImage;
 	kind: 'use-case';
 	slug: string;
 	title: string;
@@ -36,6 +38,13 @@ type UseCasePageConfig = {
 	toolSlugs: string[];
 	/** How the selection was made, shown in the FAQ. */
 	selectionNote: string;
+};
+
+export type LandingSocialImage = {
+	/** Absolute image URL, including a cache-busting version query. */
+	url: string;
+	width: number;
+	height: number;
 };
 
 export type LandingPageConfig = MarketPageConfig | UseCasePageConfig;
@@ -51,6 +60,7 @@ export type LandingPage = {
 	title: string;
 	metaTitle: string;
 	metaDescription: string;
+	socialImage?: LandingSocialImage;
 	intro: string[];
 	tools: Tool[];
 	groups: ToolGroup[];
@@ -171,6 +181,11 @@ const configs: LandingPageConfig[] = [
 	{
 		kind: 'use-case',
 		slug: 'prediction-market-aggregators',
+		socialImage: {
+			url: SITE + '/og/prediction-market-aggregators.png?v=1',
+			width: 1200,
+			height: 630
+		},
 		title: 'Prediction Market Aggregators',
 		metaTitle: `Best Prediction Market Aggregators (${BUILD_YEAR}) — Compare Kalshi & Polymarket Odds`,
 		metaDescription: `Compare the best prediction market aggregators in ${BUILD_YEAR} across Kalshi, Polymarket, and other venues. Browse cross-venue odds dashboards, terminals, and unified APIs.`,
@@ -336,6 +351,7 @@ function buildMarketPage(config: MarketPageConfig): LandingPage {
 
 	return {
 		config,
+		...(config.socialImage ? { socialImage: config.socialImage } : {}),
 		slug: config.slug,
 		url: SITE + '/compare/' + config.slug,
 		title: config.title,
@@ -422,6 +438,7 @@ function buildUseCasePage(config: UseCasePageConfig): LandingPage {
 
 	return {
 		config,
+		...(config.socialImage ? { socialImage: config.socialImage } : {}),
 		slug: config.slug,
 		url: SITE + '/compare/' + config.slug,
 		title: config.title,
